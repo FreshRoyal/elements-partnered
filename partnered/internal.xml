@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Internal</name>
+		<description>Internal XML for Partnered Content</description>
+		<update version="0.0.1">
+			<file name="internal.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/internal.xml" />
+		</update>
+	</info>
+
+	<!--Intelligence (Medicine) Display-->
+	<append id="ID_INTERNAL_GRANTS_CHARACTER_BASE">
+	   <rules>
+			<grant type="Feat Feature" id="ID_INTERNAL_FEAT_FEATURE_INTELLIGENCE_MEDICINE_DISPLAY" requirements="ID_INTERNAL_GRANTS_INTELLIGENCE_MEDICINE" />
+		</rules>
+	</append>
+
+	<element name="Optional Rule: Intelligence (Medicine)" type="Item" source="Internal" id="ID_INTERNAL_INTELLIGENCE_MEDICINE">
+		<description>
+			<p><i>You can equip this item to “enable” it. It remains hidden from the inventory on your character sheet.</i></p>
+			<p>This Additional Feature enables a display for your character's Intelligence (Medicine) modifier.</p>
+		</description>
+		<setters>
+			<set name="category">Additional Feature</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_INTELLIGENCE_MEDICINE" />
+		</rules>
+	</element>
+	<element name="Intelligence (Medicine)" type="Grants" source="Internal" id="ID_INTERNAL_GRANTS_INTELLIGENCE_MEDICINE" />
+
+	<element name="Intelligence (Medicine)" type="Feat Feature" source="Internal" id="ID_INTERNAL_FEAT_FEATURE_INTELLIGENCE_MEDICINE_DISPLAY">
+		<compendium display="false" />
+		<description />
+		<sheet>
+			<description>Your bonus for checks using this skill is {{intelligence medicine:proficiency}}.</description>
+		</sheet>
+		<rules>
+			<stat name="intelligence medicine:proficiency" value="intelligence:modifier" bonus="ability" />
+			<stat name="intelligence medicine:proficiency" value="proficiency" bonus="proficiency" requirements="ID_PROFICIENCY_SKILL_MEDICINE" />
+			<stat name="intelligence medicine:proficiency" value="proficiency" bonus="double" requirements="ID_INTERNAL_PROFICIENCY_SKILL_EXPERTISE_MEDICINE" />
+		</rules>
+	</element>
+
+	<!--Race and Creature Type Grants-->
+	<!--Ghostfire Gaming-->
+	<element name="Race Disembodied" type="Grants" source="Internal" id="ID_INTERNAL_GRANT_RACE_DISEMBODIED" />
+	<element name="Race Wechselkind" type="Grants" source="Internal" id="ID_INTERNAL_GRANT_RACE_WECHSELKIND" />
+	<!--Kobold Press-->
+	<element name="Race Bearfolk" type="Grants" source="Internal" id="ID_INTERNAL_GRANT_RACE_BEARFOLK" />
+	<!--Visionary Production and Design-->
+	<element name="Race Gnoll" type="Grants" source="Internal" id="ID_INTERNAL_GRANT_RACE_GNOLL" />
+
+</elements>

@@ -3,7 +3,7 @@
 	<info>
 		<name>Gnoll</name>
 		<description>Gnoll from Frontiers of Eberron: Quickstone</description>
-		<update version="0.0.2">
+		<update version="0.0.3">
 			<file name="race-gnoll.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/frontiers-of-eberron-quickstone/races/race-gnoll.xml" />
 		</update>
 	</info>
@@ -26,6 +26,7 @@
 		</description>
 		<sheet display="false" />
 		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANT_RACE_GNOLL" />
 			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Gnoll)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
 			<grant type="Size" id="ID_SIZE_MEDIUM" />
 			<stat name="innate speed" value="30" bonus="base" />
