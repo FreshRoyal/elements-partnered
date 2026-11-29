@@ -3,7 +3,7 @@
 	<info>
 		<name>Kindred Feats</name>
 		<description>Kindred Feats from Vampire the Masquerade: Bound by Blood</description>
-		<update version="0.0.1">
+		<update version="0.0.2">
 			<file name="feats-kindred.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/vampire-the-masquerade-bound-by-blood/feats/feats-kindred.xml" />
 		</update>
 	</info>
@@ -38,10 +38,28 @@
 			<p class="indent"><b><i>Unseen Passage.</i></b> As a Magic action, you gain the Invisible condition until the end of your next turn.</p>
 			<p class="indent">You can use this Magic action a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.</p>
 		</description>
-		<sheet>
-			<description>You gain the following benefits: &#13;
-			• (Bonus Action) You give yourself Advantage on your next Dexterity (Stealth) check on the current turn. &#13;
-			• (Action) You gain the Invisible condition until the end of your next turn. ({{proficiency}}/Long Rest) </description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Feat Feature" id="ID_GFG_VMBB_FEAT_FEATURE_CLOAK_OF_SHADOWS_ENSHROUDED" />
+			<grant type="Feat Feature" id="ID_GFG_VMBB_FEAT_FEATURE_CLOAK_OF_SHADOWS_UNSEEN_PASSAGE" />
+		</rules>
+	</element>
+	<element name="Enshrouded" type="Feat Feature" source="Vampire the Masquerade: Bound by Blood" id="ID_GFG_VMBB_FEAT_FEATURE_CLOAK_OF_SHADOWS_ENSHROUDED">
+		<compendium display="false" />
+		<description>
+			<p>As a Bonus Action, you give yourself Advantage on your next Dexterity (Stealth) check on the current turn.</p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>You give yourself Advantage on your next Dexterity (Stealth) check on the current turn.</description>
+		</sheet>
+	</element>
+	<element name="Unseen Passage" type="Feat Feature" source="Vampire the Masquerade: Bound by Blood" id="ID_GFG_VMBB_FEAT_FEATURE_CLOAK_OF_SHADOWS_UNSEEN_PASSAGE">
+		<compendium display="false" />
+		<description>
+			<p>You gain the Invisible condition until the end of your next turn.</p>
+		</description>
+		<sheet action="Action" usage="{{proficiency}}/Long Rest">
+			<description>You gain the Invisible condition until the end of your next turn.</description>
 		</sheet>
 	</element>
 
@@ -55,6 +73,9 @@
 			<p class="indent"><b><i>Ability Score Increases.</i></b> Increase your Charisma score by 1, to a maximum of 20.</p>
 			<p class="indent"><b><i>Charming Smile.</i></b> You can cast the <i>Charm Person</i> spell without expending a spell slot a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.</p>
 			<p class="indent"><b><i>Rationalize.</i></b> When spells or effects that cause the Charmed condition end, the target doesn't know it was Charmed by you.</p>
+			<div class="reference">
+				<div element="ID_WOTC_PHB24_SPELL_CHARM_PERSON" />
+			</div>
 		</description>
 		<sheet usage="{{proficency}}/Long Rest">
 			<description>You can cast the Charm Person spell without expending a spell slot. When spells or effects that cause the Charmed condition end, the target doesn't know it was Charmed by you.</description>
@@ -76,14 +97,30 @@
 			<p class="indent"><b><i>Endure Radiance.</i></b> As a Bonus Action, you can expend 1 Blood Point to remove your Vulnerability to Radiant damage for 1 minute.</p>
 			<p class="indent"><b><i>Wake with Evening's Freshness.</i></b> When you start a Long Rest, you can make a DC 12 Constitution saving throw. If you succeed, you count as having at least 1 Blood Point for that Long Rest.</p>
 		</description>
-		<sheet>
-			<description>You gain the following benefits: &#13;
-			• (Bonus Action) You can expend 1 Blood Point to remove your Vulnerability to Radiant damage for 1 minute. &#13;
-			• When you start a Long Rest, you can make a DC 12 Constitution save. If you succeed, you count as having at least 1 Blood Point for that Long Rest.</description>
-		</sheet>
+		<sheet display="false" />
 		<rules>
 			<stat name="vbmm:sunlight vulnerability:damage" value="-2" />
+			<grant type="Feat Feature" id="ID_GFG_VMBB_FEAT_FEATURE_DAYWALKER_ENDURE_RADIANCE" />
+			<grant type="Feat Feature" id="ID_GFG_VMBB_FEAT_FEATURE_DAYWALKER_WAKE_WITH_EVENINGS_FRESHNESS" />
 		</rules>
+	</element>
+	<element name="Endure Radiance" type="Feat Feature" source="Vampire the Masquerade: Bound by Blood" id="ID_GFG_VMBB_FEAT_FEATURE_DAYWALKER_ENDURE_RADIANCE">
+		<compendium display="false" />
+		<description>
+			<p>As a Bonus Action, you can expend 1 Blood Point to remove your Vulnerability to Radiant damage for 1 minute.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Blood Point">
+			<description>You give yourself Advantage on your next Dexterity (Stealth) check on the current turn.</description>
+		</sheet>
+	</element>
+	<element name="Wake with Evening's Freshness" type="Feat Feature" source="Vampire the Masquerade: Bound by Blood" id="ID_GFG_VMBB_FEAT_FEATURE_DAYWALKER_WAKE_WITH_EVENINGS_FRESHNESS">
+		<compendium display="false" />
+		<description>
+			<p>When you start a Long Rest, you can make a DC 12 Constitution saving throw. If you succeed, you count as having at least 1 Blood Point for that Long Rest.</p>
+		</description>
+		<sheet>
+			<description>When you start a Long Rest, you can make a DC 12 Constitution save. If you succeed, you count as having at least 1 Blood Point for that Long Rest.</description>
+		</sheet>
 	</element>
 
 	<element name="Discipline Acquisition (Animalism)" type="Feat" source="Vampire the Masquerade: Bound by Blood" id="ID_GFG_VMBB_FEAT_DISCIPLINE_ACQUISITION_ANIMALISM">
@@ -248,17 +285,39 @@
 			<p class="flavor">Kindred Feat (Prerequisite: Level 2+, Kindred Class)</p>
 			<p>You have an animalistic connection to the creatures of the wilderness. You gain the following benefits.</p>
 			<p class="indent"><b><i>Call of the Wild.</i></b> As a Magic action, you can expend 1 Blood Point to summon a number of Large or smaller Beasts (such as a Rat or Wolf) equal to your Charisma modifier (minimum of 1). The total Challenge Rating for summoned Beasts can't exceed your Proficiency Bonus. A summoned Beast arrives at your location in 1d4 + 1 rounds and is Charmed by you for 1 minute after it arrives. In combat, a Beast shares your Initiative count, but it takes its turn immediately after yours. It obeys your verbal commands (no action required by you). If you don't issue any, it takes the Dodge action and uses its movement to avoid danger.</p>
-			<p class="indent"><b><i>Daunt.</i></b> As a Bonus Action, make a Charisma (Intimidation) check and choose a creature you can see within 30 feet of you. The target must make a Wisdom saving throw with a DC equal to the result of your Intimidation check. On a failed save, the creature has the Frightened condition for 1 minute. At the end of each of the Frightened creature's turns, the creature repeats the save, ending the effect on itself on a success. A creature with an Intelligence of 3 or lower automatically succeeds on its saving throw against this effect.</p>
-			<p class="indent">You can use this benefit a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.</p>
+			<p class="indent"><b><i>Shared Spirit.</i></b> You can cast the <i>Speak with Animals</i> spell, but only as a Ritual.</p>
+			<div class="reference">
+				<div element="ID_WOTC_PHB24_SPELL_SPEAK_WITH_ANIMALS" />
+			</div>
 		</description>
-		<sheet>
-			<description>You gain the following benefits: &#13;
-			• (Action) You can expend 1 Blood Point to summon {{vmbb:feral whispers:amount}} Large or smaller Beasts. The total CR for summoned Beasts can't exceed {{proficiency}}. A summoned Beast arrives at your location in 1d4 + 1 rounds and is Charmed by you for 1 minute after it arrives. In combat, a Beast shares your Initiative count, but it takes its turn immediately after yours. It obeys your verbal commands (no action required by you). If you don't issue any, it takes the Dodge action and uses its movement to avoid danger. &#13;
-			• You can cast the Speak with Animals spell, but only as a Ritual.</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Feat Feature" id="ID_GFG_VMBB_FEAT_FEATURE_FERAL_WHISPERS_CALL_OF_THE_WILD" />
+			<grant type="Feat Feature" id="ID_GFG_VMBB_FEAT_FEATURE_FERAL_WHISPERS_SHARED_SPIRIT" />
+		</rules>
+	</element>
+	<element name="Call of the Wild" type="Feat Feature" source="Vampire the Masquerade: Bound by Blood" id="ID_GFG_VMBB_FEAT_FEATURE_FERAL_WHISPERS_CALL_OF_THE_WILD">
+		<compendium display="false" />
+		<description>
+			<p>As a Magic action, you can expend 1 Blood Point to summon a number of Large or smaller Beasts (such as a Rat or Wolf) equal to your Charisma modifier (minimum of 1). The total Challenge Rating for summoned Beasts can't exceed your Proficiency Bonus. A summoned Beast arrives at your location in 1d4 + 1 rounds and is Charmed by you for 1 minute after it arrives. In combat, a Beast shares your Initiative count, but it takes its turn immediately after yours. It obeys your verbal commands (no action required by you). If you don't issue any, it takes the Dodge action and uses its movement to avoid danger.</p>
+		</description>
+		<sheet action="Action" usage="Blood Point">
+			<description>You summon {{vmbb:feral whispers:amount}} Large or smaller Beasts. The total CR for summoned Beasts can't exceed {{proficiency}}. A summoned Beast arrives at your location in 1d4 + 1 rounds and is Charmed by you for 1 minute after it arrives. In combat, a Beast shares your Initiative count, but it takes its turn immediately after yours. It obeys your verbal commands (no action required by you). If you don't issue any, it takes the Dodge action and uses its movement to avoid danger.</description>
 		</sheet>
 		<rules>
 			<stat name="vmbb:feral whispers:amount" value="1" base="bonus" />
 			<stat name="vmbb:feral whispers:amount" value="charisma:modifier" base="bonus" />
+		</rules>
+	</element>
+	<element name="Shared Spirit" type="Feat Feature" source="Vampire the Masquerade: Bound by Blood" id="ID_GFG_VMBB_FEAT_FEATURE_FERAL_WHISPERS_CALL_OF_THE_WILD">
+		<compendium display="false" />
+		<description>
+			<p>You can cast the <i>Speak with Animals</i> spell, but only as a Ritual.</p>
+		</description>
+		<sheet action="Action" usage="Blood Point">
+			<description>You can cast the Speak with Animals spell, but only as a Ritual.</description>
+		</sheet>
+		<rules>
 			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPEAK_WITH_ANIMALS" />
 		</rules>
 	</element>
@@ -275,10 +334,30 @@
 			<p class="indent"><b><i>Daunt.</i></b> As a Bonus Action, make a Charisma (Intimidation) check and choose a creature you can see within 30 feet of you. The target must make a Wisdom saving throw with a DC equal to the result of your Intimidation check. On a failed save, the creature has the Frightened condition for 1 minute. At the end of each of the Frightened creature's turns, the creature repeats the save, ending the effect on itself on a success. A creature with an Intelligence of 3 or lower automatically succeeds on its saving throw against this effect.</p>
 			<p class="indent">You can use this benefit a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.</p>
 		</description>
-		<sheet>
-			<description>You gain the following benefits: &#13;
-			• (Bonus Action) You give yourself Advantage on Charisma (Intimidation, Performance, and Persuasion) checks for 10 minutes. ({{proficiency}}/Long Rest) &#13;
-			• (Bonus Action) Make a Charisma (Intimidation) check and choose a creature you can see within 30 ft of you. The target must make a Wisdom save with a DC equal to the result of your Intimidation check. On a failed save, the creature has the Frightened condition for 1 minute. At the end of each of the Frightened creature's turns, the creature repeats the save, ending the effect on itself on a success. A creature with an Intelligence of 3 or lower automatically succeeds on its saving throw against this effect. ({{proficiency}}/Long Rest)</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Feat Feature" id="ID_GFG_VMBB_FEAT_FEATURE_FORCEFUL_PRESENCE_AWE" />
+			<grant type="Feat Feature" id="ID_GFG_VMBB_FEAT_FEATURE_FORCEFUL_PRESENCE_DAUNT" />
+		</rules>
+	</element>
+	<element name="Awe" type="Feat Feature" source="Vampire the Masquerade: Bound by Blood" id="ID_GFG_VMBB_FEAT_FEATURE_FORCEFUL_PRESENCE_AWE">
+		<compendium display="false" />
+		<description>
+			<p>As a Bonus Action, you give yourself Advantage on Charisma (Intimidation, Performance, and Persuasion) checks for 10 minutes.</p>
+			<p class="indent">You can use this benefit a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.</p>
+		</description>
+		<sheet action="Bonus Action" usage="{{proficiency}}/Long Rest">
+			<description>You give yourself Advantage on Charisma (Intimidation, Performance, and Persuasion) checks for 10 minutes.</description>
+		</sheet>
+	</element>
+	<element name="Daunt" type="Feat Feature" source="Vampire the Masquerade: Bound by Blood" id="ID_GFG_VMBB_FEAT_FEATURE_FORCEFUL_PRESENCE_DAUNT">
+		<compendium display="false" />
+		<description>
+			<p>As a Bonus Action, make a Charisma (Intimidation) check and choose a creature you can see within 30 feet of you. The target must make a Wisdom saving throw with a DC equal to the result of your Intimidation check. On a failed save, the creature has the Frightened condition for 1 minute. At the end of each of the Frightened creature's turns, the creature repeats the save, ending the effect on itself on a success. A creature with an Intelligence of 3 or lower automatically succeeds on its saving throw against this effect.</p>
+			<p class="indent">You can use this benefit a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.</p>
+		</description>
+		<sheet action="Bonus Action" usage="{{proficiency}}/Long Rest">
+			<description>Make a Charisma (Intimidation) check and choose a creature you can see within 30 ft of you. The target must make a Wisdom save with a DC equal to the result of your Intimidation check. On a failed save, the creature has the Frightened condition for 1 minute. At the end of each of the Frightened creature's turns, the creature repeats the save, ending the effect on itself on a success. A creature with an Intelligence of 3 or lower automatically succeeds on its saving throw against this effect.</description>
 		</sheet>
 	</element>
 	
@@ -290,6 +369,12 @@
 			<p class="flavor">Kindred Feat (Prerequisite: Level 8+, Kindred Class, Discipline Acquisition (Animalism))</p>
 			<p>Your talents with the vampiric Discipline of another clan or bloodline have improved. You gain the following benefits.</p>
 			<p class="indent">You can cast the <i>Speak with Animals</i> and <i>Animal Messenger</i> spells but only as Rituals. You can cast the <i>Animal Friendship</i> spell without expending a spell slot a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.</p>
+			<div class="reference">
+				<div element="ID_WOTC_PHB24_SPELL_SPEAK_WITH_ANIMALS" />
+			</div>
+			<div class="reference">
+				<div element="ID_WOTC_PHB24_SPELL_ANIMAL_MESSENGER" />
+			</div>
 		</description>
 		<sheet>
 			<description>You can cast the Speak with Animals and Animal Messenger spells but only as Rituals. You can cast the Animal Friendship spell without expending a spell slot {{proficiency}} times per Long Rest.</description>
@@ -336,6 +421,12 @@
 			<p class="flavor">Kindred Feat (Prerequisite: Level 8+, Kindred Class, Discipline Acquisition (Dominate))</p>
 			<p>Your talents with the vampiric Discipline of another clan or bloodline have improved. You gain the following benefits.</p>
 			<p class="indent">You can cast the <i>Charm Person</i> and <i>Suggestion</i> spells. You can cast either spell without expending a spell slot a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.</p>
+			<div class="reference">
+				<div element="ID_WOTC_PHB24_SPELL_CHARM_PERSON" />
+			</div>
+			<div class="reference">
+				<div element="ID_WOTC_PHB24_SPELL_SUGGESTION" />
+			</div>
 		</description>
 		<sheet usage="{{proficiency}}/Long Rest">
 			<description>You can cast the Charm Person and Suggestion spells but only as Rituals.</description>
@@ -382,6 +473,9 @@
 			<p class="flavor">Kindred Feat (Prerequisite: Level 8+, Kindred Class, Discipline Acquisition (Oblivion))</p>
 			<p>Your talents with the vampiric Discipline of another clan or bloodline have improved. You gain the following benefits.</p>
 			<p class="indent">You can expend 1 Blood Point to cast the <i>Darkness</i> spell. When you cast the spell in this way, you can modify it so that it doesn't require Concentration.</p>
+			<div class="reference">
+				<div element="ID_WOTC_PHB24_SPELL_DARKNESS" />
+			</div>
 		</description>
 		<sheet usage="Blood Point">
 			<description>You can cast the Darkness spell. When you cast the spell in this way, you can modify it so that it doesn't require Concentration.</description>
@@ -413,6 +507,9 @@
 			<p class="flavor">Kindred Feat (Prerequisite: Level 8+, Kindred Class, Discipline Acquisition (Presence))</p>
 			<p>Your talents with the vampiric Discipline of another clan or bloodline have improved. You gain the following benefits.</p>
 			<p class="indent">You expend 3 Blood Points to cast the <i>Fear</i> spell. When you cast the spell in this way, you can modify it so that it doesn't require Concentration, and creatures have Disadvantage on the saving throw against the spell.</p>
+			<div class="reference">
+				<div element="ID_WOTC_PHB24_SPELL_FEAR" />
+			</div>
 		</description>
 		<sheet usage="3 Blood Points">
 			<description>You cast the Fear spell. When you cast the spell in this way, you can modify it so that it doesn't require Concentration, and creatures have Disadvantage on the saving throw against the spell.</description>
@@ -537,6 +634,9 @@
 			<p>You can dominate others with your mental powers. You gain the following benefits.</p>
 			<p class="indent"><b><i>Cloud Memory.</i></b> You can cast the <i>Command</i> spell without expending a spell slot a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest. In addition, you gain access to a special command.</p>
 			<p class="indent"><b><i>Forget.</i></b> The target has only a hazy and unsure recollection of the last 5 minutes.</p>
+			<div class="reference">
+				<div element="ID_WOTC_PHB24_SPELL_COMMAND" />
+			</div>
 		</description>
 		<sheet usage="{{proficiency}}/Long Rest">
 			<description>You can cast the Command spell without expending a spell slot. The target has only a hazy and unsure recollection of the last 5 minutes.</description>
@@ -575,6 +675,12 @@
 			<p class="flavor">Kindred Feat (Prerequisite: Level 12+, Kindred Class, Greater Discipline Acquisition (Animalism))</p>
 			<p>The vampiric Discipline of another clan or bloodline is now second nature to you. You gain the following benefits.</p>
 			<p class="indent">You can expend 1 Blood Point to cast the <i>Charm Monster</i> or <i>Dominate Beast</i> spell. When you cast the spell in this way, the target has Disadvantage on the saving throw against the spell.</p>
+			<div class="reference">
+				<div element="ID_WOTC_PHB24_SPELL_CHARM_MONSTER" />
+			</div>
+			<div class="reference">
+				<div element="ID_WOTC_PHB24_SPELL_DOMINATE_BEAST" />
+			</div>
 		</description>
 		<sheet usage="Blood Point">
 			<description>You can cast the Charm Monster or Dominate Beast spell. When you cast the spell in this way, the target has Disadvantage on the saving throw against the spell.</description>
@@ -593,6 +699,15 @@
 			<p class="flavor">Kindred Feat (Prerequisite: Level 12+, Kindred Class, Greater Discipline Acquisition (Auspex))</p>
 			<p>The vampiric Discipline of another clan or bloodline is now second nature to you. You gain the following benefits.</p>
 			<p class="indent">You can cast <i>Detect Magic</i> but only as a ritual. You can cast <i>Clairvoyance</i> and <i>Telepathy</i>. You can cast each of these spells without expending a spell slot. Once you cast either spell in this way, you can't cast that spell in this way again until you finish a Long Rest.</p>
+			<div class="reference">
+				<div element="ID_WOTC_PHB24_SPELL_DETECT_MAGIC" />
+			</div>
+			<div class="reference">
+				<div element="ID_WOTC_PHB24_SPELL_CLAIRVOYANCE" />
+			</div>
+			<div class="reference">
+				<div element="ID_WOTC_PHB24_SPELL_TELEPATHY" />
+			</div>
 		</description>
 		<sheet>
 			<description>You can cast Detect Magic but only as a ritual. You can cast Clairvoyance and Telepathy. You can cast each of these spells without expending a spell slot. Once you cast either spell in this way, you can't cast that spell in this way again until you finish a Long Rest.</description>
@@ -626,6 +741,9 @@
 			<p class="flavor">Kindred Feat (Prerequisite: Level 12+, Kindred Class, Greater Discipline Acquisition (Dominate))</p>
 			<p>The vampiric Discipline of another clan or bloodline is now second nature to you. You gain the following benefits.</p>
 			<p class="indent">You can expend 3 Blood Points to cast the <i>Mass Suggestion</i> spell. When you cast the spell in this way, creatures have Disadvantage on the saving throw against the spell.</p>
+			<div class="reference">
+				<div element="ID_WOTC_PHB24_SPELL_MASS_SUGGESTION" />
+			</div>
 		</description>
 		<sheet usage="3 Blood Points">
 			<description>You can cast the Mass Suggestion spell. When you cast the spell in this way, creatures have Disadvantage on the saving throw against the spell.</description>
@@ -661,6 +779,9 @@
 			<p class="flavor">Kindred Feat (Prerequisite: Level 12+, Kindred Class, Greater Discipline Acquisition (Obfuscate))</p>
 			<p>The vampiric Discipline of another clan or bloodline is now second nature to you. You gain the following benefits.</p>
 			<p class="indent">You can cast the <i>Invisibility</i> spell without expending a spell slot a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest. In addition, when you gain the Invisible condition, you can expend up to 3 Blood Points to grant up to three other creatures that you can see within 30 feet of yourself the Invisible condition for 1 minute. The number of Blood Points expended in this way equals the number of creatures affected by this feat.</p>
+			<div class="reference">
+				<div element="ID_WOTC_PHB24_SPELL_INVISIBILITY" />
+			</div>
 		</description>
 		<sheet>
 			<description>You can cast the Invisibility spell without expending a spell slot {{proficiency}} times per Long Rest. In addition, when you gain the Invisible condition, you can expend up to 3 Blood Points to grant up to 3 other creatures that you can see within 30 ft of yourself the Invisible condition for 1 minute.</description>
@@ -678,6 +799,9 @@
 			<p class="flavor">Kindred Feat (Prerequisite: Level 12+, Kindred Class, Greater Discipline Acquisition (Oblivion))</p>
 			<p>The vampiric Discipline of another clan or bloodline is now second nature to you. You gain the following benefits.</p>
 			<p class="indent">You can expend 2 Blood Points to cast the <i>Black Tentacles</i> spell. When you cast the spell in this way, the <i>Black Tentacles</i> deal 1d6 Bludgeoning damage and 2d6 Cold damage (instead of 3d6 Bludgeoning damage).</p>
+			<div class="reference">
+				<div element="ID_WOTC_PHB24_SPELL_EVARDS_BLACK_TENTACLES" />
+			</div>
 		</description>
 		<sheet usage="2 Blood Points">
 			<description>You can cast the Black Tentacles spell. When you cast the spell in this way, the Black Tentacles deal 1d6 Bludgeoning damage and 2d6 Cold damage (instead of 3d6 Bludgeoning damage).</description>
@@ -709,6 +833,9 @@
 			<p class="flavor">Kindred Feat (Prerequisite: Level 12+, Kindred Class, Greater Discipline Acquisition (Presence))</p>
 			<p>The vampiric Discipline of another clan or bloodline is now second nature to you. You gain the following benefits.</p>
 			<p class="indent">You can cast the <i>Suggestion</i> spell without expending a spell slot.</p>
+			<div class="reference">
+				<div element="ID_WOTC_PHB24_SPELL_SUGGESTION" />
+			</div>
 		</description>
 		<sheet>
 			<description>You can cast the Suggestion spell without expending a spell slot.</description>
@@ -726,6 +853,9 @@
 			<p class="flavor">Kindred Feat (Prerequisite: Level 12+, Kindred Class, Greater Discipline Acquisition (Protean))</p>
 			<p>The vampiric Discipline of another clan or bloodline is now second nature to you. You gain the following benefits.</p>
 			<p class="indent">You can expend 1 Blood Point to cast the <i>Meld into Stone</i> spell on yourself. When you cast the spell in this way, the object or surface must be dirt, sand, or clay, and the spell's duration becomes 24 hours for that casting.</p>
+			<div class="reference">
+				<div element="ID_WOTC_PHB24_SPELL_MELD_INTO_STONE" />
+			</div>
 		</description>
 		<sheet usage="Blood Point">
 			<description>You can cast the Meld into Stone spell on yourself. When you cast the spell in this way, the object or surface must be dirt, sand, or clay, and the spell's duration becomes 24 hours for that casting.</description>
@@ -743,6 +873,9 @@
 			<p class="flavor">Kindred Feat (Prerequisite: Level 16+, Kindred Class, Superior Discipline Acquisition (Animalism))</p>
 			<p>You have learned all you can about a vampiric Discipline of another clan or bloodline. You gain the following benefits.</p>
 			<p class="indent">You cast the <i>Dominate Beast</i> spell as its level 7 version without expending a spell slot, and you can modify it so that it doesn't require Concentration. Once you cast the spell with this feat, you can't do so in this way again until you finish a Long Rest.</p>
+			<div class="reference">
+				<div element="ID_WOTC_PHB24_SPELL_DOMINATE_BEAST" />
+			</div>
 		</description>
 		<sheet usage="1/Long Rest">
 			<description>You cast the Dominate Beast spell as its level 7 version without expending a spell slot, and you can modify it so that it doesn't require Concentration.</description>
@@ -760,6 +893,9 @@
 			<p class="flavor">Kindred Feat (Prerequisite: Level 16+, Kindred Class, Superior Discipline Acquisition (Auspex))</p>
 			<p>You have learned all you can about a vampiric Discipline of another clan or bloodline. You gain the following benefits.</p>
 			<p class="indent">You can expend 2 Blood Points to cast the <i>True Seeing</i> spell on yourself.</p>
+			<div class="reference">
+				<div element="ID_WOTC_PHB24_SPELL_TRUE_SEEING" />
+			</div>
 		</description>
 		<sheet usage="2 Blood Points">
 			<description>You can cast the True Seeing spell on yourself.</description>
@@ -777,6 +913,9 @@
 			<p class="flavor">Kindred Feat (Prerequisite: Level 16+, Kindred Class, Superior Discipline Acquisition (Celerity))</p>
 			<p>You have learned all you can about a vampiric Discipline of another clan or bloodline. You gain the following benefits.</p>
 			<p class="indent">You can expend 2 Blood Points to cast the <i>Haste</i> spell on yourself. When you cast the spell in this way, when the spell ends, you aren't Incapacitated and your Speed isn't reduced to 0.</p>
+			<div class="reference">
+				<div element="ID_WOTC_PHB24_SPELL_HASTE" />
+			</div>
 		</description>
 		<sheet usage="2 Blood Points">
 			<description>You can cast the Haste spell on yourself. When you cast the spell in this way, when the spell ends, you aren't Incapacitated and your Speed isn't reduced to 0.</description>
@@ -794,6 +933,9 @@
 			<p class="flavor">Kindred Feat (Prerequisite: Level 16+, Kindred Class, Superior Discipline Acquisition (Dominate))</p>
 			<p>You have learned all you can about a vampiric Discipline of another clan or bloodline. You gain the following benefits.</p>
 			<p class="indent">You cast the <i>Dominate Person</i> spell as its level 7 version without expending a spell slot, and you can modify it so that it doesn't require Concentration. Once you cast the spell with this feat, you can't do so in this way again until you finish a Long Rest.</p>
+			<div class="reference">
+				<div element="ID_WOTC_PHB24_SPELL_DOMINATE_PERSON" />
+			</div>
 		</description>
 		<sheet usage="1/Long Rest">
 			<description>You cast the Dominate Person spell as its level 7 version without expending a spell slot, and you can modify it so that it doesn't require Concentration.</description>
@@ -825,6 +967,9 @@
 			<p class="flavor">Kindred Feat (Prerequisite: Level 16+, Kindred Class, Superior Discipline Acquisition (Obfuscate))</p>
 			<p>You have learned all you can about a vampiric Discipline of another clan or bloodline. You gain the following benefits.</p>
 			<p class="indent">You can expend 1 Blood Point to cast the <i>Greater Invisibility</i> spell. When you cast the spell in this way, you can modify it so that it doesn't require Concentration. In addition, you have Advantage on Dexterity (Stealth) checks.</p>
+			<div class="reference">
+				<div element="ID_WOTC_PHB24_SPELL_GREATER_INVISIBILITY" />
+			</div>
 		</description>
 		<sheet usage="Blood Point">
 			<description>You can cast the Greater Invisibility spell. When you cast the spell in this way, you can modify it so that it doesn't require Concentration. In addition, you have Advantage on Dexterity (Stealth) checks.</description>
@@ -856,6 +1001,9 @@
 			<p class="flavor">Kindred Feat (Prerequisite: Level 16+, Kindred Class, Superior Discipline Acquisition (Presence))</p>
 			<p>You have learned all you can about a vampiric Discipline of another clan or bloodline. You gain the following benefits.</p>
 			<p class="indent">You can expend 3 Blood Points to cast the <i>Sanctuary</i> spell on yourself. When you cast the spell in this way, the spell doesn't end if you make an attack roll, cast a spell, or deal damage.</p>
+			<div class="reference">
+				<div element="ID_WOTC_PHB24_SPELL_SANCTUARY" />
+			</div>
 		</description>
 		<sheet usage="3 Blood Points">
 			<description>You can cast the Sanctuary spell on yourself. When you cast the spell in this way, the spell doesn't end if you make an attack roll, cast a spell, or deal damage.</description>
@@ -873,6 +1021,9 @@
 			<p class="flavor">Kindred Feat (Prerequisite: Level 16+, Kindred Class, Superior Discipline Acquisition (Protean))</p>
 			<p>You have learned all you can about a vampiric Discipline of another clan or bloodline. You gain the following benefits.</p>
 			<p class="indent">You can expend 3 Blood Points to cast <i>Polymorph</i> on yourself, shape-shifting into a Bat, Cat, Rat, Raven, or Wolf. You can expend 1 additional Blood Point to shape-shift into a Dire Wolf, Giant Bat, Giant Rat, or Panther. While in that form, you retain your Intelligence, Wisdom, and Charisma scores.</p>
+			<div class="reference">
+				<div element="ID_WOTC_PHB24_SPELL_POLYMORPH" />
+			</div>
 		</description>
 		<sheet usage="3 Blood Points">
 			<description>You can cast Polymorph on yourself, shape-shifting into a Bat, Cat, Rat, Raven, or Wolf. You can expend 1 additional Blood Point to shape-shift into a Dire Wolf, Giant Bat, Giant Rat, or Panther. While in that form, you retain your Intelligence, Wisdom, and Charisma scores.</description>
