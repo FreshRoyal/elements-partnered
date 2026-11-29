@@ -3,7 +3,7 @@
 	<info>
 		<name>Floral Dragonborn</name>
 		<description>Floral Dragonborn from The Field Guide to Floral Dragons (2026)</description>
-		<update version="0.0.1">
+		<update version="0.0.2">
 			<file name="race-floral-dragonborn.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/field-guide-to-floral-dragons-2026/race-floral-dragonborn.xml" />
 		</update>
 	</info>
@@ -25,7 +25,7 @@
 			</ul>
 			<h4>FLORAL DRAGONBORN TRAITS</h4>
 			<p>Floral dragonborns appear in as many different forms as the floral dragons. You embody a blend of draconic and botanical features. As a floral Dragonborn, you have the following traits:</p>
-			<p class="indent"><strong><em>Languages.</em></strong> You can read, speak, and write Common, Draconic, amd one other language.</p>
+			<p class="indent"><strong><em>Languages.</em></strong> You can read, speak, and write Common, Draconic, and one other language.</p>
 			<p class="indent"><strong><em>Creature Type.</em></strong> You are a humanoid, and you count as a plant with regard to magic.</p>
 			<p class="indent"><strong><em>Size.</em></strong> You are Medium or Small.</p>
 			<p class="indent"><strong><em>Speed.</em></strong> Your walking speed is 30 feet.</p>
