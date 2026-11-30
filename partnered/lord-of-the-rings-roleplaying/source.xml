@@ -3,7 +3,7 @@
 	<info>
 		<name>Source</name>
 		<description>The Lord of the Rings Roleplaying</description>
-		<update version="0.0.2">
+		<update version="0.0.3">
 			<file name="source.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/lord-of-the-rings-roleplaying/source.xml" />
 		</update>
 	</info>
@@ -19,7 +19,7 @@
 			<set name="image">https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/lord-of-the-rings-roleplaying/LRRP.jpg</set>
 			<set name="author" abbreviation="FLP" url="https://freeleaguepublishing.com/">Free League Publishing</set>
 			<set name="third-party">true</set>
-			<set name="information">The Lord of the Rings Roleplaying (5e)</set>
+			<set name="information">The Lord of the Rings Roleplaying (5e), Player's Handbook (2014) Required</set>
 			<set name="release">20230519</set>
 		</setters>
 	</element>
