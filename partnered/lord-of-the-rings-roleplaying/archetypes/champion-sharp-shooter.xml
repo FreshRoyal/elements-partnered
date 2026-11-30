@@ -3,7 +3,7 @@
 	<info>
 		<name>Sharp-Shooter</name>
 		<description>Sharp-Shooter Champion Way from The Lord of the Rings Roleplaying</description>
-		<update version="0.0.1">
+		<update version="0.0.2">
 			<file name="champion-sharp-shooter.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/lord-of-the-rings-roleplaying/archetypes/champion-sharp-shooter.xml" />
 		</update>
 	</info>
@@ -27,6 +27,7 @@
 	</element>
 
 	<element name="Bonus Proficiency" type="Archetype Feature" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_ARCHETYPE_FEATURE_SHARP_SHOOTER_BONUS_PROFICIENCY">
+		<requirements>!ID_FLP_LRRP_FEATURE_REPLACEMENT_SHARP_SHOOTER_BONUS_PROFICIENCY</requirements>
 		<description>
 			<p>When you choose this way at 3rd level, you gain proficiency in the Perception skill. If you are already proficient, you add double your proficiency bonus to checks you make with it.</p>
 		</description>
@@ -37,6 +38,7 @@
 	</element>
 
 	<element name="Mighty Shot" type="Archetype Feature" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_ARCHETYPE_FEATURE_SHARP_SHOOTER_MIGHTY_SHOT">
+		<requirements>!ID_FLP_LRRP_FEATURE_REPLACEMENT_SHARP_SHOOTER_MIGHTY_SHOT</requirements>
 		<description>
 			<p>Starting at 3rd level, you have learned to put all your might into your shots. Before you make an attack with a ranged weapon, you can choose to roll the weapon's damage die and subtract the number rolled from the attack roll. If the attack hits, you roll two additional weapon damage dice on the damage roll. You can deal this extra damage only once per turn.</p>
 		</description>
@@ -46,6 +48,7 @@
 	</element>
 
 	<element name="True Shot" type="Archetype Feature" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_ARCHETYPE_FEATURE_SHARP_SHOOTER_TRUE_SHOT">
+		<requirements>!ID_FLP_LRRP_FEATURE_REPLACEMENT_SHARP_SHOOTER_TRUE_SHOT</requirements>
 		<description>
 			<p>By 7th level, once per turn when you take the Attack action and attack with a ranged weapon, you can forgo one of your attacks. If you do so, the next hit you score with a ranged weapon before the end of your turn is a critical hit.</p>
 		</description>
@@ -53,5 +56,10 @@
 			<description>When you take the Attack action and attack with a ranged weapon, you can forgo one of your attacks. If you do so, the next hit you score with a ranged weapon before the end of your turn is a critical hit.</description>
 		</sheet>
 	</element>
+
+	<!--Feature Replacement Grants-->
+	<element name="Bonus Proficiency Feature Replacement" type="Grants" source="Internal" id="ID_FLP_LRRP_FEATURE_REPLACEMENT_SHARP_SHOOTER_BONUS_PROFICIENCY" />
+	<element name="Mighty Shot Feature Replacement" type="Grants" source="Internal" id="ID_FLP_LRRP_FEATURE_REPLACEMENT_SHARP_SHOOTER_MIGHTY_SHOT" />
+	<element name="True Shot Feature Replacement" type="Grants" source="Internal" id="ID_FLP_LRRP_FEATURE_REPLACEMENT_SHARP_SHOOTER_TRUE_SHOT" />
 
 </elements>

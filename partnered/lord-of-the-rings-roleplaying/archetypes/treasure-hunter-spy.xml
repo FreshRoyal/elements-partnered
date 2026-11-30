@@ -3,7 +3,7 @@
 	<info>
 		<name>Spy</name>
 		<description>Spy Treasure Hunter Specialty from The Lord of the Rings Roleplaying</description>
-		<update version="0.0.1">
+		<update version="0.0.2">
 			<file name="treasure-hunter-spy.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/lord-of-the-rings-roleplaying/archetypes/treasure-hunter-spy.xml" />
 		</update>
 	</info>
@@ -27,6 +27,7 @@
 	</element>
 
 	<element name="Cunning Eye" type="Archetype Feature" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_ARCHETYPE_FEATURE_SPY_CUNNING_EYE">
+		<requirements>!ID_FLP_LRRP_FEATURE_REPLACEMENT_SPY_CUNNING_EYE</requirements>
 		<description>
 			<p>Starting at 3rd level, you can add your Intelligence modifier to your Wisdom (Insight) and Wisdom (Perception) checks. In addition, you can use the bonus action granted by your Cunning Action to take the Search action.</p>
 		</description>
@@ -42,6 +43,7 @@
 	</element>
 
 	<element name="Weak Spot" type="Archetype Feature" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_ARCHETYPE_FEATURE_SPY_WEAK_SPOT">
+		<requirements>!ID_FLP_LRRP_FEATURE_REPLACEMENT_SPY_WEAK_SPOT</requirements>
 		<description>
 			<p>Also at 3rd level, you can use a bonus action to make an Intelligence (Investigation) or Wisdom (Perception) check against a creature within 30 feet of you that you can see, contested by the target's Dexterity (Stealth) check. If you win the contest, you can use your Sneak Attack against that target even if you don't have advantage on the attack roll, but not if you have disadvantage on it.</p>
 			<p class="indent">This benefit lasts for 1 minute or until you successfully use this feature against a different target.</p>
@@ -53,6 +55,7 @@
 	</element>
 
 	<element name="Sharp-Eyed" type="Archetype Feature" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_ARCHETYPE_FEATURE_SPY_SHARP_EYED">
+		<requirements>!ID_FLP_LRRP_FEATURE_REPLACEMENT_SPY_SHARP_EYED</requirements>
 		<description>
 			<p>Starting at 7th level, you have advantage on Intelligence (Investigation) and Wisdom (Perception) checks if you move no more than half your speed on the same turn.</p>
 		</description>
@@ -60,5 +63,10 @@
 			<description>You have advantage on Intelligence (Investigation) and Wisdom (Perception) checks if you move no more than half your speed on the same turn.</description>
 		</sheet>
 	</element>
+
+	<!--Feature Replacement Grants-->
+	<element name="Cunning Eye Feature Replacement" type="Grants" source="Internal" id="ID_FLP_LRRP_FEATURE_REPLACEMENT_SPY_CUNNING_EYE" />
+	<element name="Weak Spot Feature Replacement" type="Grants" source="Internal" id="ID_FLP_LRRP_FEATURE_REPLACEMENT_SPY_WEAK_SPOT" />
+	<element name="Sharp-Eyed Feature Replacement" type="Grants" source="Internal" id="ID_FLP_LRRP_FEATURE_REPLACEMENT_SPY_SHARP_EYED" />
 
 </elements>

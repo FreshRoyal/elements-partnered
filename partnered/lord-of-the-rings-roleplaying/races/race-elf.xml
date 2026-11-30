@@ -3,7 +3,7 @@
 	<info>
 		<name>Elf</name>
 		<description>Elf from The Lord of the Rings Roleplaying</description>
-		<update version="0.0.2">
+		<update version="0.0.3">
 			<file name="race-elf.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/lord-of-the-rings-roleplaying/races/race-elf.xml" />
 		</update>
 	</info>
@@ -61,6 +61,7 @@
 	</element>
 
 	<element name="Elvish Dreams" type="Racial Trait" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_ELF_ELVISH_DREAMS">
+		<requirements>!ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_ELF_ELVISH_DREAMS</requirements>
 		<description>
 			<p>Elves don't need to sleep. Instead, they meditate deeply, remaining semiconscious, for 4 hours a day. While meditating, you can dream after a fashion; such dreams are actually mental exercises that have become reflexive through years of practice. After resting in this way, you gain the same benefit as from 8 hours of sleep.</p>
 		</description>
@@ -70,6 +71,7 @@
 	</element>
 	
 	<element name="Elven-Skill" type="Racial Trait" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_ELF_ELVEN_SKILL">
+		<requirements>!ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_ELF_ELVEN_SKILL</requirements>
 		<description>
 			<p>By virtue of their birthright, Elves are capable of reaching levels of finesse unattainable by mortals. If you are not miserable and make an ability check that lets you add your proficiency bonus, you can obtain a magical success. You can do so a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest.</p>
 		</description>
@@ -79,6 +81,7 @@
 	</element>
 
 	<element name="Immortal Folk" type="Racial Trait" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_ELF_IMMORTAL_FOLK">
+		<requirements>!ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_ELF_IMMORTAL_FOLK</requirements>
 		<description>
 			<p>You are immune to ageing and disease.</p>
 		</description>
@@ -88,6 +91,7 @@
 	</element>
 
 	<element name="Keen Eyes of the Elves" type="Racial Trait" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_ELF_KEEN_EYES_OF_THE_ELVES">
+		<requirements>!ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_ELF_KEEN_EYES_OF_THE_ELVES</requirements>
 		<description>
 			<p>You have proficiency in the Perception skill, and dim light doesn't impose disadvantage on your Wisdom (Perception) checks relying on sight.</p>
 		</description>
@@ -101,6 +105,7 @@
 	</element>
 
 	<element name="Subculture" type="Racial Trait" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_ELF_SUBCULTURE">
+		<requirements>!ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_ELF_SUBCULTURE</requirements>
 		<description>
 			<p>All Elves display the traits described so far, but the Fair Folk have experienced many sunderings since the Elder Days. In this book, only the Elves of Lindon subculture is available. Future supplements will introduce new subcultures of Elves.</p>
 		</description>
@@ -134,6 +139,7 @@
 	</element>
 
 	<element name="Elven-Lore" type="Racial Trait" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_ELF_LINDON_ELVEN_LORE">
+		<requirements>!ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_ELF_LINDON_ELVEN_LORE</requirements>
 		<description>
 			<p>You have proficiency in one of the following skills of your choice: Nature, Old Lore, or Performance.</p>
 		</description>
@@ -145,6 +151,7 @@
 	</element>
 	
 	<element name="Shipwrights and Singers" type="Racial Trait" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_ELF_LINDON_SHIPWRIGHTS_AND_SINGERS">
+		<requirements>!ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_ELF_LINDON_SHIPWRIGHTS_AND_SINGERS</requirements>
 		<description>
 			<p>You have proficiency with the tools of your choice: carpenter's tools, water vehicles, or a musical instrument of your choice.</p>
 		</description>
@@ -162,5 +169,14 @@
 	<append id="ID_PROFICIENCY_TOOL_PROFICIENCY_VEHICLES_WATER">
 		<supports>LRRP Lindon Shipwrights and Singers</supports>
 	</append>
+
+	<!--Racial Trait Replacement Grants-->
+	<element name="Elvish Dreams Trait Replacement" type="Grants" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_ELF_ELVISH_DREAMS" />
+	<element name="Elven-Skill Trait Replacement" type="Grants" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_ELF_ELVEN_SKILL" />
+	<element name="Immortal Folk Trait Replacement" type="Grants" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_ELF_IMMORTAL_FOLK" />
+	<element name="Keen Eyes of the Elves Trait Replacement" type="Grants" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_ELF_KEEN_EYES_OF_THE_ELVES" />
+	<element name="Subculture Trait Replacement" type="Grants" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_ELF_SUBCULTURE" />
+	<element name="Elven-Lore Trait Replacement" type="Grants" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_ELF_LINDON_ELVEN_LORE" />
+	<element name="Shipwrights and Singers Trait Replacement" type="Grants" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_ELF_LINDON_SHIPWRIGHTS_AND_SINGERS" />
 
 </elements>

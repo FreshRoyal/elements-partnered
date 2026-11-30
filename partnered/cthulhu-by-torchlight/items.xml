@@ -3,20 +3,20 @@
 	<info>
 		<name>Items</name>
 		<description>Items from Cthulhu by Torchlight</description>
-		<update version="0.0.2">
+		<update version="0.0.3">
 			<file name="items.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/cthulhu-by-torchlight/items.xml" />
 		</update>
 	</info>
 
 	<!--Tools-->
-    <element name="Fingerprint Kit" type="Item" source="Cthulhu by Torchlight" id="ID_CSM_CBT_ITEM_TOOL_FINGERPRINT_KIT">
+	<element name="Fingerprint Kit" type="Item" source="Cthulhu by Torchlight" id="ID_CSM_CBT_ITEM_TOOL_FINGERPRINT_KIT">
 		<description>
 			<ul class="unstyled">
 				<li style="margin-bottom:-1em"><strong>Ability:</strong> Intelligence</li>
 				<li style="text-align:right; margin-top:-1em"><strong>Weight:</strong> 1 lb.</li>
 				<li><strong>Utilize:</strong> Reveal the fingerprint left behind on an object and sketch a copy (DC 20), or match a copied fingerprint against a humanoid creature's (DC 15).</li>
 			</ul>
-            <p>This item allows you to capture the details of a fingerprint that has been left on an object and match them against another creature. It consists of an inkpad, parchment, and talcum powder.</p>
+			<p>This item allows you to capture the details of a fingerprint that has been left on an object and match them against another creature. It consists of an inkpad, parchment, and talcum powder.</p>
 		</description>
 		<setters>
 			<set name="category">Tools</set>
@@ -26,39 +26,46 @@
 			<set name="proficiency">ID_CSM_CBT_PROFICIENCY_TOOL_PROFICIENCY_FINGERPRINT_KIT</set>
 		</setters>
 	</element>
-    <element name="Tool Proficiency (Fingerprint Kit)" type="Proficiency" source="Cthulhu by Torchlight" id="ID_CSM_CBT_PROFICIENCY_TOOL_PROFICIENCY_FINGERPRINT_KIT">
+	<element name="Tool Proficiency (Fingerprint Kit)" type="Proficiency" source="Cthulhu by Torchlight" id="ID_CSM_CBT_PROFICIENCY_TOOL_PROFICIENCY_FINGERPRINT_KIT">
 		<supports>Tool, Kit</supports>
 		<description>
-			<div class="reference">
-				<div element="ID_CSM_CBT_ITEM_TOOL_FINGERPRINT_KIT" />
-			</div>
+			<ul class="unstyled">
+				<li style="margin-bottom:-1em"><strong>Ability:</strong> Intelligence</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Weight:</strong> 1 lb.</li>
+				<li><strong>Utilize:</strong> Reveal the fingerprint left behind on an object and sketch a copy (DC 20), or match a copied fingerprint against a humanoid creature's (DC 15).</li>
+			</ul>
+			<p>This item allows you to capture the details of a fingerprint that has been left on an object and match them against another creature. It consists of an inkpad, parchment, and talcum powder.</p>
 		</description>
 	</element>
-    <element name="Tool Expertise (Fingerprint Kit)" type="Class Feature" source="Cthulhu by Torchlight" id="ID_CSM_CBT_EXPERTISE_TOOL_FINGERPRINT_KIT">
+	<element name="Tool Expertise (Fingerprint Kit)" type="Proficiency" source="Cthulhu by Torchlight" id="ID_CSM_CBT_PROFICIENCY_TOOL_EXPERTISE_FINGERPRINT_KIT">
 		<supports>Expertise, Tool Expertise</supports>
 		<requirements>ID_CSM_CBT_PROFICIENCY_TOOL_PROFICIENCY_FINGERPRINT_KIT</requirements>
 		<description>
 			<p>Your proficiency bonus is doubled for any Fingerprint Kit check you make.</p>
 			<div class="reference">
-				<div element="ID_CSM_CBT_ITEM_TOOL_FINGERPRINT_KIT" />
+				<div element="ID_CSM_CBT_PROFICIENCY_TOOL_PROFICIENCY_FINGERPRINT_KIT" />
 			</div>
 		</description>
-		<sheet>
-        	<description>Your proficiency bonus is doubled for any Fingerprint Kit check you make.</description>
-		</sheet>
+		<sheet display="false" />
 		<rules>
 			<stat name="fingerprint kit:proficiency" value="proficiency" bonus="double" />
+			<grant type="Class Feature" id="ID_CSM_CBT_CLASS_FEATURE_TOOL_EXPERTISE_FINGERPRINT_KIT" />
 		</rules>
 	</element>
+	<element name="Tool Expertise (Fingerprint Kit)" type="Class Feature" source="Cthulhu by Torchlight" id="ID_CSM_CBT_CLASS_FEATURE_TOOL_EXPERTISE_FINGERPRINT_KIT">
+		<sheet>
+			<description>Your proficiency bonus is doubled for any Fingerprint Kit check you make.</description>
+		</sheet>
+	</element>
 
-    <element name="Witchboard" type="Item" source="Cthulhu by Torchlight" id="ID_CSM_CBT_ITEM_TOOL_WITCHBOARD">
+	<element name="Witchboard" type="Item" source="Cthulhu by Torchlight" id="ID_CSM_CBT_ITEM_TOOL_WITCHBOARD">
 		<description>
 			<ul class="unstyled">
 				<li style="margin-bottom:-1em"><strong>Ability:</strong> Charisma</li>
 				<li style="text-align:right; margin-top:-1em"><strong>Weight:</strong> 1 lb.</li>
 				<li><strong>Utilize:</strong> Exchange messages of up to 10 words with an Ethereal creature within 30 feet (DC 15).</li>
 			</ul>
-            <p>A witchboard is a slat of wood covered with letters, usually the Common alphabet though versions for different scripts are available. You can use it to contact Ethereal creatures, allowing limited conversations with them.</p>
+			<p>A witchboard is a slat of wood covered with letters, usually the Common alphabet though versions for different scripts are available. You can use it to contact Ethereal creatures, allowing limited conversations with them.</p>
 		</description>
 		<setters>
 			<set name="category">Tools</set>
@@ -68,33 +75,40 @@
 			<set name="proficiency">ID_CSM_CBT_PROFICIENCY_TOOL_PROFICIENCY_WITCHBOARD</set>
 		</setters>
 	</element>
-    <element name="Tool Proficiency (Witchboard)" type="Proficiency" source="Cthulhu by Torchlight" id="ID_CSM_CBT_PROFICIENCY_TOOL_PROFICIENCY_WITCHBOARD">
+	<element name="Tool Proficiency (Witchboard)" type="Proficiency" source="Cthulhu by Torchlight" id="ID_CSM_CBT_PROFICIENCY_TOOL_PROFICIENCY_WITCHBOARD">
 		<supports>Tool</supports>
 		<description>
-			<div class="reference">
-				<div element="ID_CSM_CBT_ITEM_TOOL_WITCHBOARD" />
-			</div>
+			<ul class="unstyled">
+				<li style="margin-bottom:-1em"><strong>Ability:</strong> Charisma</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Weight:</strong> 1 lb.</li>
+				<li><strong>Utilize:</strong> Exchange messages of up to 10 words with an Ethereal creature within 30 feet (DC 15).</li>
+			</ul>
+			<p>A witchboard is a slat of wood covered with letters, usually the Common alphabet though versions for different scripts are available. You can use it to contact Ethereal creatures, allowing limited conversations with them.</p>
 		</description>
 	</element>
-    <element name="Tool Expertise (Witchboard)" type="Class Feature" source="Cthulhu by Torchlight" id="ID_CSM_CBT_EXPERTISE_TOOL_WITCHBOARD">
+	<element name="Tool Expertise (Witchboard)" type="Proficiency" source="Cthulhu by Torchlight" id="ID_CSM_CBT_PROFICIENCY_TOOL_EXPERTISE_WITCHBOARD">
 		<supports>Expertise, Tool Expertise</supports>
-		<requirements>ID_CSM_CBT_PROFICIENCY_TOOL_PROFICIENCY_FINGERPRINT_KIT</requirements>
+		<requirements>ID_CSM_CBT_PROFICIENCY_TOOL_PROFICIENCY_WITCHBOARD</requirements>
 		<description>
 			<p>Your proficiency bonus is doubled for any Witchboard check you make.</p>
 			<div class="reference">
-				<div element="ID_CSM_CBT_ITEM_TOOL_WITCHBOARD" />
+				<div element="ID_CSM_CBT_PROFICIENCY_TOOL_PROFICIENCY_WITCHBOARD" />
 			</div>
 		</description>
-		<sheet>
-        	<description>Your proficiency bonus is doubled for any Witchboard check you make.</description>
-		</sheet>
+		<sheet display="false" />
 		<rules>
 			<stat name="witchboard:proficiency" value="proficiency" bonus="double" />
+			<grant type="Class Feature" id="ID_CSM_CBT_CLASS_FEATURE_TOOL_EXPERTISE_WITCHBOARD" />
 		</rules>
 	</element>
+	<element name="Tool Expertise (Witchboard)" type="Class Feature" source="Cthulhu by Torchlight" id="ID_CSM_CBT_CLASS_FEATURE_TOOL_EXPERTISE_WITCHBOARD">
+		<sheet>
+			<description>Your proficiency bonus is doubled for any Witchboard check you make.</description>
+		</sheet>
+	</element>
 
-    <!--Magic Items-->
-    <element name="Book of Dzyan" type="Magic Item" source="Cthulhu by Torchlight" id="ID_CSM_CBT_MAGIC_ITEM_BOOK_OF_DZYAN">
+	<!--Magic Items-->
+	<element name="Book of Dzyan" type="Magic Item" source="Cthulhu by Torchlight" id="ID_CSM_CBT_MAGIC_ITEM_BOOK_OF_DZYAN">
 		<description>
 			<p>This strange tome is reputed to have been originally penned by the first human civilization that long ago disappeared beneath the rising seas. It grants its bearer insights needed to peer into secretive realms, at the cost of a growing suspicion of others.</p>
 			<p><b><i>Language:</i></b> Celestial.</p>
@@ -282,5 +296,5 @@
 			<set name="attunement">true</set>
 		</setters>
 	</element>
-    
+	
 </elements>

@@ -3,7 +3,7 @@
 	<info>
 		<name>Slayer</name>
 		<description>Slayer Champion Way from The Lord of the Rings Roleplaying</description>
-		<update version="0.0.1">
+		<update version="0.0.2">
 			<file name="champion-slayer.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/lord-of-the-rings-roleplaying/archetypes/champion-slayer.xml" />
 		</update>
 	</info>
@@ -27,6 +27,7 @@
 	</element>
 
 	<element name="Sterner Than Steel" type="Archetype Feature" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_ARCHETYPE_FEATURE_SLAYER_STERNER_THAN_STEEL">
+		<requirements>!ID_FLP_LRRP_FEATURE_REPLACEMENT_SLAYER_STERNER_THAN_STEEL</requirements>
 		<description>
 			<p>When you choose this way at 3rd level, your hit point maximum increases by 3 and increases by 1 again whenever you gain a level in the Champion calling.</p>
 		</description>
@@ -39,6 +40,7 @@
 	</element>
 
 	<element name="Battle-Fury" type="Archetype Feature" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_ARCHETYPE_FEATURE_SLAYER_BATTLE_FURY">
+		<requirements>!ID_FLP_LRRP_FEATURE_REPLACEMENT_SLAYER_BATTLE_FURY</requirements>
 		<description>
 			<p>Starting at 3rd level, you can throw aside all concern for defence to attack with fierce desperation. When you make your first attack on your turn, you can decide to attack recklessly. Doing so gives you advantage on melee weapon attack rolls using Strength, a bonus to damage rolls equal to half your proficiency bonus (rounded down), and resistance to bludgeoning, piercing, and slashing damage until the start of your next turn, but attack rolls against you have advantage until your next turn.</p>
 		</description>
@@ -48,6 +50,7 @@
 	</element>
 
 	<element name="War-Hardened" type="Archetype Feature" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_ARCHETYPE_FEATURE_SLAYER_WAR_HARDENED">
+		<requirements>!ID_FLP_LRRP_FEATURE_REPLACEMENT_SLAYER_WAR_HARDENED</requirements>
 		<description>
 			<p>By 7th level, your instincts are so honed that you have advantage on initiative rolls, Strength checks, and Strength saving throws, and you cannot be surprised. To gain this benefit, you cannot be blinded, deafened, or incapacitated.</p>
 		</description>
@@ -55,5 +58,10 @@
 			<description>You have advantage on initiative rolls, Strength checks, and Strength saving throws, and you cannot be surprised. To gain this benefit, you cannot be blinded, deafened, or incapacitated.</description>
 		</sheet>
 	</element>
+
+	<!--Feature Replacement Grants-->
+	<element name="Sterner Than Steel Feature Replacement" type="Grants" source="Internal" id="ID_FLP_LRRP_FEATURE_REPLACEMENT_SLAYER_STERNER_THAN_STEEL" />
+	<element name="Battle-Fury Feature Replacement" type="Grants" source="Internal" id="ID_FLP_LRRP_FEATURE_REPLACEMENT_SLAYER_BATTLE_FURY" />
+	<element name="War-Hardened Feature Replacement" type="Grants" source="Internal" id="ID_FLP_LRRP_FEATURE_REPLACEMENT_SLAYER_WAR_HARDENED" />
 
 </elements>

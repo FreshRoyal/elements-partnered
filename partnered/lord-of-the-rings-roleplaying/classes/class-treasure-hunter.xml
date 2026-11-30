@@ -3,7 +3,7 @@
 	<info>
 		<name>Treasure Hunter</name>
 		<description>Treasure Hunter from The Lord of the Rings Roleplaying</description>
-		<update version="0.0.2">
+		<update version="0.0.3">
 			<file name="class-treasure-hunter.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/lord-of-the-rings-roleplaying/classes/class-treasure-hunter.xml" />
 		</update>
 	</info>
@@ -116,8 +116,8 @@
 		</description>
 		<sheet display="false" />
 		<rules>
-			<select type="Class Feature" name="Expertise (Treasure Hunter)" level="1" number="2" supports="Expertise"/>
-			<select type="Class Feature" name="Expertise (Treasure Hunter)" level="9" number="2" supports="Expertise"/>
+			<select type="Proficiency" name="Expertise (Treasure Hunter)" level="1" number="2" supports="Expertise"/>
+			<select type="Proficiency" name="Expertise (Treasure Hunter)" level="9" number="2" supports="Expertise"/>
 		</rules>
 	</element>
 

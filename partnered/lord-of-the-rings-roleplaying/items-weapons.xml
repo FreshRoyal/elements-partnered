@@ -3,7 +3,7 @@
 	<info>
 		<name>Weapons</name>
 		<description>Weapons from The Lord of the Rings Roleplaying</description>
-		<update version="0.0.1">
+		<update version="0.0.2">
 			<file name="items-weapons.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/lord-of-the-rings-roleplaying/items-weapons.xml" />
 		</update>
 	</info>
@@ -186,6 +186,27 @@
 			<grant name="ID_FLP_LRRP_PROFICIENCY_WEAPON_PROFICIENCY_BATTLE_AXE" type="Proficiency" />
 			<grant name="ID_FLP_LRRP_PROFICIENCY_WEAPON_PROFICIENCY_HEAVY_HAMMER" type="Proficiency" />
 			<grant name="ID_FLP_LRRP_PROFICIENCY_WEAPON_PROFICIENCY_MATTOCK" type="Proficiency" />
+			<grant name="ID_FLP_LRRP_PROFICIENCY_WEAPON_PROFICIENCY_SWORD" type="Proficiency" />
+			<grant name="ID_FLP_LRRP_PROFICIENCY_WEAPON_PROFICIENCY_LONG_SWORD" type="Proficiency" />
+		</rules>
+	</append>
+
+	<append id="ID_INTERNAL_PROFICIENCY_GROUP_AXES">
+		<rules>
+			<grant name="ID_FLP_LRRP_PROFICIENCY_WEAPON_PROFICIENCY_BATTLE_AXE" type="Proficiency" />
+			<grant name="ID_FLP_LRRP_PROFICIENCY_WEAPON_PROFICIENCY_AXE" type="Proficiency" />
+		</rules>
+	</append>
+
+	<append id="ID_INTERNAL_PROFICIENCY_GROUP_HAMMERS">
+		<rules>
+			<grant name="ID_FLP_LRRP_PROFICIENCY_WEAPON_PROFICIENCY_HAMMER" type="Proficiency" />
+			<grant name="ID_FLP_LRRP_PROFICIENCY_WEAPON_PROFICIENCY_HEAVY_HAMMER" type="Proficiency" />
+		</rules>
+	</append>
+
+	<append id="ID_INTERNAL_PROFICIENCY_GROUP_SWORDS">
+		<rules>
 			<grant name="ID_FLP_LRRP_PROFICIENCY_WEAPON_PROFICIENCY_SWORD" type="Proficiency" />
 			<grant name="ID_FLP_LRRP_PROFICIENCY_WEAPON_PROFICIENCY_LONG_SWORD" type="Proficiency" />
 		</rules>

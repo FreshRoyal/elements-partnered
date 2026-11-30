@@ -3,7 +3,7 @@
 	<info>
 		<name>Hobbit</name>
 		<description>Hobbit from The Lord of the Rings Roleplaying</description>
-		<update version="0.0.1">
+		<update version="0.0.2">
 			<file name="race-hobbit.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/lord-of-the-rings-roleplaying/races/race-hobbit.xml" />
 		</update>
 	</info>
@@ -67,6 +67,7 @@
 	</element>
 
 	<element name="Hobbit Elusiveness" type="Racial Trait" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_HOBBIT_HOBBIT_ELUSIVENESS">
+		<requirements>!ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_HOBBIT_HOBBIT_ELUSIVENESS</requirements>
 		<description>
 			<p>You have proficiency in the Stealth skill.</p>
 		</description>
@@ -78,6 +79,7 @@
 	</element>
 
 	<element name="Hobbit-Sense" type="Racial Trait" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_HOBBIT_HOBBIT_SENSE">
+		<requirements>!ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_HOBBIT_HOBBIT_HOBBIT_SENSE</requirements>
 		<description>
 			<p>You have advantage on all Intelligence, Wisdom, and Charisma saving throws against Shadow.</p>
 		</description>
@@ -87,6 +89,7 @@
 	</element>
 	
 	<element name="Pipe-Weed Lore" type="Racial Trait" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_HOBBIT_PIPE_WEED_LORE">
+		<requirements>!ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_HOBBIT_PIPE_WEED_LORE</requirements>
 		<description>
 			<p>You have proficiency with pipes.</p>
 		</description>
@@ -98,6 +101,7 @@
 	</element>
 
 	<element name="Unobtrusive" type="Racial Trait" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_HOBBIT_UNOBTRUSIVE">
+		<requirements>!ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_HOBBIT_UNOBTRUSIVENESS</requirements>
 		<description>
 			<p>You can move through the space of any creature that is of a size larger than yours.</p>
 		</description>
@@ -107,6 +111,7 @@
 	</element>
 
 	<element name="Subculture" type="Racial Trait" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_HOBBIT_SUBCULTURE">
+		<requirements>!ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_HOBBIT_SUBCULTURE</requirements>
 		<description>
 			<p>All Hobbits display the traits described so far, but in their wandering days the Shire-folk were divided into three distinct groups: the Fallohides, the Harfoots, and the Stoors. Although those branches today are blended together in most families, there is a tendency for an individual Hobbit to display some characteristics that can be traced back to one of the three ancestral origins. Choose one of these subcultures.</p>
 		</description>
@@ -133,6 +138,7 @@
 	</element>
 
 	<element name="Skill in Language and Song" type="Racial Trait" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_HOBBIT_FALLOHIDE_SKILL_IN_LANGUAGE_AND_SONG">
+		<requirements>!ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_HOBBIT_FALLOHIDE_SKILL_IN_LANGUAGE_AND_SONG</requirements>
 		<description>
 			<p>You have proficiency with the tools of your choice: calligrapher's supplies, cartographer's tools, or a musical instrument.</p>
 		</description>
@@ -168,6 +174,7 @@
 	</element>
 
 	<element name="Skillful with Tools" type="Racial Trait" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_HOBBIT_HARFOOT_SKILLFUL_WITH_TOOLS">
+		<requirements>!ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_HOBBIT_HARFOOT_SKILLFUL_WITH_TOOLS</requirements>
 		<description>
 			<p>You have proficiency with the artisan's tools of your choice: herbalism kit, mason's tools, or weaver's tools.</p>
 		</description>
@@ -195,6 +202,7 @@
 	</element>
 
 	<element name="Riverside Dweller" type="Racial Trait" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_HOBBIT_STOOR_RIVERSIDE_DWELLER">
+		<requirements>!ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_HOBBIT_STOOR_RIVERSIDE_DWELLER</requirements>
 		<description>
 			<p>You have proficiency with the tools of your choice: carpenter's tools, water vehicles, or woodcarver's tools.</p>
 		</description>
@@ -225,6 +233,7 @@
 	</element>
 
 	<element name="Bree-Hobbit Curiosity" type="Racial Trait" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_HOBBIT_BREE_HOBBIT_CURIOSITY">
+		<requirements>!ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_HOBBIT_BREE_HOBBIT_CURIOSITY</requirements>
 		<description>
 			<p>You have proficiency in the Insight skill. </p>
 		</description>
@@ -236,7 +245,15 @@
 		</rules>
 	</element>
 
-	<!--racial trait replacement grant-->
-	<element name="Hobbit Elusiveness Replacement" type="Grants" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_HOBBIT_HOBBIT_ELUSIVENESS" />
+	<!--Racial Trait Replacement Grants-->
+	<element name="Hobbit Elusiveness Trait Replacement" type="Grants" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_HOBBIT_HOBBIT_ELUSIVENESS" />
+	<element name="Hobbit-Sense Trait Replacement" type="Grants" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_HOBBIT_HOBBIT_HOBBIT_SENSE" />
+	<element name="Pipe-Weed Lore Trait Replacement" type="Grants" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_HOBBIT_PIPE_WEED_LORE" />
+	<element name="Unobtrusive Trait Replacement" type="Grants" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_HOBBIT_UNOBTRUSIVENESS" />
+	<element name="Subculture Trait Replacement" type="Grants" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_HOBBIT_SUBCULTURE" />
+	<element name="Skill in Language and Song Trait Replacement" type="Grants" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_HOBBIT_FALLOHIDE_SKILL_IN_LANGUAGE_AND_SONG" />
+	<element name="Skillful with Tools Trait Replacement" type="Grants" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_HOBBIT_HARFOOT_SKILLFUL_WITH_TOOLS" />
+	<element name="Riverside Dweller Trait Replacement" type="Grants" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_HOBBIT_STOOR_RIVERSIDE_DWELLER" />
+	<element name="Bree-Hobbit Curiosity Replacement" type="Grants" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_HOBBIT_BREE_HOBBIT_CURIOSITY" />
 	
 </elements>

@@ -27,6 +27,7 @@
 	</element>
 
 	<element name="Bonus Proficiency" type="Archetype Feature" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_ARCHETYPE_FEATURE_HUNTER_BONUS_PROFICIENCY">
+		<requirements>!ID_FLP_LRRP_FEATURE_REPLACEMENT_HUNTER_BONUS_PROFICIENCY</requirements>
 		<description>
 			<p>When you choose this oath at 3rd level, you gain proficiency in the Hunting skill. If you are already proficient, or when tracking your favoured foes, you add double your proficiency bonus to checks you make with it.</p>
 		</description>
@@ -39,6 +40,7 @@
 	</element>
 
 	<element name="Hunter's Prey" type="Archetype Feature" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_ARCHETYPE_FEATURE_HUNTER_HUNTERS_PREY">
+		<requirements>!ID_FLP_LRRP_FEATURE_REPLACEMENT_HUNTER_HUNTERS_PREY</requirements>
 		<description>
 			<p>At 3rd level, you gain one of the following features of your choice.</p>
 			<p><strong>Foe-Hammer:</strong> Your tenacity can wear down the most potent foes. When you hit a creature with a weapon attack, you can roll one additional weapon damage die on the damage roll if it's below its hit points maximum. You can deal this extra damage only once per turn.</p>
@@ -79,6 +81,7 @@
 	</element>
 
 	<element name="Defensive Tactics" type="Archetype Feature" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_ARCHETYPE_FEATURE_HUNTER_DEFENSIVE_TACTICS">
+		<requirements>!ID_FLP_LRRP_FEATURE_REPLACEMENT_HUNTER_DEFENSIVE_TACTICS</requirements>
 		<description>
 			<p>At 7th level, you gain one of the following features of your choice.</p>
 			<p><strong>Multiattack Defence:</strong> When a creature hits or misses you with an attack, you add your proficiency bonus to your AC against all subsequent attacks made by that creature for the rest of the turn.</p>
@@ -118,5 +121,10 @@
 			<description>You can use the Disengage action as a bonus action on your turn.</description>
 		</sheet>
 	</element>
+
+	<!--Feature Replacement Grants-->
+	<element name="Bonus Proficiency Feature Replacement" type="Grants" source="Internal" id="ID_FLP_LRRP_FEATURE_REPLACEMENT_HUNTER_BONUS_PROFICIENCY" />
+	<element name="Hunter's Prey Feature Replacement" type="Grants" source="Internal" id="ID_FLP_LRRP_FEATURE_REPLACEMENT_HUNTER_HUNTERS_PREY" />
+	<element name="Defensive Tactics Feature Replacement" type="Grants" source="Internal" id="ID_FLP_LRRP_FEATURE_REPLACEMENT_HUNTER_DEFENSIVE_TACTICS" />
 
 </elements>

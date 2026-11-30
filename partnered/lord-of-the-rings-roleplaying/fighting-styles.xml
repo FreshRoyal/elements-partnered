@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Fighting Styles</name>
+		<description>Fighting Styles from The Lord of the Rings Roleplaying</description>
+		<update version="0.0.1">
+			<file name="fighting-styles.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/lord-of-the-rings-roleplaying/fighting-styles.xml" />
+		</update>
+	</info>
+
+	<element name="Archery" type="Class Feature" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_CLASS_FEATURE_FIGHTINGSTYLE_ARCHERY">
+		<requirements>!(ID_WOTC_PHB_CLASS_FEATURE_FIGHTING_STYLE_ARCHERY||ID_WOTC_PHB24_FEAT_ARCHERY)</requirements>
+		<supports>Fighting Style, LRRP Champion, LRRP Warden, LRRP Herald</supports>
+		<description>
+			<p>You gain a +2 bonus to attack rolls you make with ranged weapons.</p>
+		</description>
+		<sheet>
+			<description>You gain a +2 bonus to attack rolls you make with ranged weapons.</description>
+		</sheet>
+		<rules>
+			<stat name="ranged:attack" value="2" />
+		</rules>
+	</element>
+
+	<element name="Defence" type="Class Feature" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_CLASS_FEATURE_FIGHTINGSTYLE_DEFENCE">
+		<requirements>!(ID_WOTC_PHB_CLASS_FEATURE_FIGHTING_STYLE_DEFENSE||ID_WOTC_PHB24_FEAT_DEFENSE)</requirements>
+		<supports>Fighting Style, LRRP Champion, LRRP Captain</supports>
+		<description>
+			<p>While you are wearing armor, you gain a +1 bonus to AC.</p>
+		</description>
+		<sheet>
+			<description>While you are wearing armor, you gain a +1 bonus to AC.</description>
+		</sheet>
+		<rules>
+			<stat name="ac:misc" value="1" bonus="fighting style" equipped="[armor:any]" alt="Defense (Fighting Style)" />
+		</rules>
+	</element>
+
+	<element name="Duelling" type="Class Feature" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_CLASS_FEATURE_FIGHTING_STYLE_DUELING">
+		<requirements>!(ID_WOTC_PHB_CLASS_FEATURE_FIGHTINGSTYLE_DUELLING||ID_WOTC_PHB24_FEAT_DUELING)</requirements>
+		<supports>Fighting Style, LRRP Champion, LRRP Captain, LRRP Warden, LRRP Herald</supports>
+		<description>
+			<p>When you are wielding a melee weapon in one hand and no other weapons, you gain a +2 bonus to damage rolls with that weapon.</p>
+		</description>
+		<sheet>
+			<description>When you are wielding a melee weapon in one hand and no other weapons, you gain a +2 bonus to damage rolls with that weapon.</description>
+		</sheet>
+	</element>
+
+	<element name="Great Weapon Fighting" type="Class Feature" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_CLASS_FEATURE_FIGHTING_STYLE_GREAT_WEAPON_FIGHTING">
+		<requirements>!(ID_WOTC_PHB_CLASS_FEATURE_FIGHTINGSTYLE_GREAT_WEAPON_FIGHTING||ID_WOTC_PHB24_FEAT_GREAT_WEAPON_FIGHTING)</requirements>
+		<supports>Fighting Style, LRRP Champion, LRRP Captain</supports>
+		<description>
+			<p>When you roll damage for an attack you make with a melee weapon that you are wielding with two hands, you can treat any roll of 4 or less on a damage die as a 5. The weapon must have the two-handed or versatile property for you to gain this benefit.</p>
+		</description>
+		<sheet>
+			<description>When you roll damage for an attack you make with a melee weapon that you are wielding with two hands, you can treat any roll of 4 or less on a damage die as a 5. The weapon must have the two-handed or versatile property for you to gain this benefit.</description>
+		</sheet>
+	</element>
+
+	<element name="Protection" type="Class Feature" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_CLASS_FEATURE_FIGHTING_STYLE_PROTECTION">
+		<requirements>!(ID_WOTC_PHB_CLASS_FEATURE_FIGHTINGSTYLE_PROTECTION||ID_WOTC_PHB24_FEAT_PROTECTION)</requirements>
+		<supports>Fighting Style, LRRP Champion, LRRP Captain, LRRP Warden, LRRP Herald</supports>
+		<description>
+			<p>When a creature you can see hits you or a target other than you that is within 5 feet of you with a melee attack, you can use your reaction to add your proficiency bonus to the target's AC for that attack, potentially causing the attack to miss. You must be wielding a shield or a finesse weapon.</p>
+		</description>
+		<sheet action="Reaction">
+			<description>When a creature you can see hits you or a target other than you that is within 5 ft of you with a melee attack, you can add a +{{proficiency}} bonus to the target's AC for that attack, potentially causing the attack to miss. You must be wielding a shield or a finesse weapon.</description>
+		</sheet>
+	</element>
+
+	<element name="Two-Weapon Fighting" type="Class Feature" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_CLASS_FEATURE_FIGHTINGSTYLE_TWO_WEAPON_FIGHTING">
+		<requirements>!(ID_WOTC_PHB_CLASS_FEATURE_FIGHTINGSTYLE_TWOWEAPON_FIGHTING||ID_WOTC_PHB24_FEAT_TWOWEAPON_FIGHTING)</requirements>
+		<supports>Fighting Style, LRRP Champion, LRRP Warden, LRRP Herald</supports>
+		<description>
+			<p>When you engage in two-weapon fighting, you can add your ability modifier to the damage of the second attack.</p>
+		</description>
+		<sheet>
+			<description>When you engage in two-weapon fighting, you can add your ability modifier to the damage of the second attack.</description>
+		</sheet>
+	</element>
+	
+</elements>

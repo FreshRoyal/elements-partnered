@@ -3,7 +3,7 @@
 	<info>
 		<name>Man of Bree</name>
 		<description>Man of Bree from The Lord of the Rings Roleplaying</description>
-		<update version="0.0.1">
+		<update version="0.0.2">
 			<file name="race-man-of-bree.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/lord-of-the-rings-roleplaying/races/race-man-of-bree.xml" />
 		</update>
 	</info>
@@ -63,6 +63,7 @@
 	</element>
 
 	<element name="Pipe-Weed Lore" type="Racial Trait" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_MAN_OF_BREE_PIPE_WEED_LORE">
+		<requirements>!ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_MAN_OF_BREE_PIPE_WEED_LORE</requirements>
 		<description>
 			<p>You have proficiency with pipes.</p>
 		</description>
@@ -74,6 +75,7 @@
 	</element>
 	
 	<element name="See Through a Brick Wall in Time" type="Racial Trait" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_MAN_OF_BREE_SEE_THROUGH_A_BRICK_WALL_IN_TIME">
+		<requirements>!ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_MAN_OF_BREE_SEE_THROUGH_A_BRICK_WALL_IN_TIME</requirements>
 		<description>
 			<p>You have proficiency in the Insight skill. </p>
 		</description>
@@ -85,6 +87,7 @@
 	</element>
 
 	<element name="Starting Virtue" type="Racial Trait" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_MAN_OF_BREE_STARTING_VIRTUE">
+		<requirements>!ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_MAN_OF_BREE_STARTING_VIRTUE</requirements>
 		<description>
 			<p>You gain one cultural virtue of your choice. </p>
 		</description>
@@ -93,5 +96,10 @@
 			<select type="Feat" name="Virtue (Starting Virtue)" supports="LRRP Cultural Virtue" />
 		</rules>
 	</element>
+
+	<!--Racial Trait Replacement Grants-->
+	<element name="Pipe-Weed Lore Trait Replacement" type="Grants" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_MAN_OF_BREE_PIPE_WEED_LORE" />
+	<element name="See Through a Brick Wall in Time Trait Replacement" type="Grants" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_MAN_OF_BREE_SEE_THROUGH_A_BRICK_WALL_IN_TIME" />
+	<element name="Starting Virtue Trait Replacement" type="Grants" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_MAN_OF_BREE_STARTING_VIRTUE" />
 
 </elements>

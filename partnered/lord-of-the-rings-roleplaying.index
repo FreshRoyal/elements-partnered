@@ -2,13 +2,14 @@
 <index>
 	<info>
 		<name>The Lord of the Rings Roleplaying by Free League Publishing</name>
-		<update version="1.0.0">
+		<update version="1.0.1">
 			<file name="lord-of-the-rings-roleplaying.index" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/lord-of-the-rings-roleplaying.index" />
 		</update>
 	</info>
 	<files>
 		<file name="crafts.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/lord-of-the-rings-roleplaying/crafts.xml" />
 		<file name="feats.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/lord-of-the-rings-roleplaying/feats.xml" />
+		<file name="fighting-styles.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/lord-of-the-rings-roleplaying/fighting-styles.xml" />
 		<file name="items-armor.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/lord-of-the-rings-roleplaying/items-armor.xml" />
 		<file name="items-gear.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/lord-of-the-rings-roleplaying/items-gear.xml" />
 		<file name="items-packs.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/lord-of-the-rings-roleplaying/items-packs.xml" />

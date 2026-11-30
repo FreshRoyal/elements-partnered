@@ -3,7 +3,7 @@
 	<info>
 		<name>Thane</name>
 		<description>Thane Captain Title from The Lord of the Rings Roleplaying</description>
-		<update version="0.0.1">
+		<update version="0.0.2">
 			<file name="captain-thane.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/lord-of-the-rings-roleplaying/archetypes/captain-thane.xml" />
 		</update>
 	</info>
@@ -25,6 +25,7 @@
 	</element>
 
 	<element name="Bright Blade" type="Archetype Feature" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_ARCHETYPE_FEATURE_THANE_BRIGHT_BLADE">
+		<requirements>!ID_FLP_LRRP_FEATURE_REPLACEMENT_THANE_BRIGHT_BLADE</requirements>
 		<description>
 			<p>Starting at 3rd level, as a bonus action, you can imbue a melee weapon that you are holding with your bravery. For 1 minute, you add your Charisma modifier to attack rolls made with that weapon (with a minimum bonus of +1). For the duration of the effect, when you hit a creature, the next attack roll against the target made by an attacker other than you has advantage if the attack is made before the start of your next turn. If you are no longer holding or carrying this weapon, or if you fall unconscious, this effect ends.</p>
 			<p class="indent">You must then finish a short or long rest to use this feature again.</p>
@@ -39,6 +40,7 @@
 	</element>
 
 	<element name="Tireless Leader" type="Archetype Feature" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_ARCHETYPE_FEATURE_THANE_TIRELESS_LEADER">
+		<requirements>!ID_FLP_LRRP_FEATURE_REPLACEMENT_THANE_TIRELESS_LEADER</requirements>
 		<description>
 			<p>Starting at 7th level, you and friendly creatures within 10 feet of you suffer the effects of exhaustion as if it was one level lower (no effects at level 1, disadvantage on ability checks at level 2, and so on).</p>
 		</description>
@@ -46,5 +48,9 @@
 			<description>You and friendly creatures within 10 feet of you suffer the effects of exhaustion as if it was one level lower.</description>
 		</sheet>
 	</element>
+
+	<!--Feature Replacement Grants-->
+	<element name="Bright Blade Feature Replacement" type="Grants" source="Internal" id="ID_FLP_LRRP_FEATURE_REPLACEMENT_THANE_BRIGHT_BLADE" />
+	<element name="Tireless Leader Feature Replacement" type="Grants" source="Internal" id="ID_FLP_LRRP_FEATURE_REPLACEMENT_THANE_TIRELESS_LEADER" />
 
 </elements>

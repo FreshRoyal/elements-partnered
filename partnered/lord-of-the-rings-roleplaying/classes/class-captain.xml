@@ -3,7 +3,7 @@
 	<info>
 		<name>Captain</name>
 		<description>Captain from The Lord of the Rings Roleplaying</description>
-		<update version="0.0.2">
+		<update version="0.0.3">
 			<file name="class-captain.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/lord-of-the-rings-roleplaying/classes/class-captain.xml" />
 		</update>
 	</info>
@@ -132,18 +132,6 @@
 			<select type="Class Feature" name="Fighting Style (Captain)" supports="Fighting Style,LRRP Captain" level="2"/>
 		</rules>
 	</element>
-	<append id="ID_WOTC_PHB_CLASS_FEATURE_FIGHTINGSTYLE_DEFENSE">
-		<supports>LRRP Captain</supports>
-	</append>
-	<append id="ID_WOTC_PHB_CLASS_FEATURE_FIGHTINGSTYLE_DUELING">
-		<supports>LRRP Captain</supports>
-	</append>
-	<append id="ID_WOTC_PHB_CLASS_FEATURE_FIGHTINGSTYLE_GREAT_WEAPON_FIGHTING">
-		<supports>LRRP Captain</supports>
-	</append>
-	<append id="ID_WOTC_PHB_CLASS_FEATURE_FIGHTINGSTYLE_PROTECTION">
-		<supports>LRRP Captain</supports>
-	</append>
 
 	<element name="Craft or Virtue" type="Class Feature" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_CLASS_FEATURE_CAPTAIN_CRAFT_OR_VIRTUE">
 		<requirements>!ID_FLP_LRRP_FEATURE_REPLACEMENT_CAPTAIN_CRAFT_OR_VIRTUE</requirements>

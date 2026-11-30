@@ -3,7 +3,7 @@
 	<info>
 		<name>Counsellor</name>
 		<description>Counsellor Messenger Path from The Lord of the Rings Roleplaying</description>
-		<update version="0.0.1">
+		<update version="0.0.2">
 			<file name="messenger-counsellor.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/lord-of-the-rings-roleplaying/archetypes/messenger-counsellor.xml" />
 		</update>
 	</info>
@@ -27,6 +27,7 @@
 	</element>
 
 	<element name="Bonus Proficiencies" type="Archetype Feature" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_ARCHETYPE_FEATURE_COUNSELLOR_BONUS_PROFICIENCIES">
+		<requirements>!ID_FLP_LRRP_FEATURE_REPLACEMENT_COUNSELLOR_BONUS_PROFICIENCIES</requirements>
 		<description>
 			<p>When you choose this path at 3rd level, you become proficient in two of the following skills of your choice: Deception, Insight, Intimidation, Performance, Persuasion, and Riddle. If you are already proficient in any one of them, you add double your proficiency bonus to checks you make with it.</p>
 		</description>
@@ -104,6 +105,7 @@
 	</element>
 	
 	<element name="Words of Guard and Guiding" type="Archetype Feature" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_ARCHETYPE_FEATURE_COUNSELLOR_WORDS_OF_GUARD_AND_GUIDING">
+		<requirements>!ID_FLP_LRRP_FEATURE_REPLACEMENT_COUNSELLOR_WORDS_OF_GUARD_AND_GUARDING</requirements>
 		<description>
 			<p>Starting at 3rd level, you can use a bonus action to make a Charisma check or take the Help action. In addition, whenever you use the Help action to aid an ally in attacking a creature, the target of the attack can be within 30 feet of you rather than within 5 feet of you, if the ally can hear and understand you.</p>
 		</description>
@@ -113,6 +115,7 @@
 	</element>
 
 	<element name="A Dangerous Gift" type="Archetype Feature" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_ARCHETYPE_FEATURE_COUNSELLOR_A_DANGEROUS_GIFT">
+		<requirements>!ID_FLP_LRRP_FEATURE_REPLACEMENT_COUNSELLOR_A_DANGEROUS_GIFT</requirements>
 		<description>
 			<p>Starting at 7th level, you have advantage on Intelligence (Riddle) and Wisdom (Insight) checks. In addition, you can reroll a single ability check that you fail during the Interaction stage of a council.</p>
 		</description>
@@ -120,5 +123,10 @@
 			<description>You have advantage on Intelligence (Riddle) and Wisdom (Insight) checks. In addition, you can reroll a single ability check that you fail during the Interaction stage of a council.</description>
 		</sheet>
 	</element>
+
+	<!--Feature Replacement Grants-->
+	<element name="Bonus Proficiencies Feature Replacement" type="Grants" source="Internal" id="ID_FLP_LRRP_FEATURE_REPLACEMENT_COUNSELLOR_BONUS_PROFICIENCIES" />
+	<element name="Words of Guard and Guiding Feature Replacement" type="Grants" source="Internal" id="ID_FLP_LRRP_FEATURE_REPLACEMENT_COUNSELLOR_WORDS_OF_GUARD_AND_GUARDING" />
+	<element name="A Dangerous Gift Feature Replacement" type="Grants" source="Internal" id="ID_FLP_LRRP_FEATURE_REPLACEMENT_COUNSELLOR_A_DANGEROUS_GIFT" />
 
 </elements>

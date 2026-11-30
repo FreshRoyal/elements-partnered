@@ -3,7 +3,7 @@
 	<info>
 		<name>Healing</name>
 		<description>Healing Scholar Tradition from The Lord of the Rings Roleplaying</description>
-		<update version="0.0.1">
+		<update version="0.0.2">
 			<file name="scholar-healing.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/lord-of-the-rings-roleplaying/archetypes/scholar-healing.xml" />
 		</update>
 	</info>
@@ -27,6 +27,7 @@
 	</element>
 
 	<element name="Bonus Proficiencies" type="Archetype Feature" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_ARCHETYPE_FEATURE_HEALING_BONUS_PROFICIENCIES">
+		<requirements>!ID_FLP_LRRP_FEATURE_REPLACEMENT_HEALING_BONUS_PROFICIENCIES</requirements>
 		<description>
 			<p>When you choose this tradition at 3rd level, you gain proficiency in the Medicine skill and with the herbalism kit. If you are already proficient in any one of them, you add double your proficiency bonus to checks you make with it.</p>
 		</description>
@@ -49,23 +50,12 @@
 	</element>
 	<element name="Herbalism Kit Expertise" type="Grants" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_GRANTS_PROFICIENCY_TOOL_HERBALISM_KIT_EXPERTISE">
 		<rules>
-		   <grant type="Archetype Feature" id="ID_FLP_LRRP_ARCHETYPE_FEATURE_HEALING_BONUS_PROFICIENCIES_DOUBLE" requirements="!ID_FLP_LRRP_GRANTS_PROFICIENCY_TOOL_HERBALISM_KIT" />
-		</rules>
-	</element>
-	<element name="Bonus Proficiencies (Healing)" type="Archetype Feature" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_ARCHETYPE_FEATURE_HEALING_BONUS_PROFICIENCIES_DOUBLE">
-		<compendium display="false" />
-		<description>
-			<p>Your proficiency bonus is doubled for any Herbalism Kit check you make.</p>
-		</description>
-		<sheet alt="Bonus Proficiencies">
-			<description>Your proficiency bonus is doubled for any Herbalism Kit check you make.</description>
-		</sheet>
-		<rules>
-			<stat name="herbalism kit:proficiency" value="proficiency" bonus="double" />
+		   <grant type="Archetype Feature" id="ID_ALE_PROFICIENCY_TOOL_EXPERTISE_HERBALISM_KIT" requirements="!ID_FLP_LRRP_GRANTS_PROFICIENCY_TOOL_HERBALISM_KIT" />
 		</rules>
 	</element>
 
 	<element name="Wise Leechcraft" type="Archetype Feature" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_ARCHETYPE_FEATURE_HEALING_WISE_LEECHCRAFT">
+		<requirements>!ID_FLP_LRRP_FEATURE_REPLACEMENT_HEALING_WISE_LEECHCRAFT</requirements>
 		<description>
 			<p>Also starting at 3rd level, you add your Wisdom modifier (minimum of +1) to your Intelligence (Medicine) checks, to the hit points regained for each Hit Die spent by any creature you choose as the target of your Hands of a Healer, and to the number of uses of your Rhymes of Lore. The Lore dice granted by these additional uses can only be added to Intelligence (Medicine) checks.</p>
 			<p class="indent">In addition, when a creature would roll a Lore die it gained from you on an Intelligence (Medicine) check, it instead uses the highest number possible for the die.</p>
@@ -81,6 +71,7 @@
 	</element>
 
 	<element name="A Cure for Weariness" type="Archetype Feature" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_ARCHETYPE_FEATURE_HEALING_A_CURE_FOR_WEARINESS">
+		<requirements>!ID_FLP_LRRP_FEATURE_REPLACEMENT_HEALING_A_CURE_FOR_WEARINESS</requirements>
 		<description>
 			<p>Beginning at 7th level, the healing you impart on others also shakes off their weariness. During a short rest, you can reduce a creature's exhaustion level by one. You can use this feature a number of times equal to your Wisdom modifier (minimum of once). You regain any expended uses when you finish a long rest.</p>
 		</description>
@@ -92,5 +83,10 @@
 			<stat name="lrrp:a cure for weariness:usage" value="1" bonus="bonus" />
 		</rules>
 	</element>
+
+	<!--Feature Replacement Grants-->
+	<element name="Bonus Proficiencies Feature Replacement" type="Grants" source="Internal" id="ID_FLP_LRRP_FEATURE_REPLACEMENT_HEALING_BONUS_PROFICIENCIES" />
+	<element name="Wise Leechcraft Feature Replacement" type="Grants" source="Internal" id="ID_FLP_LRRP_FEATURE_REPLACEMENT_HEALING_WISE_LEECHCRAFT" />
+	<element name="A Cure for Weariness Feature Replacement" type="Grants" source="Internal" id="ID_FLP_LRRP_FEATURE_REPLACEMENT_HEALING_A_CURE_FOR_WEARINESS" />
 
 </elements>

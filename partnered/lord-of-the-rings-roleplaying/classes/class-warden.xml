@@ -3,7 +3,7 @@
 	<info>
 		<name>Warden</name>
 		<description>Warden from The Lord of the Rings Roleplaying</description>
-		<update version="0.0.2">
+		<update version="0.0.3">
 			<file name="class-warden.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/lord-of-the-rings-roleplaying/classes/class-warden.xml" />
 		</update>
 	</info>

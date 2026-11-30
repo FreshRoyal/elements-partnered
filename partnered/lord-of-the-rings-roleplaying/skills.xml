@@ -3,7 +3,7 @@
 	<info>
 		<name>New Skills</name>
 		<description>New Skills from The Lord of the Rings Roleplaying</description>
-		<update version="0.0.6">
+		<update version="0.0.7">
 			<file name="skills.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/lord-of-the-rings-roleplaying/skills.xml" />
 		</update>
 	</info>
@@ -23,6 +23,7 @@
 		<description>
 			<p><em>The Lord of the Rings Roleplaying</em> does not use the Arcana or Religion skills. The History skill is renamed Old Lore, and a new skill, Riddle, is added, given the importance of this custom among many cultures of Middle-earth. The Survival skill is replaced by three focused skills to highlight the importance of journeys in this setting: Explore, Hunting, and Travel.</p>
 			<p class="indent">Finally, to preserve balance between abilities, while playing <em>The Lord of the Rings Roleplaying</em> we recommend applying the Medicine skill to Intelligence checks rather than Wisdom checks: for this reason, in the following pages the skill is indicated as Intelligence (Medicine).</p>
+			<p><b>Note:</b> You can enable the ability to display your Intelligence (Medicine) check modifier by equiping an Optional Rule in the "Equipment" tab, under "Additional Features."</p>
 		</description>
 		<setters>
 			<set name="short">You have access to the Riddle, Explore, Hunting, and Travel skills from <em>The Lord of the Rings Roleplaying™</em>.</set>
@@ -38,7 +39,7 @@
 	<!--Intelligence (Old Lore) Information-->
 	<element name="Old Lore (Intelligence)" type="Information" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_INFORMATION_OLD_LORE_INTELLIGENCE">
 		<description>
-			<p><b>Note:</b> Old Lore is just the History skill from the core rules but renamed.</p>
+			<p><b>Note:</b> The Old Lore skill is a renamed version of the History skill from the core rules.</p>
 			<p>An Intelligence (Old Lore) check measures the ability of a Player-hero to recall obscure information from bygone days, such as knowledge of the ancient tales of the Elder Days, the annals of kings and rulers, family genealogies, and recollections of deeds and places lost to common lore. This knowledge may derive from different sources, from stories heard around the fire to the dusty records of a chronicler.</p>
 			<p class="flavor">He knew many histories and legends of long ago, of Elves and Men and the good and evil deeds of the Elder Days.</p>
 		</description>
@@ -75,8 +76,8 @@
 
     <element name="Explore Proficiency Double" type="Grants" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_GRANTS_PROFICIENCY_SKILL_EXPLORE_DOUBLE">
         <rules>
-            <stat name="lrrp:explore:proficiency" value="proficiency" bonus="double" requirements="!ID_FLP_LRRP_GRANTS_PROFICIENCY_SKILL_EXPLORE" alt="Double Proficiency" />
-        </rules>
+			<grant type="Proficiency" id="ID_FLP_LRRP_PROFICIENCY_SKILL_EXPERTISE_EXPLORE" requirements="!ID_FLP_LRRP_GRANTS_PROFICIENCY_SKILL_EXPLORE" />
+		</rules>
     </element>
 
 	<element name="Skill Expertise (Explore)" type="Proficiency" source="Internal" id="ID_FLP_LRRP_PROFICIENCY_SKILL_EXPERTISE_EXPLORE">
@@ -90,7 +91,7 @@
 		</description>
 		<sheet display="false" />
 		<rules>
-			<stat name="lrrp:explore:proficiency" value="proficiency" bonus="double" />
+			<grant type="Proficiency" id="ID_FLP_LRRP_PROFICIENCY_SKILL_EXPERTISE_EXPLORE" />
 		</rules>
 	</element>
 
@@ -146,8 +147,8 @@
 
     <element name="Hunting Proficiency Double" type="Grants" source="The Lord of the Rings Roleplaying" id="ID_INTERNAL_GRANTS_PROFICIENCY_SKILL_HUNTING_DOUBLE">
         <rules>
-            <stat name="lrrp:hunting:proficiency" value="proficiency" bonus="double" requirements="!ID_FLP_LRRP_GRANTS_PROFICIENCY_SKILL_HUNTING" alt="Double Proficiency" />
-        </rules>
+			<grant type="Proficiency" id="ID_FLP_LRRP_PROFICIENCY_SKILL_EXPERTISE_HUNTING" requirements="!ID_FLP_LRRP_GRANTS_PROFICIENCY_SKILL_HUNTING" />
+		</rules>
     </element>
 
 	<element name="Skill Expertise (Hunting)" type="Proficiency" source="Internal" id="ID_FLP_LRRP_PROFICIENCY_SKILL_EXPERTISE_HUNTING">
@@ -175,7 +176,7 @@
 			</div>
 		</description>
 		<sheet display="false" />
-		<rules>
+		 <rules>
 			<grant type="Proficiency" id="ID_FLP_LRRP_PROFICIENCY_SKILL_EXPERTISE_HUNTING" />
 		</rules>
 	</element>
@@ -216,9 +217,9 @@
     </element>
 
     <element name="Riddle Proficiency Double" type="Grants" source="The Lord of the Rings Roleplaying" id="ID_INTERNAL_GRANTS_PROFICIENCY_SKILL_RIDDLE_DOUBLE">
-        <rules>
-            <stat name="lrrp:riddle:proficiency" value="proficiency" bonus="double" requirements="!ID_FLP_LRRP_GRANTS_PROFICIENCY_SKILL_RIDDLE" alt="Double Proficiency" />
-        </rules>
+         <rules>
+			<grant type="Proficiency" id="ID_FLP_LRRP_PROFICIENCY_SKILL_EXPERTISE_RIDDLE" requirements="!ID_FLP_LRRP_GRANTS_PROFICIENCY_SKILL_RIDDLE" />
+		</rules>
     </element>
 
 	<element name="Skill Expertise (Riddle)" type="Proficiency" source="Internal" id="ID_FLP_LRRP_PROFICIENCY_SKILL_EXPERTISE_RIDDLE">
@@ -246,7 +247,7 @@
 			</div>
 		</description>
 		<sheet display="false" />
-		<rules>
+		 <rules>
 			<grant type="Proficiency" id="ID_FLP_LRRP_PROFICIENCY_SKILL_EXPERTISE_RIDDLE" />
 		</rules>
 	</element>
@@ -287,9 +288,9 @@
     </element>
 
     <element name="Travel Proficiency Double" type="Grants" source="The Lord of the Rings Roleplaying" id="ID_INTERNAL_GRANTS_PROFICIENCY_SKILL_TRAVEL_DOUBLE">
-        <rules>
-            <stat name="lrrp:travel:proficiency" value="proficiency" bonus="double" requirements="!ID_FLP_LRRP_GRANTS_PROFICIENCY_SKILL_TRAVEL" alt="Double Proficiency" />
-        </rules>
+         <rules>
+			<grant type="Proficiency" id="ID_FLP_LRRP_PROFICIENCY_SKILL_EXPERTISE_TRAVEL" requirements="!ID_FLP_LRRP_GRANTS_PROFICIENCY_SKILL_TRAVEL" />
+		</rules>
     </element>
 
 	<element name="Skill Expertise (Travel)" type="Proficiency" source="Internal" id="ID_FLP_LRRP_PROFICIENCY_SKILL_EXPERTISE_TRAVEL">
@@ -317,8 +318,8 @@
 			</div>
 		</description>
 		<sheet display="false" />
-		<rules>
-			<stat name="lrrp:travel:proficiency" value="proficiency" bonus="double" />
+		 <rules>
+			<grant type="Proficiency" id="ID_FLP_LRRP_PROFICIENCY_SKILL_EXPERTISE_TRAVEL" />
 		</rules>
 	</element>
 

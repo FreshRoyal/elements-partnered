@@ -3,7 +3,7 @@
 	<info>
 		<name>Champion</name>
 		<description>Champion from The Lord of the Rings Roleplaying</description>
-		<update version="0.0.2">
+		<update version="0.0.3">
 			<file name="class-champion.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/lord-of-the-rings-roleplaying/classes/class-champion.xml" />
 		</update>
 	</info>
@@ -114,24 +114,6 @@
 			<select type="Class Feature" name="Fighting Style (Champion)" supports="Fighting Style,LRRP Champion" level="1"/>
 		</rules>
 	</element>
-	<append id="ID_WOTC_PHB_CLASS_FEATURE_FIGHTINGSTYLE_ARCHERY">
-		<supports>LRRP Champion</supports>
-	</append>
-	<append id="ID_WOTC_PHB_CLASS_FEATURE_FIGHTINGSTYLE_DEFENSE">
-		<supports>LRRP Champion</supports>
-	</append>
-	<append id="ID_WOTC_PHB_CLASS_FEATURE_FIGHTINGSTYLE_DUELING">
-		<supports>LRRP Champion</supports>
-	</append>
-	<append id="ID_WOTC_PHB_CLASS_FEATURE_FIGHTINGSTYLE_GREAT_WEAPON_FIGHTING">
-		<supports>LRRP Champion</supports>
-	</append>
-	<append id="ID_WOTC_PHB_CLASS_FEATURE_FIGHTINGSTYLE_PROTECTION">
-		<supports>LRRP Champion</supports>
-	</append>
-	<append id="ID_WOTC_PHB_CLASS_FEATURE_FIGHTINGSTYLE_TWOWEAPON_FIGHTING">
-		<supports>LRRP Champion</supports>
-	</append>
 
 	<element name="Surge of Vigour" type="Class Feature" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_CLASS_FEATURE_CHAMPION_SURGE_OF_VIGOUR">
 		<requirements>!ID_FLP_LRRP_FEATURE_REPLACEMENT_CHAMPION_SURGE_OF_VIGOUR</requirements>

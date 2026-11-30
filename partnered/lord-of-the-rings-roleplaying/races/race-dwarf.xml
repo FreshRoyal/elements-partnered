@@ -3,7 +3,7 @@
 	<info>
 		<name>Dwarf</name>
 		<description>Dwarf from The Lord of the Rings Roleplaying</description>
-		<update version="0.0.1">
+		<update version="0.0.2">
 			<file name="race-dwarf.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/lord-of-the-rings-roleplaying/races/race-dwarf.xml" />
 		</update>
 	</info>
@@ -65,6 +65,7 @@
 	</element>
 
 	<element name="Axes of the Dwarves" type="Racial Trait" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_DWARF_AXES_OF_THE_DWARVES">
+		<requirements>!ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_DWARF_AXES_OF_THE_DWARVES</requirements>
 		<description>
 			<p>You have proficiency with the battle axe, great axe, and mattock.</p>
 		</description>
@@ -78,6 +79,7 @@
 	</element>
 
 	<element name="Endurance of the Dwarves" type="Racial Trait" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_DWARF_ENDURANCE_OF_THE_DWARVES">
+		<requirements>!ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_DWARF_ENDURANCE_OF_THE_DWARVES</requirements>
 		<description>
 			<p>Your hit point maximum increases by 1, and it increases by an additional 1 every time you gain a level.</p>
 		</description>
@@ -88,6 +90,7 @@
 	</element>
 
 	<element name="Make Light of Burdens" type="Racial Trait" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_DWARF_MAKE_LIGHT_OF_BURDENS">
+		<requirements>!ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_DWARF_MAKE_LIGHT_OF_BURDENS</requirements>
 		<description>
 			<p>Armour doesn't impose disadvantage on your fatigue saving throws, and your carrying capacity (including the weight you can carry before you are encumbered or heavily encumbered, and the weight you can push, drag or lift) is doubled.</p>
 		</description>
@@ -100,6 +103,7 @@
 	</element>
 	
 	<element name="Tool Proficiencies" type="Racial Trait" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_DWARF_TOOL_PROFICIENCIES">
+		<requirements>!ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_DWARF_TOOL_PROFICIENCIES</requirements>
 		<description>
 			<p>You have proficiency with the artisan's tools of your choice: jeweler's tools, mason's tools, or smith's tools.</p>
 		</description>
@@ -111,6 +115,7 @@
 	</element>
 
 	<element name="Subculture" type="Racial Trait" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_DWARF_SUBCULTURE">
+		<requirements>!ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_DWARF_SUBCULTURE</requirements>
 		<description>
 			<p>All Dwarves display the traits described so far, but centuries of war against Dragons and Orcs have divided them, splitting the folk of Durin into three sundered Dwarf-kingdoms — the Dwarves of the Blue Mountains, the Dwarves of Erebor, and the Dwarves of the Iron Hills — while others became a wandering people. Choose one of these subcultures.</p>
 		</description>
@@ -140,6 +145,7 @@
 	</element>
 
 	<element name="Wrights of the Mountain" type="Racial Trait" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_DWARF_EREBOR_WRIGHTS_OF_THE_MOUNTAIN">
+		<requirements>!ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_DWARF_EREBOR_WRIGHTS_OF_THE_MOUNTAIN</requirements>
 		<description>
 			<p>You gain proficiency with the artisan's tools of your choice: jeweler's tools, mason's tools, or smith's tools. If you are already proficient with the tools of your choice, you add double your proficiency bonus to checks you make with them. Additionally, whenever you make an Intelligence check related to the origin of jewellery, metal-work, or stone-work, you are considered proficient in the Old Lore skill and add double your proficiency bonus to the check, instead of your normal proficiency bonus.</p>
 		</description>
@@ -153,7 +159,6 @@
 	<element name="Jeweler's Tools" type="Racial Trait" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_DWARF_EREBOR_WRIGHTS_OF_THE_MOUNTAIN_JEWELERS_TOOLS">
 		<compendium display="false" />
 		<supports>LRRP Wright of the Mountain</supports>
-		<!--this broke: <requirements>!ID_PROFICIENCY_TOOL_PROFICIENCY_JEWELERS_TOOLS</requirements>-->
 		<description />
 		<sheet alt="Wrights of the Mountain">
 			<description>Whenever you make an Intelligence check related to the origin of jewellery, metal-work, or stone-work, you are considered proficient in the Old Lore skill and add double your proficiency bonus to the check, instead of your normal proficiency bonus.</description>
@@ -165,7 +170,6 @@
 	<element name="Mason's Tools" type="Racial Trait" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_DWARF_EREBOR_WRIGHTS_OF_THE_MOUNTAIN_MASONS_TOOLS">
 		<compendium display="false" />
 		<supports>LRRP Wright of the Mountain</supports>
-		<!--<requirements>!ID_PROFICIENCY_TOOL_PROFICIENCY_MASONS_TOOLS</requirements>-->
 		<description />
 		<sheet alt="Wrights of the Mountain">
 			<description>Whenever you make an Intelligence check related to the origin of jewellery, metal-work, or stone-work, you are considered proficient in the Old Lore skill and add double your proficiency bonus to the check, instead of your normal proficiency bonus.</description>
@@ -177,7 +181,6 @@
 	<element name="Smith's Tools" type="Racial Trait" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_DWARF_EREBOR_WRIGHTS_OF_THE_MOUNTAIN_SMITHS_TOOLS">
 		<compendium display="false" />
 		<supports>LRRP Wright of the Mountain</supports>
-		<!--<requirements>!ID_PROFICIENCY_TOOL_PROFICIENCY_SMITHS_TOOLS</requirements>-->
 		<description />
 		<sheet alt="Wrights of the Mountain">
 			<description>Whenever you make an Intelligence check related to the origin of jewellery, metal-work, or stone-work, you are considered proficient in the Old Lore skill and add double your proficiency bonus to the check, instead of your normal proficiency bonus.</description>
@@ -243,6 +246,7 @@
 	</element>
 
 	<element name="Songs of the Halls" type="Racial Trait" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_DWARF_BLUE_MOUNTAIN_SONGS_OF_THE_HALLS">
+		<requirements>!ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_DWARF_BLUE_MOUNTAIN_SONGS_OF_THE_HALLS</requirements>
 		<description>
 			<p>You gain proficiency in the Old Lore skill, and with a musical instrument of your choice.</p>
 		</description>
@@ -272,6 +276,7 @@
 	</element>
 
 	<element name="Shod with Iron" type="Racial Trait" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_DWARF_IRON_HILLS_SHOD_WITH_IRON">
+		<requirements>!ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_DWARF_IRON_HILLS_SHOD_WITH_IRON</requirements>
 		<description>
 			<p>You have proficiency with all armour and shields.</p>
 		</description>
@@ -314,6 +319,7 @@
 	</element>
 
 	<element name="Wandering People" type="Racial Trait" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_WANDERING_DWARF_WANDERING_PEOPLE">
+		<requirements>!ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_WANDERING_DWARF_WANDERING_PEOPLE</requirements>
 		<description>
 			<p>You gain proficiency in the Travel skill.</p>
 		</description>
@@ -323,5 +329,16 @@
 			<select type="Proficiency" name="Customized Skill Proficiency" supports="Skill" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
 		</rules>
 	</element>
+
+	<!--Racial Trait Replacement Grants-->
+	<element name="Axes of the Dwarves Trait Replacement" type="Grants" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_DWARF_AXES_OF_THE_DWARVES" />
+	<element name="Endurance of the Dwarves Trait Replacement" type="Grants" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_DWARF_ENDURANCE_OF_THE_DWARVES" />
+	<element name="Make Light of Burdens Trait Replacement" type="Grants" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_DWARF_MAKE_LIGHT_OF_BURDENS" />
+	<element name="Tool Proficiencies Trait Replacement" type="Grants" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_DWARF_TOOL_PROFICIENCIES" />
+	<element name="Subculture Trait Replacement" type="Grants" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_DWARF_SUBCULTURE" />
+	<element name="Wrights of the Mountain Trait Replacement" type="Grants" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_DWARF_EREBOR_WRIGHTS_OF_THE_MOUNTAIN" />
+	<element name="Songs of the Halls Trait Replacement" type="Grants" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_DWARF_BLUE_MOUNTAIN_SONGS_OF_THE_HALLS" />
+	<element name="Shod with Iron Trait Replacement" type="Grants" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_DWARF_IRON_HILLS_SHOD_WITH_IRON" />
+	<element name="Wandering People Trait Replacement" type="Grants" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_DWARF_EREBOR_WRIGHTS_OF_THE_MOUNTAIN" />
 
 </elements>

@@ -3,7 +3,7 @@
 	<info>
 		<name>Forayer</name>
 		<description>Forayer Warden Oath from The Lord of the Rings Roleplaying</description>
-		<update version="0.0.1">
+		<update version="0.0.2">
 			<file name="warden-forayer.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/lord-of-the-rings-roleplaying/archetypes/warden-forayer.xml" />
 		</update>
 	</info>
@@ -27,6 +27,7 @@
 	</element>
 
 	<element name="Bonus Proficiency" type="Archetype Feature" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_ARCHETYPE_FEATURE_FORAYER_BONUS_PROFICIENCY">
+		<requirements>!ID_FLP_LRRP_FEATURE_REPLACEMENT_FORAYER_BONUS_PROFICIENCY</requirements>
 		<description>
 			<p>When you choose this oath at 3rd level, you gain proficiency in the Stealth skill. If you are already proficient, or if you are in one of your warded lands, you add double your proficiency bonus to checks you make with it.</p>
 		</description>
@@ -39,31 +40,34 @@
 	</element>
 
 	<element name="Ambusher" type="Archetype Feature" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_ARCHETYPE_FEATURE_FORAYER_AMBUSHER">
+		<requirements>!ID_FLP_LRRP_FEATURE_REPLACEMENT_FORAYER_AMBUSHER</requirements>
 		<description>
 			<p>Starting at 3rd level, you excel at ambushing your enemies. You can add your Wisdom modifier to your initiative rolls, and you have advantage on attack rolls against any creature that hasn't taken a turn. In addition, you gain the Sneak Attack feature. The extra damage is 1d6, and it increases to 2d6 when you reach 7th level in this calling.</p>
 		</description>
 		<sheet>
-			<description>You can add your Wisdom modifier to your initiative rolls, and you have advantage on attack rolls against any creature that hasn't taken a turn.</description>
+			<description>You have advantage on attack rolls against any creature that hasn't taken a turn.</description>
 		</sheet>
 		<rules>
 			<stat name="initiative" value="wisdom:modifier" bonus="wisdom" />
-			<grant type="Archetype Feature" id="ID_FLP_LRRP_ARCHETYPE_FEATURE_FORAYER_AMBUSHER_SNEAK_ATTACK" level="3" />
+			<select type="Archetype Feature" name="LRRP Ambusher Sneak Attack" supports="LRRP Ambusher Sneak Attack" default="ID_FLP_LRRP_ARCHETYPE_FEATURE_FORAYER_AMBUSHER_SNEAK_ATTACK" requirements="!ID_FLP_LRRP_FEATURE_REPLACEMENT_FORAYER_AMBUSHER_SNEAK_ATTACK" />
 		</rules>
 	</element>
 	<element name="Sneak Attack" type="Archetype Feature" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_ARCHETYPE_FEATURE_FORAYER_AMBUSHER_SNEAK_ATTACK">
+		<supports>LRRP Ambusher Sneak Attack</supports>
 		<compendium display="false" />
 		<description>
 			<div class="reference">
 				<div element="ID_FLP_LRRP_ARCHETYPE_FEATURE_FORAYER_AMBUSHER" />
 			</div>
 		</description>
-		<sheet>
-			<description>Once per turn, you can deal an extra 1d6 damage to one creature you hit with an attack if you have advantage on the attack roll. The attack must use a finesse or a ranged weapon.
-			You don't need advantage on the attack roll if another enemy of the target is within 5 feet of it, that enemy isn't incapacitated, and you don't have disadvantage on the attack roll.</description>
+		<sheet usage="1/Turn">
+			<description>You can deal an extra 1d6 damage to one creature you hit with an attack if you have advantage on the attack roll. The attack must use a finesse or a ranged weapon.
+			You don't need advantage on the attack roll if another enemy of the target is within 5 ft of it, that enemy isn't incapacitated, and you don't have disadvantage on the attack roll.</description>
 		</sheet>
 	</element>
 
-	<element name="True Shot" type="Archetype Feature" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_ARCHETYPE_FEATURE_FORAYER_HARRIER">
+	<element name="Harrier" type="Archetype Feature" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_ARCHETYPE_FEATURE_FORAYER_HARRIER">
+		<requirements>!ID_FLP_LRRP_FEATURE_REPLACEMENT_FORAYER_HARRIER</requirements>
 		<description>
 			<p>Starting at 7th level, you can use the Hide action as a bonus action on your turn.</p>
 		</description>
@@ -71,5 +75,11 @@
 			<description>You can use the Hide action as a bonus action on your turn.</description>
 		</sheet>
 	</element>
+
+	<!--Feature Replacement Grants-->
+	<element name="Bonus Proficiency Feature Replacement" type="Grants" source="Internal" id="ID_FLP_LRRP_FEATURE_REPLACEMENT_FORAYER_BONUS_PROFICIENCY" />
+	<element name="Ambusher Feature Replacement" type="Grants" source="Internal" id="ID_FLP_LRRP_FEATURE_REPLACEMENT_FORAYER_AMBUSHER" />
+	<element name="Ambusher: Sneak Attack Feature Replacement" type="Grants" source="Internal" id="ID_FLP_LRRP_FEATURE_REPLACEMENT_FORAYER_AMBUSHER_SNEAK_ATTACK" />
+	<element name="Harrier Feature Replacement" type="Grants" source="Internal" id="ID_FLP_LRRP_FEATURE_REPLACEMENT_FORAYER_HARRIER" />
 
 </elements>

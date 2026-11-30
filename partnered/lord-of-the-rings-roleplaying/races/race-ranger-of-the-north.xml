@@ -3,7 +3,7 @@
 	<info>
 		<name>Ranger of the North</name>
 		<description>Ranger of the North from The Lord of the Rings Roleplaying</description>
-		<update version="0.0.2">
+		<update version="0.0.3">
 			<file name="race-ranger-of-the-north.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/lord-of-the-rings-roleplaying/races/race-ranger-of-the-north.xml" />
 		</update>
 	</info>
@@ -60,6 +60,7 @@
 	</element>
 
 	<element name="Wandering Folk" type="Racial Trait" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_RANGER_OF_THE_NORTH_WANDERING_FOLK">
+		<requirements>!ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_RANGER_OF_THE_NORTH_WANDERING_FOLK</requirements>
 		<description>
 			<p>You have proficiency in two of the following skills of your choice: Explore, Hunting, Old Lore, Perception, Stealth, or Travel.</p>
 		</description>
@@ -69,5 +70,8 @@
 			<select type="Proficiency" name="Customized Skill Proficiency (Wandering Folk)" supports="Skill" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
 		</rules>
 	</element>
+
+	<!--Racial Trait Replacement Grants-->
+	<element name="Wandering Folk Trait Replacement" type="Grants" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_RANGER_OF_THE_NORTH_WANDERING_FOLK" />
 
 </elements>

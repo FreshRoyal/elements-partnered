@@ -3,7 +3,7 @@
 	<info>
 		<name>Barding</name>
 		<description>Barding from The Lord of the Rings Roleplaying</description>
-		<update version="0.0.1">
+		<update version="0.0.2">
 			<file name="race-barding.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/lord-of-the-rings-roleplaying/races/race-barding.xml" />
 		</update>
 	</info>
@@ -62,6 +62,7 @@
 	</element>
 
 	<element name="Archers of Dale" type="Racial Trait" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_BARDING_ARCHERS_OF_DALE">
+		<requirements>!ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_BARDING_ARCHERS_OF_DALE</requirements>
 		<description>
 			<p>You have proficiency with the great bow.</p>
 		</description>
@@ -73,6 +74,7 @@
 	</element>
 
 	<element name="Starting Virtue" type="Racial Trait" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_BARDING_STARTING_VIRTUE">
+		<requirements>!ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_BARDING_STARTING_VIRTUE</requirements>
 		<description>
 			<p>You gain one cultural virtue of your choice. </p>
 		</description>
@@ -83,6 +85,7 @@
 	</element>
 	
 	<element name="Trading People" type="Racial Trait" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_BARDING_TRADING_PEOPLE">
+		<requirements>!ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_BARDING_TRADING_PEOPLE</requirements>
 		<description>
 			<p>You have proficiency in the Perception skill. </p>
 		</description>
@@ -92,5 +95,10 @@
 			<select type="Proficiency" name="Customized Skill Proficiency (Trading People)" supports="Skill" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
 		</rules>
 	</element>
+
+	<!--Racial Trait Replacement Grants-->
+	<element name="Archers of Dale Trait Replacement" type="Grants" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_BARDING_ARCHERS_OF_DALE" />
+	<element name="Starting Virtue Trait Replacement" type="Grants" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_BARDING_STARTING_VIRTUE" />
+	<element name="Trading People Trait Replacement" type="Grants" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_RACIAL_TRAIT_REPLACEMENT_BARDING_TRADING_PEOPLE" />
 
 </elements>

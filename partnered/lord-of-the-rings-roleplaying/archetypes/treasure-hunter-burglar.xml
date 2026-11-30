@@ -3,7 +3,7 @@
 	<info>
 		<name>Burglar</name>
 		<description>Burglar Treasure Hunter Specialty from The Lord of the Rings Roleplaying</description>
-		<update version="0.0.1">
+		<update version="0.0.2">
 			<file name="treasure-hunter-burglar.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/lord-of-the-rings-roleplaying/archetypes/treasure-hunter-burglar.xml" />
 		</update>
 	</info>
@@ -27,6 +27,7 @@
 	</element>
 
 	<element name="Clever-Handed" type="Archetype Feature" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_ARCHETYPE_FEATURE_BURGLAR_CLEVER_HANDED">
+		<requirements>!ID_FLP_LRRP_FEATURE_REPLACEMENT_BURGLAR_CLEVER_HANDED</requirements>
 		<description>
 			<p>Starting at 3rd level, you can use the bonus action granted by your Cunning Action to make a Dexterity (Sleight of Hand) check or take the utilize action.</p>
 		</description>
@@ -36,6 +37,7 @@
 	</element>
 
 	<element name="Tree-Climber" type="Archetype Feature" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_ARCHETYPE_FEATURE_BURGLAR_TREE_CLIMBER">
+		<requirements>!ID_FLP_LRRP_FEATURE_REPLACEMENT_BURGLAR_TREE_CLIMBER</requirements>
 		<description>
 			<p>Also at 3rd level, you gain the ability to climb faster than normal; climbing no longer costs you extra movement.</p>
 			<p class="indent">In addition, you can add your Dexterity modifier to Strength (Athletics) checks you make to climb or jump, and to the distance you cover (in feet) when you make a running jump.</p>
@@ -47,6 +49,7 @@
 	</element>
 
 	<element name="Quiet-Footed" type="Archetype Feature" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_ARCHETYPE_FEATURE_BURGLAR_QUIET_FOOTED">
+		<requirements>!ID_FLP_LRRP_FEATURE_REPLACEMENT_BURGLAR_QUIET_FOOTED</requirements>
 		<description>
 			<p>Starting at 7th level, you have advantage on Dexterity (Sleight of Hand) and Dexterity (Stealth) checks if you move no more than half your speed on the same turn.</p>
 		</description>
@@ -54,5 +57,10 @@
 			<description>You have advantage on Dexterity (Sleight of Hand) and Dexterity (Stealth) checks if you move no more than half your speed on the same turn.</description>
 		</sheet>
 	</element>
+
+	<!--Feature Replacement Grants-->
+	<element name="Clever-Handed Feature Replacement" type="Grants" source="Internal" id="ID_FLP_LRRP_FEATURE_REPLACEMENT_BURGLAR_CLEVER_HANDED" />
+	<element name="Tree-Climber Feature Replacement" type="Grants" source="Internal" id="ID_FLP_LRRP_FEATURE_REPLACEMENT_BURGLAR_TREE_CLIMBER" />
+	<element name="Quiet-Footed Feature Replacement" type="Grants" source="Internal" id="ID_FLP_LRRP_FEATURE_REPLACEMENT_BURGLAR_QUIET_FOOTED" />
 
 </elements>
