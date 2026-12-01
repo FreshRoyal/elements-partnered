@@ -3,11 +3,20 @@
 	<info>
 		<name>Internal</name>
 		<description>Internal XML for Partnered Content</description>
-		<update version="0.0.1">
+		<update version="0.0.2">
 			<file name="internal.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/internal.xml" />
 		</update>
 	</info>
 
+	<!--Burrow Speed Display-->
+	<element name="Burrow Speed" type="Racial Trait" source="Internal" id="ID_INTERNAL_RACIAL_TRAIT_BURROW_SPEED">
+		<compendium display="false" />
+		<description />
+		<sheet>
+			<description>{{speed:burrow}}ft.</description>
+		</sheet>
+	</element>
+	
 	<!--Intelligence (Medicine) Display-->
 	<append id="ID_INTERNAL_GRANTS_CHARACTER_BASE">
 	   <rules>
@@ -35,12 +44,12 @@
 		<compendium display="false" />
 		<description />
 		<sheet>
-			<description>Your bonus for checks using this skill is {{intelligence medicine:proficiency}}.</description>
+			<description>Your bonus for checks using this skill is {{intelligence medicine:misc}}.</description>
 		</sheet>
 		<rules>
-			<stat name="intelligence medicine:proficiency" value="intelligence:modifier" bonus="ability" />
-			<stat name="intelligence medicine:proficiency" value="proficiency" bonus="proficiency" requirements="ID_PROFICIENCY_SKILL_MEDICINE" />
-			<stat name="intelligence medicine:proficiency" value="proficiency" bonus="double" requirements="ID_INTERNAL_PROFICIENCY_SKILL_EXPERTISE_MEDICINE" />
+			<stat name="intelligence medicine:misc" value="intelligence:modifier" bonus="ability" />
+			<stat name="intelligence medicine:misc" value="proficiency" bonus="proficiency" requirements="ID_PROFICIENCY_SKILL_MEDICINE" />
+			<stat name="intelligence medicine:misc" value="proficiency" bonus="double" requirements="ID_INTERNAL_PROFICIENCY_SKILL_EXPERTISE_MEDICINE" />
 		</rules>
 	</element>
 
