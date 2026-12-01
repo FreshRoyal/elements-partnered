@@ -3,7 +3,7 @@
 	<info>
 		<name>Wechselkind</name>
 		<description>Wechselkind from Grim Hollow - Player Pack</description>
-		<update version="0.0.1">
+		<update version="0.0.2">
 			<file name="race-wechselkind.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/grim-hollow-player-pack/races/race-wechselkind.xml" />
 		</update>
 	</info>
@@ -22,6 +22,7 @@
 		</description>
 		<sheet display="false" />
 		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANT_RACE_WECHSELKIND" />
 			<stat name="constitution" value="2" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
 			<stat name="charisma" value="1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)"/>
 			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +2 (Wechselkind)" supports="Custom Ability Score Increase 2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
@@ -40,6 +41,7 @@
 	</element>
 
 	<element name="Artificial Form" type="Racial Trait" source="Grim Hollow: Player Pack" id="ID_GFG_GHPP_RACIAL_TRAIT_WECHSELKIND_ARTIFICIAL_FORM">
+		<requirements>!ID_GFG_GHPP_RACIAL_TRAIT_REPLACEMENT_WECHSELKIND_ARTIFICIAL_FORM</requirements>
 		<description>
 			<p>As a constructed creature, your body functions differently than a normal person. You have advantage on saving throws against being poisoned, and you have resistance to poison damage. You are immune to disease. You don't need to eat, drink, sleep, or breathe. You are still considered humanoid.</p>
 		</description>
@@ -52,6 +54,7 @@
 	</element>
 
 	<element name="Faerie Glamour" type="Racial Trait" source="Grim Hollow: Player Pack" id="ID_GFG_GHPP_RACIAL_TRAIT_WECHSELKIND_FAERIE_GLAMOUR">
+		<requirements>!ID_GFG_GHPP_RACIAL_TRAIT_REPLACEMENT_WECHSELKIND_FAERIE_GLAMOUR</requirements>
 		<description>
 			<p>When the faerie leaves a wechselkind in place of a mortal child, they cover it with a glamour to make it appear identical to the child that was stolen. Over time this glamour fades, but a wechselkind can still call upon it in times of need. You may cast the <i>disguise self</i> spell once with this trait, but only to take on the appearance of the child you were intended to replace, and you regain the ability to do so when you finish a long rest. Charisma is your spellcasting ability for this spell.</p>
 		</description>
@@ -65,6 +68,7 @@
 	</element>
 
 	<element name="Childish Agility" type="Racial Trait" source="Grim Hollow: Player Pack" id="ID_GFG_GHPP_RACIAL_TRAIT_WECHSELKIND_CHILDISH_AGILITY">
+		<requirements>!ID_GFG_GHPP_RACIAL_TRAIT_REPLACEMENT_WECHSELKIND_CHILDISH_AGILITY</requirements>
 		<description>
 			<p>You can move through the space of any creature that is of a size larger than yours. You gain proficiency in the Acrobatics skill.</p>
 		</description>
@@ -76,5 +80,10 @@
 			<select type="Proficiency" name="Customized Skill Proficiency (Childish Agility)" supports="Skill" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
 		</rules>
 	</element>
+
+	<!--Racial Trait Replacement Grants-->
+	<element name="Artificial Form Trait Replacement" type="Grants" source="Internal" id="ID_GFG_GHPP_RACIAL_TRAIT_REPLACEMENT_WECHSELKIND_ARTIFICIAL_FORM" />
+	<element name="Faerie Glamour Trait Replacement" type="Grants" source="Internal" id="ID_GFG_GHPP_RACIAL_TRAIT_REPLACEMENT_WECHSELKIND_FAERIE_GLAMOUR" />
+	<element name="Childish Agility Trait Replacement" type="Grants" source="Internal" id="ID_GFG_GHPP_RACIAL_TRAIT_REPLACEMENT_WECHSELKIND_CHILDISH_AGILITY" />
 
 </elements>

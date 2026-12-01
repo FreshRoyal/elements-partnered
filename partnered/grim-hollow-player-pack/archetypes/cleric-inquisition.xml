@@ -3,7 +3,7 @@
 	<info>
 		<name>Inquisition Domain</name>
 		<description>Inquisition Domain from Grim Hollow - Player Pack</description>
-		<update version="0.0.2">
+		<update version="0.0.3">
 			<file name="cleric-inquisition.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/grim-hollow-player-pack/archetypes/cleric-inquisition.xml" />
 		</update>
 	</info>
@@ -33,6 +33,7 @@
 	</element>
 
 	<element name="Domain Spells" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GFG_GHPP_ARCHETYPE_FEATURE_INQUISITION_DOMAIN_DOMAIN_SPELLS">
+		<requirements>!ID_GFG_GHPP_FEATURE_REPLACEMENT_INQUISITION_DOMAIN_DOMAIN_SPELLS</requirements>
 		<description>
 			<h5>Inquisition Domain Spells</h5>
 			<table>
@@ -62,6 +63,7 @@
 	</element>
 
 	<element name="Bonus Proficiencies" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GFG_GHPP_ARCHETYPE_FEATURE_INQUISITION_DOMAIN_BONUS_PROFICIENCIES">
+		<requirements>!ID_GFG_GHPP_FEATURE_REPLACEMENT_INQUISITION_DOMAIN_BONUS_PROFICIENCIES</requirements>
 		<description>
 			<p>You gain proficiency with martial weapons and heavy armor.</p>
 		</description>
@@ -73,6 +75,7 @@
 	</element>
 
 	<element name="Witch Hunter's Strike" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GFG_GHPP_ARCHETYPE_FEATURE_INQUISITION_DOMAIN_WITCH_HUNTERS_STRIKE">
+		<requirements>!ID_GFG_GHPP_FEATURE_REPLACEMENT_INQUISITION_DOMAIN_WITCH_HUNTERS_STRIKE</requirements>
 		<description>
 			<p>At 1st level, when you hit a creature with a weapon attack, you can deal an additional 1d8 force damage. If the creature is concentrating on a spell, you deal an additional 2d8 force damage instead. If a creature fails its saving throw to maintain concentration as a result of taking damage from this feature, you gain a number of temporary hit points equal to the extra force damage dealt by this attack. You can use this feature a number of times equal to your Wisdom modifier (a minimum of once), regaining all uses upon completion of a long rest.</p>
 			<p class="indent">At 14th level, this damage increases to 2d8, and 3d8 if the creature is concentrating on a spell.</p>
@@ -88,6 +91,7 @@
 	</element>
 	
 	<element name="Channel Divinity: Spell Shield" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GFG_GHPP_ARCHETYPE_FEATURE_INQUISITION_DOMAIN_CD_SPELL_SHIELD">
+		<requirements>!ID_GFG_GHPP_FEATURE_REPLACEMENT_INQUISITION_DOMAIN_CD_SPELL_SHIELD</requirements>
 		<description>
 			<p>Starting at 2nd level, you can use your Channel Divinity to bestow a temporary resilience to arcane harm.</p>
 			<p class="indent">As a bonus action, you present your holy symbol and choose a creature you can see (including yourself) within 30 feet. The chosen creature gains temporary hit points equal to 1d10 + your cleric level. While a creature has temporary hit points granted by your spell shield, it has resistance to damage from spells and advantage on saving throws against spells. The creature loses any remaining temporary hit points after 1 hour.</p>
@@ -99,6 +103,7 @@
 	</element>
 
 	<element name="Rebuke Invoker" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GFG_GHPP_ARCHETYPE_FEATURE_INQUISITION_DOMAIN_REBUKE_INVOKER">
+		<requirements>!ID_GFG_GHPP_FEATURE_REPLACEMENT_INQUISITION_DOMAIN_REBUKE_INVOKER</requirements>
 		<description>
 			<p>Starting at 6th level, as a reaction when a creature you can see within 60 feet casts a spell, you can force the creature to make a Constitution saving throw. On a failure, the creature takes force damage equal to 1d8 per level of spell slot expended casting the spell + your Wisdom modifier. Cantrips are considered first-level spells for this ability. On a successful save the creature takes half as much damage instead.</p>
 			<p class="indent">You can use this feature a number of times equal to your Wisdom modifier (minimum once). You regain all uses when you finish a long rest.</p>
@@ -124,6 +129,7 @@
 	</element>
 
 	<element name="Supernal Safeguard" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GFG_GHPP_ARCHETYPE_FEATURE_INQUISITION_DOMAIN_SUPERNAL_SAFEGUARD">
+		<requirements>!ID_GFG_GHPP_FEATURE_REPLACEMENT_INQUISITION_DOMAIN_SUPERNAL_SAFEGUARD</requirements>
 		<description>
 			<p>Starting at 17th level, when you use your Channel Divinity: Spell Shield feature, you can choose a number of creatures up to your Wisdom modifier (minimum 2) instead of choosing only one.</p>
 		</description>
@@ -133,5 +139,13 @@
 			<stat name="inquisition domain:spell shield:creatures" value="2" bonus="bonus" />
 		</rules>
 	</element>
+
+	<!--Feature Replacement Grants-->
+	<element name="Domain Spells Feature Replacement" type="Grants" source="Internal" id="ID_GFG_GHPP_FEATURE_REPLACEMENT_INQUISITION_DOMAIN_DOMAIN_SPELLS" />
+	<element name="Bonus Proficiencies Feature Replacement" type="Grants" source="Internal" id="ID_GFG_GHPP_FEATURE_REPLACEMENT_INQUISITION_DOMAIN_BONUS_PROFICIENCIES" />
+	<element name="Witch Hunter's Strike Feature Replacement" type="Grants" source="Internal" id="ID_GFG_GHPP_FEATURE_REPLACEMENT_INQUISITION_DOMAIN_WITCH_HUNTERS_STRIKE" />
+	<element name="Channel Divinity: Spell Shield Feature Replacement" type="Grants" source="Internal" id="ID_GFG_GHPP_FEATURE_REPLACEMENT_INQUISITION_DOMAIN_CD_SPELL_SHIELD" />
+	<element name="Rebuke Invoker Feature Replacement" type="Grants" source="Internal" id="ID_GFG_GHPP_FEATURE_REPLACEMENT_INQUISITION_DOMAIN_REBUKE_INVOKER" />
+	<element name="Supernal Safeguard Feature Replacement" type="Grants" source="Internal" id="ID_GFG_GHPP_FEATURE_REPLACEMENT_INQUISITION_DOMAIN_SUPERNAL_SAFEGUARD" />
 
 </elements>

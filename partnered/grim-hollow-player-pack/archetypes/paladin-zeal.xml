@@ -3,7 +3,7 @@
 	<info>
 		<name>Oath of Zeal</name>
 		<description>Oath of Zeal from Grim Hollow - Player Pack</description>
-		<update version="0.0.1">
+		<update version="0.0.2">
 			<file name="paladin-zeal.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/grim-hollow-player-pack/archetypes/paladin-zeal.xml" />
 		</update>
 	</info>
@@ -35,6 +35,7 @@
 	</element>
 
 	<element name="Oath Spells" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GFG_GHPP_ARCHETYPE_FEATURE_OATH_OF_ZEAL_OATH_SPELLS">
+		<requirements>!ID_GFG_GHPP_FEATURE_REPLACEMENT_OATH_OF_ZEAL_OATH_SPELLS</requirements>
 		<description>
 			<h5 class="caption">Oath of Zeal Spells</h5>
 			<table>
@@ -64,6 +65,7 @@
 	</element>
 
 	<element name="Channel Divinity" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GFG_GHPP_ARCHETYPE_FEATURE_OATH_OF_ZEAL_CHANNEL_DIVINITY">
+		<requirements>!ID_GFG_GHPP_FEATURE_REPLACEMENT_OATH_OF_ZEAL_CHANNEL_DIVINITY</requirements>
 		<description>
 			<p>When you take this oath at 3rd level, you gain the following two Channel Divinity options.</p>
 			<p class="indent"><strong><em>Mark of the Heretic.</em></strong> You can use your Channel Divinity to mark a creature as a heretic. As a bonus action, choose a creature you can see within 30 feet and a weeping symbol appears on it. For the next minute, your weapon attacks against the chosen creature score a critical hit on a roll of 19 or 20, and each time the creature's turn starts you can use your reaction to make one weapon attack against it.</p>
@@ -95,6 +97,7 @@
 	</element>
 
 	<element name="Aura of Clarity" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GFG_GHPP_ARCHETYPE_FEATURE_OATH_OF_ZEAL_AURA_OF_CLARITY">
+		<requirements>!ID_GFG_GHPP_FEATURE_REPLACEMENT_OATH_OF_ZEAL_AURA_OF_CLARITY</requirements>
 		<description>
 			<p>Beginning at 7th level, you and friendly creatures within 10 feet of you can't be blinded while you are conscious. Additionally, creatures and objects of your choice within this range can't benefit from being invisible.</p>
 			<p class="indent">At 18th level, the range of this aura increases to 30 feet.</p>
@@ -106,6 +109,7 @@
 	</element>
 
 	<element name="Compel Confession" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GFG_GHPP_ARCHETYPE_FEATURE_OATH_OF_ZEAL_COMPEL_CONFESSION">
+		<requirements>!ID_GFG_GHPP_FEATURE_REPLACEMENT_OATH_OF_ZEAL_COMPEL_CONFESSION</requirements>
 		<description>
 			<p>Starting at 15th level, you can cast the <i>zone of truth </i> spell without expending a spell slot. When you cast the spell with this feature, creatures who succeed on their saving throw take 1d4 psychic damage at the start of each of their turns while they remain within the affected area.</p>
 		</description>
@@ -115,6 +119,7 @@
 	</element>
 
 	<element name="Apocalyptic Revelation" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GFG_GHPP_ARCHETYPE_FEATURE_OATH_OF_ZEAL_APOCALYPTIC_REVELATION">
+		<requirements>!ID_GFG_GHPP_FEATURE_REPLACEMENT_OATH_OF_ZEAL_APOCALYPTIC_REVELATION</requirements>
 		<description>
 			<p>At 20th level, as an action you can reveal the true nature of your enemies to all for 1 minute. During this time, you gain the following benefits:</p>
 			<ul>
@@ -131,5 +136,12 @@
 			• As a bonus action on each of your turns you can choose a creature within 60 ft and reveal its weaknesses for all to see. Attacks made against the chosen creature have advantage until the start of your next turn.</description>
 		</sheet>
 	</element>
+
+	<!--Feature Replacement Grants-->
+	<element name="Oath Spells Feature Replacement" type="Grants" source="Internal" id="ID_GFG_GHPP_FEATURE_REPLACEMENT_OATH_OF_ZEAL_OATH_SPELLS" />
+	<element name="Channel Divinity Feature Replacement" type="Grants" source="Internal" id="ID_GFG_GHPP_FEATURE_REPLACEMENT_OATH_OF_ZEAL_CHANNEL_DIVINITY" />
+	<element name="Aura of Clarity Feature Replacement" type="Grants" source="Internal" id="ID_GFG_GHPP_FEATURE_REPLACEMENT_OATH_OF_ZEAL_AURA_OF_CLARITY" />
+	<element name="Compel Confession Feature Replacement" type="Grants" source="Internal" id="ID_GFG_GHPP_FEATURE_REPLACEMENT_OATH_OF_ZEAL_COMPEL_CONFESSION" />
+	<element name="Apocalyptic Revelation Feature Replacement" type="Grants" source="Internal" id="ID_GFG_GHPP_FEATURE_REPLACEMENT_OATH_OF_ZEAL_APOCALYPTIC_REVELATION" />
 
 </elements>
