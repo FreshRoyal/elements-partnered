@@ -3,11 +3,22 @@
 	<info>
 		<name>Adventuring Gear</name>
 		<description>Adventuring Gear from The Lord of the Rings Roleplaying</description>
-		<update version="0.0.1">
+		<update version="0.0.2">
 			<file name="items-gear.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/lord-of-the-rings-roleplaying/items-gear.xml" />
 		</update>
 	</info>
 
+	<element name="Pocket-Handkerchief" type="Item" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_ITEM_POCKET_HANDKERCHIEF">
+		<description>
+			<p>A handkerchief is typically a hemmed square of thin fabric which can be carried in the pocket.</p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="cp">1</set>
+			<set name="weight" lb="0">0 lb.</set>
+		</setters>
+	</element>
+	
 	<element name="Rations, Cram" type="Item" source="The Lord of the Rings Roleplaying" id="ID_FLP_LRRP_ITEM_RATIONS_CRAM">
 		<description>
 			<p>Cram is a biscuitish cake that keeps good indefinitely, made by the Bardings for long journeys. Albeit certainly not entertaining (and in fact, mostly a chewing exercise), it is doubtlessly sustaining and very nutritious: one pound of cram counts as two pounds of food.</p>
