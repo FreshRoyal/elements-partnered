@@ -3,12 +3,12 @@
 	<info>
 		<name>The Lantern</name>
 		<description>The Lantern from Obojima: Tales from the Tall Grass</description>
-		<update version="0.0.2">
+		<update version="0.0.3">
 			<file name="warlock-lantern.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/obojima-tales-from-the-tall-grass/archetypes/warlock-lantern.xml" />
 		</update>
 	</info>
 
-	<element name="Mother of Sorrows" type="Archetype" source="Obojima: Tales from the Tall Grass" id="ID_1985_OTTG_ARCHETYPE_WARLOCK_THE_LANTERN">
+	<element name="The Lantern" type="Archetype" source="Obojima: Tales from the Tall Grass" id="ID_1985_OTTG_ARCHETYPE_WARLOCK_THE_LANTERN">
 		<supports>Otherworldly Patron</supports>
 		<description>
 			<p>Warlocks who make a pact with a powerful spirit are able to tap into the magic that flows through the Spirit Realm. These warlocks are known by the special lanterns they carry—lanterns that burn with the essence of their patron. The illumination of this vessel carries with it the attributes of the spirit, granting the warlock an array of abilities.</p>
