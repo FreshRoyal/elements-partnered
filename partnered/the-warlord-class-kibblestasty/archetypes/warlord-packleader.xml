@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Packleader's Presence</name>
+		<description>Packleader's Presence from The Warlord Class: KibblesTasty</description>
+		<update version="0.0.1">
+			<file name="warlord-packleader.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/the-warlord-class-kibblestasty/archetypes/warlord-packleader.xml" />
+		</update>
+	</info>
+
+	<element name="Packleader's Presence" type="Archetype" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_WARLORD_PACKLEADERS_PRESENCE">
+		<supports>WARLORD Warlord Presence</supports>
+		<description>
+			<p>While Warlords may specialize in the control of battles, an Packleader is a Warlord that aims to win a fight before it becomes a battle. Through scouting, preparing, and stacking the odds, they don't fight fair, they fight to win, and seek to only fight when they've already won.</p>
+			<p class="indent">Their control of the battlefield doesn't merely extend to those that fight on it, but to twisting the battlefield itself to suit their needs, stymieing and stupefying their foes while concealing and sheltering their allies with the terrain itself.</p>
+			<p class="indent">While good and evil rarely play directly into a Packleader's perspective (they can be either or Neutral just as easily), they tend be Chaotic, viewing the so called "rules of engagement" and other traditions of civilization to be convenient weaknesses they can exploit rather than any sort of guideline they might actually follow.</p>
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PACKLEADERS_PRESENCE_TOOLS_OF_THE_WILD" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PACKLEADERS_PRESENCE_CONCEALED_APPROACH" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PACKLEADERS_PRESENCE_NATURES_GIFT" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PACKLEADERS_PRESENCE_SHROUD_OF_NATURE" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PACKLEADERS_PRESENCE_TRACKLESS_TRAILS" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PACKLEADERS_PRESENCE_FLEETING_STRIKERS" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PACKLEADERS_PRESENCE_GHOSTS_OF_THE_WILD" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PACKLEADERS_PRESENCE_WARLORD_OF_THE_WILDS" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PACKLEADERS_PRESENCE_TOOLS_OF_THE_WILD" level="1" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PACKLEADERS_PRESENCE_CONCEALED_APPROACH" level="1" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PACKLEADERS_PRESENCE_NATURES_GIFT" level="3" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PACKLEADERS_PRESENCE_SHROUD_OF_NATURE" level="7" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PACKLEADERS_PRESENCE_TRACKLESS_TRAILS" level="7" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PACKLEADERS_PRESENCE_FLEETING_STRIKERS" level="11" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PACKLEADERS_PRESENCE_GHOSTS_OF_THE_WILD" level="15" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PACKLEADERS_PRESENCE_WARLORD_OF_THE_WILDS" level="18" />
+		</rules>
+	</element>
+
+	<element name="Tools of the Wild" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PACKLEADERS_PRESENCE_TOOLS_OF_THE_WILD">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_PACKLEADERS_PRESENCE_TOOLS_OF_THE_WILD</requirements>
+		<description>
+			<p>Starting at 1st level when you take this Presence, you gain proficiency in martial weapons, the Survival skill, or another skill of your choice if already proficient, and your choice of the Herbalism Kit or the Poisoner's Kit.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_MARTIAL_WEAPONS" />
+			<select type="Proficiency" name="Skill Proficiency (Tools of the Wild)" supports="Skill" default="ID_PROFICIENCY_SKILL_SURVIVAL" default-behaviour="force" />
+			<select type="Proficiency" name="Herbalism Kit or Poisoner's Kit (Tools of the Wild)" supports="ID_PROFICIENCY_TOOL_PROFICIENCY_HERBALISM_KIT|ID_PROFICIENCY_TOOL_PROFICIENCY_POISONERS_KIT" />
+		</rules>
+	</element>
+
+	<element name="Concealed Approach" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PACKLEADERS_PRESENCE_CONCEALED_APPROACH">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_PACKLEADERS_PRESENCE_CONCEALED_APPROACH</requirements>
+		<description>
+			<p>Starting at 1st level, if you have at least a minute to prepare, you can add your Wisdom modifier to a Dexterity (Stealth) check for you and up to five friendly creatures. You and friendly creatures within 30 feet of you that roll for initiative while hidden can add your Wisdom modifier to the initiative result.</p>
+		</description>
+		<sheet>
+			<description>If you have at least a minute to prepare, you can add {{wisdom:modifier}} to a Dexterity (Stealth) check for you and up to five friendly creatures. You and friendly creatures within 30 ft of you that roll for initiative while hidden can add {{wisdom:modifier}} to the initiative result.</description>
+		</sheet>
+	</element>
+
+	<element name="Nature's Gift" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PACKLEADERS_PRESENCE_NATURES_GIFT">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_PACKLEADERS_PRESENCE_NATURES_GIFT</requirements>
+		<description>
+			<p>Starting at 3rd level, through your connection to the wild battlefields you've mastered offers you some measure of control of them. You learn the spell <i>Manipulate Earth</i>, and can pick one additional cantrip from the Druid list that you know.</p>
+			<p class="indent">Additionally, you can expend one Leadership Die to cast <i>fog cloud</i> or <i>snare</i> as 1st level spells. The casting time of snare is one action when you cast it this way. You can pick one additional 1st level spell from the Druid spell list with a casting time of one action to cast this way.</p>
+			<p class="indent">Your spellcasting modifier for these spells is Wisdom, and your spell Save DC for these spells is 8 + your Proficiency bonus + your Wisdom Modifier.</p>
+			<div class="sidebar">
+				<h5>A Pack Leader's Pack</h5>
+				<p>Many Packleaders opt to pick <i>animal friendship</i> or <i>speak with animals</i> in order to establish animal allies to expand their pack, but just as many don't feel the need to be required to have an animal companion.</p>
+			</div>
+		</description>
+		<sheet>
+			<description>You know the manipulate earth cantrip, along with another druid cantrip. You can expend one Leadership Die to cast fog cloud or snare as 1st level spells. The casting time of snare is one action when you cast it this way. You also know an additional 1st-level spell from the druid spell list. Wisdom is your spellcasting modifier for these spells (DC{{warlord:natures gift:dc}}).</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_KTH_WARLORD_SPELL_MANIPULATE_EARTH" />
+			<select type="Spell" name="Druid Cantrip (Nature's Gift)" supports="Druid,0" level="3" />
+			<grant type="Spell" id="ID_PHB_SPELL_FOG_CLOUD" />
+			<grant type="Spell" id="ID_XGTE_SPELL_SNARE" />
+			<select type="Spell" name="Druid Spell (Nature's Gift)" supports="Druid,1" level="3" />
+
+			<stat name="warlord:natures gift:dc" value="8" bonus="base" />
+			<stat name="warlord:natures gift:dc" value="wisdom:modifier" bonus="ability" />
+			<stat name="warlord:natures gift:dc" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Shroud of Nature" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PACKLEADERS_PRESENCE_SHROUD_OF_NATURE">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_PACKLEADERS_PRESENCE_SHROUD_OF_NATURE</requirements>
+		<description>
+			<p>Starting at 7th level, you and your allies can fade away behind natural shrouds. Whenever you cast a spell that results in you or a friendly creature becoming obscured (such as being within the radius of a <i>fog cloud</i> or behind earth moved by <i>mold earth</i>), the obscured creature can use their reaction to take the Hide action.</p>
+		</description>
+		<sheet>
+			<description>Whenever you cast a spell that results in you or a friendly creature becoming obscured, the obscured creature can use their reaction to take the Hide action.</description>
+		</sheet>
+	</element>
+
+	<element name="Trackless Trails" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PACKLEADERS_PRESENCE_TRACKLESS_TRAILS">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_PACKLEADERS_PRESENCE_TRACKLESS_TRAILS</requirements>
+		<description>
+			<p>Additionally at 7th level, you can spend 2 Leadership Dice to cast <i>pass without trace</i> without providing material components.</p>
+		</description>
+		<sheet>
+			<description>You can spend 2 Leadership Dice to cast pass without trace without providing material components.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_PASS_WITHOUT_TRACE" />
+		</rules>
+	</element>
+
+	<element name="Fleeting Strikers" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PACKLEADERS_PRESENCE_FLEETING_STRIKERS">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_PACKLEADERS_PRESENCE_FLEETING_STRIKERS</requirements>
+		<description>
+			<p>Starting at 11th level, if you are not in the same spot you were at the end of your last turn or are obscured from your target, the first attack you make during your turn deals an additional 1d10 damage.</p>
+			<p class="indent">Additionally, a creature that you grant an Attack with Battlefield Presence can take the Dash action instead of making the attack you granted.</p>
+		</description>
+		<sheet>
+			<description>If you are not in the same spot you were at the end of your last turn or are obscured from your target, the first attack you make during your turn deals an additional 1d10 damage. &#13;
+			Additionally, a creature that you grant an Attack with Battlefield Presence can take the Dash action instead of making the attack you granted.</description>
+		</sheet>
+	</element>
+
+	<element name="Ghosts of the Wild" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PACKLEADERS_PRESENCE_GHOSTS_OF_THE_WILD">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_PACKLEADERS_PRESENCE_GHOSTS_OF_THE_WILD</requirements>
+		<description>
+			<p>Starting at 15th level, while under the effect of <i>pass without trace</i>, you can expend one Leadership Die to take the Hide action at the end of your turn without expending an action.</p>
+			<p class="indent">If you use Battlefield Presence to grant an attack to a creature, you can expend one Leadership Die to shroud them with shadows or natural phenomena, granting them advantage on the first attack they make before the start of your next turn. If they are under the effect of <i>pass without trace</i>, you can do this without expending a Leadership Die.</p>
+		</description>
+		<sheet>
+			<description>While under the effect of pass without trace, you can expend one Leadership Die to take the Hide action at the end of your turn without expending an action. If you use Battlefield Presence to grant an attack to a creature, you can expend one Leadership Die to shroud them with shadows or natural phenomena, granting them advantage on the first attack they make before the start of your next turn. If they are under the effect of pass without trace, you can do this without expending a Leadership Die.</description>
+		</sheet>
+	</element>
+
+	<element name="Warlord of the Wilds" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PACKLEADERS_PRESENCE_WARLORD_OF_THE_WILDS">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_PACKLEADERS_PRESENCE_WARLORD_OF_THE_WILDS</requirements>
+		<description>
+			<p>Starting at 18th level, you can pick five additional spells from the Druid spell list of 4th level or lower . You can cast these spells using Leadership Dice equal to the level of the spell. You can change the list of spells you have selected when you complete a long rest. The spell Save DC for these spells is 8 + your Proficiency bonus + your Wisdom Modifier.</p>
+			<p class="indent">Any time you use Leadership Dice to cast a spell, you can take the Attack action (one weapon attack only) as a bonus action.</p>
+		</description>
+		<sheet>
+			<description>You can cast the spells you selected from this feature using Leadership Dice equal to the level of the spell (DC{{warlord:warlord of the wilds:dc}}). You can change the list of spells you have selected when you complete a long rest. Any time you use Leadership Dice to cast a spell, you can take the Attack action (one weapon attack only) as a bonus action.</description>
+		</sheet>
+		<rules>
+			<select type="Spell" name="Druid Spell (Warlord of the Wilds)" supports="Druid,(1|2|3|4)" level="18" number="5" />
+
+			<stat name="warlord:warlord of the wilds:dc" value="8" bonus="base" />
+			<stat name="warlord:warlord of the wilds:dc" value="wisdom:modifier" bonus="ability" />
+			<stat name="warlord:warlord of the wilds:dc" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+
+	<!--Feature Replacement Grants-->
+	<element name="Tools of the Wild Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_PACKLEADERS_PRESENCE_TOOLS_OF_THE_WILD" />
+	<element name="Concealed Approach Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_PACKLEADERS_PRESENCE_CONCEALED_APPROACH" />
+	<element name="Nature's Gift Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_PACKLEADERS_PRESENCE_NATURES_GIFT" />
+	<element name="Shroud of Nature Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_PACKLEADERS_PRESENCE_SHROUD_OF_NATURE" />
+	<element name="Trackless Trails Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_PACKLEADERS_PRESENCE_TRACKLESS_TRAILS" />
+	<element name="Fleeting Strikers Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_PACKLEADERS_PRESENCE_FLEETING_STRIKERS" />
+	<element name="Ghosts of the Wild Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_PACKLEADERS_PRESENCE_GHOSTS_OF_THE_WILD" />
+	<element name="Warlord of the Wilds Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_PACKLEADERS_PRESENCE_WARLORD_OF_THE_WILDS" />
+	
+</elements>

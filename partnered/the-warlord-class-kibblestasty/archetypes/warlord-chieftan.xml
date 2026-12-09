@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Chieftan's Presence</name>
+		<description>Chieftan's Presence from The Warlord Class: KibblesTasty</description>
+		<update version="0.0.1">
+			<file name="warlord-chieftan.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/the-warlord-class-kibblestasty/archetypes/warlord-chieftan.xml" />
+		</update>
+	</info>
+
+	<element name="Chieftan's Presence" type="Archetype" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_WARLORD_CHIEFTANS_PRESENCE">
+		<supports>WARLORD Warlord Presence</supports>
+		<description>
+			<p>A chieftain is a Warlord that rules by the sheer force of their personality, marked by their booming voice and fearless attitude, it is easy to believe that your band is infallible while your chieftain stands.</p>
+			<p class="indent">They can be lawful or chaotic, good or evil, with such things depending on how they got to where they are in life. An orc that cut their way to the top may be chaotic, believing that strength needs room to rise to the top unfettered by rules, while someone that inherited their authority may have a more lawful bent.</p>
+			<p class="indent">A Warlord with the Presence of a Chieftain need not literally rule anything, but is an exemplar of someone that has or could walk that path through their force of personality and the boisterous inspiration they give those around them.</p>
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_CHIEFTANS_PRESENCE_CHIEFTANS_PROFICIENCY" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_CHIEFTANS_PRESENCE_WOLFPACK_RUSH" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_CHIEFTANS_PRESENCE_WARCRY" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_CHIEFTANS_PRESENCE_SAVAGE_MOMENTUM" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_CHIEFTANS_PRESENCE_RECKLESS_ASSAULT" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_CHIEFTANS_PRESENCE_WOLFPACK_TACTICS" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_CHIEFTANS_PRESENCE_BOOMING_SHOUT" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_CHIEFTANS_PRESENCE_BLOODY_VICTORY" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_CHIEFTANS_PRESENCE_CHIEFTANS_PROFICIENCY" level="1" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_CHIEFTANS_PRESENCE_WOLFPACK_RUSH" level="1" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_CHIEFTANS_PRESENCE_WARCRY" level="3" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_CHIEFTANS_PRESENCE_SAVAGE_MOMENTUM" level="3" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_CHIEFTANS_PRESENCE_RECKLESS_ASSAULT" level="7" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_CHIEFTANS_PRESENCE_WOLFPACK_TACTICS" level="11" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_CHIEFTANS_PRESENCE_BOOMING_SHOUT" level="15" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_CHIEFTANS_PRESENCE_BLOODY_VICTORY" level="18" />
+		</rules>
+	</element>
+
+	<element name="Chieftan's Proficiency" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_CHIEFTANS_PRESENCE_CHIEFTANS_PROFICIENCY">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_CHIEFTANS_PRESENCE_CHIEFTANS_PROFICIENCY</requirements>
+		<description>
+			<p>Starting at 1st level when you take this Presence, you gain proficiency in shields, martial weapons, and the Intimidation skill, or another skill of your choice if you are already proficient.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_SHIELDS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_MARTIAL_WEAPONS" />
+			<select type="Proficiency" name="Skill Proficiency (Chieftan's Proficiency)" supports="Skill" default="ID_PROFICIENCY_SKILL_INTIMIDATION" default-behaviour="force" />
+		</rules>
+	</element>
+
+	<element name="Wolfpack Rush" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_CHIEFTANS_PRESENCE_WOLFPACK_RUSH">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_CHIEFTANS_PRESENCE_WOLFPACK_RUSH</requirements>
+		<description>
+			<p>Starting at 1st level, the first time an allied creature moves after rolling initiative, it can bring a number of willing creatures equal to your Charisma modifier (minimum 1) within 20 feet of you along with it in the same distance and direction that they move, but cannot move more than half of their movement speed and cannot move more than 20 feet from you. Creatures can stop this movement at any point along the path.</p>
+		</description>
+		<sheet>
+			<description>The first time an allied creature moves after rolling initiative, it can bring {{warlord:wolfpack rush:number}} willing creatures within 20 ft of you along with it in the same distance and direction that they move, but cannot move more than half of their movement speed and cannot move more than 20 ft from you. Creatures can stop this movement at any point along the path.</description>
+		</sheet>
+		<rules>
+			<stat name="warlord:wolfpack rush:number" value="1" bonus="bonus" />
+			<stat name="warlord:wolfpack rush:number" value="charisma:modifier" bonus="bonus" />
+		</rules>
+	</element>
+
+	<element name="Warcry" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_CHIEFTANS_PRESENCE_WARCRY">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_CHIEFTANS_PRESENCE_WARCRY</requirements>
+		<description>
+			<p>Starting at 3rd level, as an action or in place of an attack as part of the Attack action, you can expend a number of Leadership Dice (up to your per turn limit) to inspire your allies with a mighty Warcry. You and friendly creatures within 20 feet of you gain temporary hit points equal to the Leadership Dice roll + your Charisma modifier (minimum 1). This can affect a number of creatures up to your 1 + Charisma modifier (minimum 1).</p>
+			<p class="indent">You can make a single weapon attack as a bonus action after unleashing a Warcry, but the attack roll has disadvantage unless made with a weapon with light property.</p>
+		</description>
+		<sheet action="Action or Attack">
+			<description>You can expend up to {{warlord:leadership dice:limit}} Leadership Dice to inspire your allies. You and friendly creatures within {{warlord:warcry:range}} ft of you gain temporary hit points equal to the Leadership Dice roll + {{warlord:warcry:modifier}}. This can affect up to {{warlord:warcry:number}} creatures. You can make a single weapon attack as a bonus action after unleashing a Warcry, but the attack roll has disadvantage unless made with a weapon with light property.</description>
+		</sheet>
+		<rules>
+			<stat name="warlord:warcry:range" value="20" bonus="base" />
+			
+			<stat name="warlord:warcry:modifier" value="1" bonus="bonus" />
+			<stat name="warlord:warcry:modifier" value="charisma:modifier" bonus="bonus" />
+
+			<stat name="warlord:warcry:number" value="1" bonus="base" />
+			<stat name="warlord:warcry:number" value="warlord:warcry:number:modifier" bonus="ability" />
+			<stat name="warlord:warcry:number:modifier" value="0" bonus="bonus" />
+			<stat name="warlord:warcry:number:modifier" value="charisma:modifier" bonus="bonus" />
+		</rules>
+	</element>
+
+	<element name="Savage Momentum" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_CHIEFTANS_PRESENCE_SAVAGE_MOMENTUM">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_CHIEFTANS_PRESENCE_SAVAGE_MOMENTUM</requirements>
+		<description>
+			<p>Additionally at 3rd level, whenever you spend a Leadership Die, you gain advantage on the next attack roll you make before the end of your turn.</p>
+		</description>
+		<sheet>
+			<description>Whenever you spend a Leadership Die, you gain advantage on the next attack roll you make before the end of your turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Reckless Assault" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_CHIEFTANS_PRESENCE_RECKLESS_ASSAULT">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_CHIEFTANS_PRESENCE_RECKLESS_ASSAULT</requirements>
+		<description>
+			<p>Starting at 7th level, when a creature with temporary hit points from one of your abilities deals damage, they can expend those temporary hit points to add damage equal to half the temporary hit points sacrificed to their damage dealt.</p>
+		</description>
+		<sheet>
+			<description>When a creature with temporary hit points from one of your abilities deals damage, they can expend those temporary hit points to add damage equal to half the temporary hit points sacrificed to their damage dealt.</description>
+		</sheet>
+	</element>
+
+	<element name="Wolfpack Tactics" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_CHIEFTANS_PRESENCE_WOLFPACK_TACTICS">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_CHIEFTANS_PRESENCE_WOLFPACK_TACTICS</requirements>
+		<description>
+			<p>Starting at 11th level, you excel at taking down prey in coordination with your allies. The first creature you hit that has taken damage from one of your allies since the end of your last turn suffers an additional 1d12 damage.</p>
+			<p class="indent">The first time a creature you grant an attack with Battlefield Presence deals damage to a creature you had dealt damage to during your turn, that attack deals an additional 1d4 damage.</p>
+		</description>
+		<sheet>
+			<description>The first creature you hit that has taken damage from one of your allies since the end of your last turn suffers an additional 1d12 damage. The first time a creature you grant an attack with Battlefield Presence deals damage to a creature you had dealt damage to during your turn, that attack deals an additional 1d4 damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Booming Shout" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_CHIEFTANS_PRESENCE_BOOMING_SHOUT">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_CHIEFTANS_PRESENCE_BOOMING_SHOUT</requirements>
+		<description>
+			<p>Starting at 15th level, when you unleash your Warcry you can attempt to frighten enemies. Any number of creatures of your choice within range of your Warcry must make a Wisdom saving throw (DC of 8 + Charisma modifier + your proficiency bonus) or become frightened of you until the end of their turn. Once you have used Booming Shout, you cannot use it again until you complete a short or long rest.</p>
+			<p class="indent">Additionally, the range of your Rallying Mark, Urgent Orders, Helpful Word, and Warcry is doubled.</p>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>When you unleash your Warcry you can attempt to frighten enemies. Any number of creatures of your choice within range of your Warcry must make a DC{{warlord:booming shout:dc}} Wisdom saving throw or become frightened of you until the end of their turn.</description>
+		</sheet>
+		<rules>
+			<stat name="warlord:booming shout:dc" value="8" bonus="base" />
+			<stat name="warlord:booming shout:dc" value="charisma:modifier" bonus="ability" />
+			<stat name="warlord:booming shout:dc" value="proficiency" bonus="proficiency" />
+			
+			<stat name="warlord:rallying mark:range" value="60" bonus="double" />
+			<stat name="warlord:urgent orders:range" value="60" bonus="double" />
+			<stat name="warlord:helpful word:range" value="30" bonus="double" />
+			<stat name="warlord:warcry:range" value="20" bonus="double" />
+		</rules>
+	</element>
+
+	<element name="Bloody Victory" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_CHIEFTANS_PRESENCE_BLOODY_VICTORY">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_CHIEFTANS_PRESENCE_BLOODY_VICTORY</requirements>
+		<description>
+			<p>Starting at 18th level, when you or an ally reduces a hostile creature that has dealt damage to you to 0 hit points, you can unleash a Warcry as a reaction. When you unleash your Warcry in this way, you do not expend any Leadership Dice and you use a d12 in place of your Leadership Die.</p>
+			<p class="indent">Additionally, the range of your Rallying Mark, Urgent Orders, Helpful Word, and Warcry is doubled.</p>
+		</description>
+		<sheet action="Reaction" usage="{{charisma:modifier}}/Long Rest">
+			<description>When you or an ally reduces a hostile creature that has dealt damage to you to 0 hit points, you can unleash a Warcry as a reaction. When you unleash your Warcry in this way, you do not expend any Leadership Dice and you use a d12 in place of your Leadership Die.</description>
+		</sheet>
+	</element>
+
+	<!--Feature Replacement Grants-->
+	<element name="Chieftan's Proficiency Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_CHIEFTANS_PRESENCE_CHIEFTANS_PROFICIENCY" />
+	<element name="Wolfpack Rush Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_CHIEFTANS_PRESENCE_WOLFPACK_RUSH" />
+	<element name="Warcry Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_CHIEFTANS_PRESENCE_WARCRY" />
+	<element name="Savage Momentum Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_CHIEFTANS_PRESENCE_SAVAGE_MOMENTUM" />
+	<element name="Reckless Assault Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_CHIEFTANS_PRESENCE_RECKLESS_ASSAULT" />
+	<element name="Wolfpack Tactics Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_CHIEFTANS_PRESENCE_WOLFPACK_TACTICS" />
+	<element name="Booming Shout Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_CHIEFTANS_PRESENCE_BOOMING_SHOUT" />
+	<element name="Bloody Victory Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_CHIEFTANS_PRESENCE_BLOODY_VICTORY" />
+	
+</elements>

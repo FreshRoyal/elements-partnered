@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Commander's Presence</name>
+		<description>Commander's Presence from The Warlord Class: KibblesTasty</description>
+		<update version="0.0.1">
+			<file name="warlord-commander.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/the-warlord-class-kibblestasty/archetypes/warlord-commander.xml" />
+		</update>
+	</info>
+
+	<element name="Commander's Presence" type="Archetype" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_WARLORD_COMMANDERS_PRESENCE">
+		<supports>WARLORD Warlord Presence</supports>
+		<description>
+			<p>A Commander on the field can be many things—a trusted sergeant, a weary veteran, or merely a person with an uncommon degree of common sense and a particularly keen eye for how to win a fight.</p>
+			<p class="indent">While not as flashy as some of the other Presences on the Battlefield, that just means they are less likely to get themselves skewered. A keen word there and helping hand here, their influence is subtle but effective, inexorably shifting the tides of battle in their favor.</p>
+			<p class="indent">A Commander can come from any background, but is usually someone that has acquired their Wisdom the hard way, having seen a bit of what life and battlefields have to offer.</p>
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_COMMANDERS_PRESENCE_MARTIAL_PROFICIENCY" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_COMMANDERS_PRESENCE_FORM_UP" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_COMMANDERS_PRESENCE_KEEN_POINTER" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_COMMANDERS_PRESENCE_ON_YOUR_FEET" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_COMMANDERS_PRESENCE_MARTIAL_ADVANTAGE" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_COMMANDERS_PRESENCE_BULWARK" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_COMMANDERS_PRESENCE_NO_ONE_LEFT_BEHIND" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_COMMANDERS_PRESENCE_MARTIAL_PROFICIENCY" level="1" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_COMMANDERS_PRESENCE_FORM_UP" level="1" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_COMMANDERS_PRESENCE_KEEN_POINTER" level="3" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_COMMANDERS_PRESENCE_ON_YOUR_FEET" level="7" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_COMMANDERS_PRESENCE_MARTIAL_ADVANTAGE" level="11" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_COMMANDERS_PRESENCE_BULWARK" level="15" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_COMMANDERS_PRESENCE_NO_ONE_LEFT_BEHIND" level="18" />
+		</rules>
+	</element>
+
+	<element name="Martial Proficiency" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_COMMANDERS_PRESENCE_MARTIAL_PROFICIENCY">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_COMMANDERS_PRESENCE_MARTIAL_PROFICIENCY</requirements>
+		<description>
+			<p>Starting at 1st level when you take this Presence, you gain proficiency in heavy armor, shields, and martial weapons.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_HEAVY_ARMOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_SHIELDS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_MARTIAL_WEAPONS" />
+		</rules>
+	</element>
+
+	<element name="Form Up!" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_COMMANDERS_PRESENCE_FORM_UP">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_COMMANDERS_PRESENCE_FORM_UP</requirements>
+		<description>
+			<p>Starting at 1st level, when you roll initiative and are not surprised, any number of friendly creatures within 30 feet of you can move up to their speed a number of feet equal to five times your Wisdom modifier (minimum 5 feet).</p>
+			<div class="sidebar">
+				<h5>Sequential Movement at the Same Time.</h5>
+				<p>D&amp;D is typically a turn-based game, and thus people do not typically move at the same time; an ability that allows multiple creatures to move at the same time opens the door to questions about order. This ability represents the Commander's Presence causing their companions to spring into a well oiled routine, and it is recommended that you let the players move in their desired order during this movement.</p>
+				<p class="indent">It should also be noted that this movement is determined by the player moving. A Warlord grants their allies the ability to move, they do not necessarily move them.</p>
+			</div>
+		</description>
+		<sheet>
+			<description>When you roll initiative and are not surprised, any number of friendly creatures within 30 ft of you can move up to their speed, up to {{warlord:form up:speed}} ft.</description>
+		</sheet>
+		<rules>
+			<stat name="warlord:form up:speed" value="5" bonus="bonus" />
+			<stat name="warlord:form up:speed" value="warlord:form up:speed:wisdom" bonus="bonus" />
+			<stat name="warlord:form up:speed:wisdom" value="wisdom:modifier" />
+			<stat name="warlord:form up:speed:wisdom" value="wisdom:modifier" />
+			<stat name="warlord:form up:speed:wisdom" value="wisdom:modifier" />
+			<stat name="warlord:form up:speed:wisdom" value="wisdom:modifier" />
+			<stat name="warlord:form up:speed:wisdom" value="wisdom:modifier" />
+		</rules>
+	</element>
+
+	<element name="Keen Pointer" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_COMMANDERS_PRESENCE_KEEN_POINTER">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_COMMANDERS_PRESENCE_KEEN_POINTER</requirements>
+		<description>
+			<p>Starting at 3rd level, you can take the Helpful Word bonus action without expending a Leadership Die if you are within 5 feet of the creature you are taking the Help action against.</p>
+			<p class="indent">When you do so, you can expend Leadership Dice to apply Rallying Mark to the creature you are targeting with this Help action.</p>
+		</description>
+		<sheet>
+			<description>You can take the Helpful Word bonus action without expending a Leadership Die if you are within 5 ft of the creature you are taking the Help action against. When you do so, you can expend Leadership Dice to apply Rallying Mark to the creature you are targeting with this Help action.</description>
+		</sheet>
+	</element>
+
+	<element name="On Your Feet!" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_COMMANDERS_PRESENCE_ON_YOUR_FEET">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_COMMANDERS_PRESENCE_ON_YOUR_FEET</requirements>
+		<description>
+			<p>Starting at 7th level, you can use a bonus action and expend one Leadership Die to restore the will to fight in an allied creature. Choose a friendly creature within 5 feet of you. That creature regains hit points equal to your Leadership die.</p>
+			<p class="indent">When you use this feature to restore hit points to a creature at 0 hit points, you can add your Wisdom modifier to the amount of hit points restored. If the creature is prone, it can choose to stand immediately.</p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>You can expend one Leadership Die to restore the will to fight in an allied creature. Choose a friendly creature within 5 ft of you. That creature regains hit points equal to your Leadership die. When you use this feature to restore hit points to a creature at 0 hit points, you can add {{wisdom:modifier}} to the amount of hit points restored. If the creature is prone, it can choose to stand immediately.</description>
+		</sheet>
+	</element>
+
+	<element name="Martial Advantage" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_COMMANDERS_PRESENCE_MARTIAL_ADVANTAGE">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_COMMANDERS_PRESENCE_MARTIAL_ADVANTAGE</requirements>
+		<description>
+			<p>Starting at 11th level, you've learned to leverage fighting alongside an ally. Once per turn, you can deal an extra 2d6 damage to a creature you hit with a weapon attack if that creature is within 5 feet of one of your allies that isn't incapacitated.</p>
+		</description>
+		<sheet>
+			<description>You can deal an extra 2d6 damage to a creature you hit with a weapon attack if that creature is within 5 ft of one of your allies that isn't incapacitated.</description>
+		</sheet>
+	</element>
+
+	<element name="Bulwark" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_COMMANDERS_PRESENCE_BULWARK">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_COMMANDERS_PRESENCE_BULWARK</requirements>
+		<description>
+			<p>Starting at 15th level, when you and any number of friendly creatures within 30 feet of you make a saving throw against the same effect, your allies gain advantage on their saving throw if you succeed on the saving throw.</p>
+		</description>
+		<sheet>
+			<description>When you and any number of friendly creatures within 30 ft of you make a saving throw against the same effect, your allies gain advantage on their saving throw if you succeed on the saving throw.</description>
+		</sheet>
+	</element>
+
+	<element name="No One Left Behind!" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_COMMANDERS_PRESENCE_NO_ONE_LEFT_BEHIND">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_COMMANDERS_PRESENCE_NO_ONE_LEFT_BEHIND</requirements>
+		<description>
+			<p>Starting at 18th level, you can move up to your speed to get within 5 feet of a creature while using your On Your Feet feature. During this movement, you gain resistance to all damage and the target regains an additional 1d8 hit points for each attack of opportunity made against you during this movement.</p>
+		</description>
+		<sheet>
+			<description>You can move up to your speed to get within 5 ft of a creature while using your On Your Feet feature. During this movement, you gain resistance to all damage and the target regains an additional 1d8 hit points for each attack of opportunity made against you during this movement.</description>
+		</sheet>
+	</element>
+
+	<!--Feature Replacement Grants-->
+	<element name="Martial Proficiency Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_COMMANDERS_PRESENCE_MARTIAL_PROFICIENCY" />
+	<element name="Form Up! Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_COMMANDERS_PRESENCE_FORM_UP" />
+	<element name="Keen Pointer Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_COMMANDERS_PRESENCE_KEEN_POINTER" />
+	<element name="On Your Feet! Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_COMMANDERS_PRESENCE_ON_YOUR_FEET" />
+	<element name="Martial Advantage Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_COMMANDERS_PRESENCE_MARTIAL_ADVANTAGE" />
+	<element name="Bulwark Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_COMMANDERS_PRESENCE_BULWARK" />
+	<element name="No One Left Behind! Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_COMMANDERS_PRESENCE_NO_ONE_LEFT_BEHIND" />
+	
+</elements>

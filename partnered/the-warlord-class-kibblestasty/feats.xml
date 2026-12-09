@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Feats</name>
+		<description>Feats from The Warlord Class: KibblesTasty</description>
+		<update version="0.0.1">
+			<file name="feats.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/the-warlord-class-kibblestasty/feats.xml" />
+		</update>
+	</info>
+
+	<element name="Helping Hand" type="Feat" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_FEAT_HELPING_HAND">
+		<description>
+			<p>You gain the following benefits.</p>
+			<ul>
+				<li><b><i>Ability Score Increase.</i></b> Increase Wisdom, Intelligence, or Charisma by 1, to a maximum of 20.</li>
+				<li><b><i>Boosting Shoves.</i></b> When a willing allied creature moves out of your reach, you can use your reaction to give them a boost, shoving them 5 feet. This occurs before any opportunity attack their movement might provoke, and may prevent them from taking an opportunity attack.</li>
+				<li><b><i>Get Down.</i></b> When an allied creature is forced to make a Dexterity saving throw while within 5 feet of you, you can use your reaction to shove them 5 feet, potentially out of the effect. If the effect is targeted, you can instead interpose yourself, giving them advantage on saving throw, but forcing you to save against the same effect.</li>
+			</ul>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Helping Hand)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_FEAT_FEATURE_HELPING_HAND_BOOSTING_SHOVES" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_FEAT_FEATURE_HELPING_HAND_GET_DOWN" />
+		</rules>
+	</element>
+	<element name="Boosting Shoves" type="Feat Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_FEAT_FEATURE_HELPING_HAND_BOOSTING_SHOVES">
+		<description>
+			<p>When a willing allied creature moves out of your reach, you can use your reaction to give them a boost, shoving them 5 feet. This occurs before any opportunity attack their movement might provoke, and may prevent them from taking an opportunity attack.</p>
+		</description>
+		<sheet action="Reaction">
+			<description>When a willing allied creature moves out of your reach, you can give them a boost, shoving them 5 ft. This occurs before any opportunity attack their movement might provoke, and may prevent them from taking an opportunity attack.</description>
+		</sheet>
+	</element>
+	<element name="Get Down" type="Feat Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_FEAT_FEATURE_HELPING_HAND_GET_DOWN">
+		<description>
+			<p>When an allied creature is forced to make a Dexterity saving throw while within 5 feet of you, you can use your reaction to shove them 5 feet, potentially out of the effect. If the effect is targeted, you can instead interpose yourself, giving them advantage on saving throw, but forcing you to save against the same effect.</p>
+		</description>
+		<sheet action="Reaction">
+			<description>When an allied creature is forced to make a Dexterity saving throw while within 5 ft of you, you can shove them 5 ft, potentially out of the effect. If the effect is targeted, you can instead interpose yourself, giving them advantage on saving throw, but forcing you to save against the same effect.</description>
+		</sheet>
+	</element>
+
+	<element name="Synchronized Combatant" type="Feat" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_FEAT_SYNCHRONIZED_COMBATANT">
+		<requirements>[character:4]||ID_KTH_WARLORD_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+</prerequisite>
+		<description>
+			<p>You have an intuitive understanding of your allies movement, allowing to coordinate perfectly with their actions. You gain the following benefits:</p>
+			<ul>
+				<li><b><i>Ability Score Increase.</i></b> Increase your Dexterity, Wisdom, or Charisma by 1.</li>
+				<li><b><i>Synchronized Movement.</i></b> Your space is not difficult terrain for your allies, and allies can move into your space to make an attack, but still cannot end their turn your space (and cannot move into your space if they don't have the movement to move out of it).</li>
+			</ul>
+		</description>
+		<sheet>
+			<description>Your space is not difficult terrain for your allies, and allies can move into your space to make an attack, but still cannot end their turn your space (and cannot move into your space if they don't have the movement to move out of it).</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Synchronized Combatant)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_DEXTERITY|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Tactical Combatant" type="Feat" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_FEAT_TACTICAL_COMBATANT">
+		<requirements>[character:4]||ID_KTH_WARLORD_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+</prerequisite>
+		<description>
+			<p>You have an intuitive understanding of your allies movement, allowing to coordinate perfectly with their actions. You gain the following benefits:</p>
+			<ul>
+				<li><b><i>Ability Score Increase.</i></b> Increase one ability score of your choice by 1.</li>
+				<li><b><i>Combat Help.</i></b> Once per turn when you take the Attack action, you can replace one attack with the Help action.</li>
+				<li><b><i>Varied Tactics.</i></b> When you take the Help action to aid a friendly creature in attacking a target, the range becomes 10 feet and you can Help an additional creature as part of the same action.</li>
+			</ul>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Tactical Combatant)" supports="Feat Ability Score Increase" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_FEAT_FEATURE_TACTICAL_COMBATANT_COMBAT_HELP" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_FEAT_FEATURE_TACTICAL_COMBATANT_VARIED_TACTICS" />
+		</rules>
+	</element>
+	<element name="Combat Help" type="Feat Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_FEAT_FEATURE_TACTICAL_COMBATANT_COMBAT_HELP">
+		<description>
+			<p>Once per turn when you take the Attack action, you can replace one attack with the Help action.</p>
+		</description>
+		<sheet action="Attack" usage="1/Turn">
+			<description>When you take the Attack action, you can replace one attack with the Help action.</description>
+		</sheet>
+	</element>
+	<element name="Varied Tactics" type="Feat Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_FEAT_FEATURE_TACTICAL_COMBATANT_VARIED_TACTICS">
+		<description>
+			<p>When you take the Help action to aid a friendly creature in attacking a target, the range becomes 10 feet and you can Help an additional creature as part of the same action.</p>
+		</description>
+		<sheet>
+			<description>When you take the Help action to aid a friendly creature in attacking a target, the range becomes 10 ft and you can Help an additional creature as part of the same action.</description>
+		</sheet>
+	</element>
+
+	<!--Feat Unlocker-->
+	<element name="Feat Unlocker" type="Item" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ITEM_FEAT_UNLOCKER">
+		<compendium display="false" />
+		<description>
+			<p>Once equipped, this item allows you to ignore prerequisites for all of the <i>The Warlord Class: KibblesTasty</i> Feats, including level requirements.</p>
+		</description>
+		<setters>
+			<set name="category">Additional Feature</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<grant type="Grants" id="ID_KTH_WARLORD_GRANTS_FEAT_UNLOCKER" />
+		</rules>
+	</element>
+
+	<element name="Feat Unlocker" type="Grants" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_GRANTS_FEAT_UNLOCKER" />
+	
+	
+	
+</elements>

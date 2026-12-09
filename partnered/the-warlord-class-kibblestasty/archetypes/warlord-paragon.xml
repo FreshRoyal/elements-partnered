@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Paragon's Presence</name>
+		<description>Paragon's Presence from The Warlord Class: KibblesTasty</description>
+		<update version="0.0.1">
+			<file name="warlord-paragon.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/the-warlord-class-kibblestasty/archetypes/warlord-paragon.xml" />
+		</update>
+	</info>
+
+	<element name="Paragon's Presence" type="Archetype" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_WARLORD_PARAGONS_PRESENCE">
+		<supports>WARLORD Warlord Presence</supports>
+		<description>
+			<p>Legends tell of warriors that fight at the front of a legion, of the valor they display and the inspiration it gives their comrades. A Paragon before their army is a dauntless foe, and an army behind their Paragon is an unstoppable legion.</p>
+			<p class="indent">A Paragon is not inherently good or evil. An evil legion can be led by a bold and charismatic Warlord just as effectively as the forces of good.</p>
+			<p class="indent">As they tend to be those that inspire an organized force, more often than not they will be lawful, but what that personal code of laws entails can vary quite widely.</p>
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PARAGONS_PRESENCE_MARTIAL_PROFICIENCY" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PARAGONS_PRESENCE_LEAD_THE_CHARGE" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PARAGONS_PRESENCE_FIGHTING_STYLE" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PARAGONS_PRESENCE_HEROIC_STRIKE" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PARAGONS_PRESENCE_STAND_DEFIANT" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PARAGONS_PRESENCE_INSPIRED_WARRIOR" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PARAGONS_PRESENCE_DAUNTLESS_RESOLVE" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PARAGONS_PRESENCE_INVINCIBLE_LEGION" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PARAGONS_PRESENCE_MARTIAL_PROFICIENCY" level="1" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PARAGONS_PRESENCE_LEAD_THE_CHARGE" level="1" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PARAGONS_PRESENCE_FIGHTING_STYLE" level="3" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PARAGONS_PRESENCE_HEROIC_STRIKE" level="3" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PARAGONS_PRESENCE_STAND_DEFIANT" level="7" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PARAGONS_PRESENCE_INSPIRED_WARRIOR" level="11" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PARAGONS_PRESENCE_DAUNTLESS_RESOLVE" level="15" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PARAGONS_PRESENCE_INVINCIBLE_LEGION" level="18" />
+		</rules>
+	</element>
+
+	<element name="Martial Proficiency" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PARAGONS_PRESENCE_MARTIAL_PROFICIENCY">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_PARAGONS_PRESENCE_MARTIAL_PROFICIENCY</requirements>
+		<description>
+			<p>Starting at 1st level when you take this Presence, you gain proficiency in heavy armor, shields, and martial weapons.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_HEAVY_ARMOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_SHIELDS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_MARTIAL_WEAPONS" />
+		</rules>
+	</element>
+
+	<element name="Lead the Charge" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PARAGONS_PRESENCE_LEAD_THE_CHARGE">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_PARAGONS_PRESENCE_LEAD_THE_CHARGE</requirements>
+		<description>
+			<p>Starting at 1st level, you can give yourself a bonus to your initiative rolls equal to your Charisma modifier. Additionally, when you roll initiative you gain temporary hit points equal to your Charisma modifier + your proficiency bonus.</p>
+		</description>
+		<sheet>
+			<description>When you roll initiative you gain {{warlord:lead the charge:thp}} temporary hit points.</description>
+		</sheet>
+		<rules>
+			<stat name="warlord:lead the charge:thp" value="charisma:modifier" bonus="ability" />
+			<stat name="warlord:lead the charge:thp" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Fighting Style" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PARAGONS_PRESENCE_FIGHTING_STYLE">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_PARAGONS_PRESENCE_FIGHTING_STYLE</requirements>
+		<description>
+			<p>Starting at 3rd level, you adopt a particular style of fighting as your specialty. Choose one of the following options. You can't take a Fighting Style option more than once, even if you later get to choose again:</p>
+			<ul>
+				<li><b>Defense:</b> While you are wearing armor, you gain a +1 bonus to AC.</li>
+				<li><b>Dueling:</b> When you are wielding a melee weapon in one hand and no other weapons, you gain a +2 bonus to damage rolls with that weapon.</li>
+				<li><b>Great Weapon Fighting:</b> When you roll a 1 or 2 on a damage die for an attack you make with a melee weapon that you are wielding with two hands, you can reroll the die and must use the new roll, even if the new roll is a 1 or a 2. The weapon must have the two-handed or versatile property for you to gain this benefit.</li>
+				<li><b>Two-Weapon Fighting:</b> When you engage in two-weapon fighting, you can add your ability modifier to the damage of the second attack.</li>
+			</ul>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Class Feature" name="Fighting Style (Paragon's Presence)" supports="ID_WOTC_PHB_CLASS_FEATURE_FIGHTINGSTYLE_DEFENSE|ID_WOTC_PHB_CLASS_FEATURE_FIGHTINGSTYLE_DUELING|ID_WOTC_PHB_CLASS_FEATURE_FIGHTINGSTYLE_GREAT_WEAPON_FIGHTING|ID_WOTC_PHB_CLASS_FEATURE_FIGHTINGSTYLE_TWOWEAPON_FIGHTING" />
+		</rules>
+	</element>
+
+	<element name="Heroic Strike" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PARAGONS_PRESENCE_HEROIC_STRIKE">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_PARAGONS_PRESENCE_HEROIC_STRIKE</requirements>
+		<description>
+			<p>Additionally at 3rd level, when you take the Attack action, once per turn you can expend Leadership Dice (up to your per turn limit) to apply Rallying Mark as part of a melee weapon attack.</p>
+			<p class="indent">Whenever you expend Leadership Dice as part of making an attack, you can add the expended Leadership Dice to the damage roll of the attack.</p>
+		</description>
+		<sheet usage="1/Turn">
+			<description>When you take the Attack action, you can expend up to {{warlord:leadership dice:limit}} Leadership Dice to apply Rallying Mark as part of a melee weapon attack. Whenever you expend Leadership Dice as part of making an attack, you can add the expended Leadership Dice to the damage roll of the attack.</description>
+		</sheet>
+	</element>
+
+	<element name="Stand Defiant" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PARAGONS_PRESENCE_STAND_DEFIANT">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_PARAGONS_PRESENCE_STAND_DEFIANT</requirements>
+		<description>
+			<p>Starting at 7th level, when you are reduced to zero hit points, you instantly regain a number of hit points equal to your Charisma modifier (minimum 1). Additionally, you can expend a number of Leadership Dice equal to the number of friendly creatures within 60 feet of you, regaining additional hit points equal to the value rolled this way. Once you use this feature, you cannot use it again until you complete a short or long rest.</p>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>When you are reduced to zero hit points, you instantly regain {{warlord:stand defiant:hp}} hit points. Additionally, you can expend a number of Leadership Dice equal to the number of friendly creatures within 60 ft of you, regaining additional hit points equal to the value rolled this way.</description>
+		</sheet>
+		<rules>
+			<stat name="warlord:stand defiant:hp" value="1" bonus="bonus" />
+			<stat name="warlord:stand defiant:hp" value="charisma:modifier" bonus="bonus" />
+		</rules>
+	</element>
+
+	<element name="Inspired Warrior" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PARAGONS_PRESENCE_INSPIRED_WARRIOR">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_PARAGONS_PRESENCE_INSPIRED_WARRIOR</requirements>
+		<description>
+			<p>Starting at 11th level, once per turn, when one of your allies within 30 feet takes or deals damage, you gain d4 dice, adding it to a pool of dice. You can have a maximum number of d4 dice in this pool equal to your Charisma modifier (minimum 1).</p>
+			<p class="indent">Until the end of your next turn, when you deal damage you can expend any number of dice from this pool rolling them and dealing additional damage equal to the value rolled.</p>
+			<div class="sidebar">
+				<h5>The Prowess of the Inspired</h5>
+				<p>Effectively in almost all cases, what this ability boils down to is that if their companions are fighting around them within 30 feet, the Paragon will add a number of d4 equal to their Charisma modifier to the first attack on their turn.</p>
+				<p class="indent">The ability can be simplified to that, but that will result in it being slightly stronger than anticipated if the Paragon moves first or has few companions at their side.</p>
+			</div>
+		</description>
+		<sheet usage="1/Turn">
+			<description>When one of your allies within 30 ft takes or deals damage, you gain d4 dice, adding it to a pool of dice. You can have a maximum of {{warlord:inspired warrior:dice}}d4. Until the end of your next turn, when you deal damage you can expend any number of dice from this pool rolling them and dealing additional damage equal to the value rolled.</description>
+		</sheet>
+		<rules>
+			<stat name="warlord:inspired warrior:dice" value="1" bonus="bonus" />
+			<stat name="warlord:inspired warrior:dice" value="charisma:modifier" bonus="bonus" />
+		</rules>
+	</element>
+
+	<element name="Dauntless Resolve" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PARAGONS_PRESENCE_DAUNTLESS_RESOLVE">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_PARAGONS_PRESENCE_DAUNTLESS_RESOLVE</requirements>
+		<description>
+			<p>Starting at 15th level, when you fail a saving throw, you can choose to succeed instead. Once you do this, you cannot do this again until you complete a long rest.</p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>When you fail a saving throw, you can choose to succeed instead.</description>
+		</sheet>
+	</element>
+
+	<element name="Invincible Legion" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_PARAGONS_PRESENCE_INVINCIBLE_LEGION">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_PARAGONS_PRESENCE_INVINCIBLE_LEGION</requirements>
+		<description>
+			<p>Starting at 18th level, your allies will never fall so long as their symbol of hope remains. When a friendly creature within 60 feet of you is reduced to 0 hit points, but not killed outright, they can drop to 1 hit point instead so long as they can see or hear you.</p>
+			<p class="indent">Once a creature benefits from this effect, they cannot benefit from it again until they complete a long rest.</p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>When a friendly creature within 60 ft of you is reduced to 0 hit points, but not killed outright, they can drop to 1 hit point instead so long as they can see or hear you. A creature can only benefit from this once until they complete a long rest.</description>
+		</sheet>
+	</element>
+
+	<!--Feature Replacement Grants-->
+	<element name="Martial Proficiency Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_PARAGONS_PRESENCE_MARTIAL_PROFICIENCY" />
+	<element name="Lead the Charge Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_PARAGONS_PRESENCE_LEAD_THE_CHARGE" />
+	<element name="Fighting Style Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_PARAGONS_PRESENCE_FIGHTING_STYLE" />
+	<element name="Heroic Strike Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_PARAGONS_PRESENCE_HEROIC_STRIKE" />
+	<element name="Stand Defiant Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_PARAGONS_PRESENCE_STAND_DEFIANT" />
+	<element name="Inspired Warrior Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_PARAGONS_PRESENCE_INSPIRED_WARRIOR" />
+	<element name="Dauntless Resolve Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_PARAGONS_PRESENCE_DAUNTLESS_RESOLVE" />
+	<element name="Invincible Legion Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_PARAGONS_PRESENCE_INVINCIBLE_LEGION" />
+	
+</elements>

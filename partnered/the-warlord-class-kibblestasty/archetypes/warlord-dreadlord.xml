@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Dreadlord's Presence</name>
+		<description>Dreadlord's Presence from The Warlord Class: KibblesTasty</description>
+		<update version="0.0.1">
+			<file name="warlord-dreadlord.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/the-warlord-class-kibblestasty/archetypes/warlord-dreadlord.xml" />
+		</update>
+	</info>
+
+	<element name="Dreadlord's Presence" type="Archetype" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_WARLORD_DREADLORDS_PRESENCE">
+		<supports>WARLORD Warlord Presence</supports>
+		<description>
+			<p>A warlord that follows this path specializes in terror and fear, usually localized to their enemies. While other warlords look to boost and inspire their allies, a Dreadlord works to undermine and terrify their enemies, crushing their will to fight and leaving them as prey easily slaughtered.</p>
+			<p class="indent">A dreadlord is not always evil, though they most often show up in the ranks of evil, but by their very nature they are someone that can instill dread and terror. The source of this dread can be cursed visage, supernatural gift, or simply a tyrannical force of will.</p>
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DREADLORDS_PRESENCE_DREADLORD_PROFICIENCY" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DREADLORDS_PRESENCE_UNAPPROACHABLE" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DREADLORDS_PRESENCE_DEMORALIZATION_DICE" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DREADLORDS_PRESENCE_SUPERNATURAL_DREAD" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DREADLORDS_PRESENCE_IRON_MASK" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DREADLORDS_PRESENCE_PUNISH_THE_WEAK" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DREADLORDS_PRESENCE_INSTINCTIVE_FLINCH" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DREADLORDS_PRESENCE_EXPANDED_DOMINION" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DREADLORDS_PRESENCE_DREADFUL_TERROR" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DREADLORDS_PRESENCE_DREADLORD_PROFICIENCY" level="1" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DREADLORDS_PRESENCE_UNAPPROACHABLE" level="1" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DREADLORDS_PRESENCE_DEMORALIZATION_DICE" level="3" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DREADLORDS_PRESENCE_SUPERNATURAL_DREAD" level="7" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DREADLORDS_PRESENCE_IRON_MASK" level="7" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DREADLORDS_PRESENCE_PUNISH_THE_WEAK" level="11" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DREADLORDS_PRESENCE_INSTINCTIVE_FLINCH" level="15" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DREADLORDS_PRESENCE_EXPANDED_DOMINION" level="15" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DREADLORDS_PRESENCE_DREADFUL_TERROR" level="18" />
+		</rules>
+	</element>
+
+	<element name="Dreadlord Proficiency" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DREADLORDS_PRESENCE_DREADLORD_PROFICIENCY">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_DREADLORDS_PRESENCE_DREADLORD_PROFICIENCY</requirements>
+		<description>
+			<p>Starting at 1st level when you select this Presence, you gain proficiency in heavy armor and the Intimidation skill, or another skill of your choice if you're already proficient in Intimidation.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_HEAVY_ARMOR" />
+			<select type="Proficiency" name="Skill Proficiency (Dreadlord Proficiency)" supports="Skill" default="ID_PROFICIENCY_SKILL_INTIMIDATION" default-behaviour="force" />
+		</rules>
+	</element>
+
+	<element name="Unapproachable" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DREADLORDS_PRESENCE_UNAPPROACHABLE">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_DREADLORDS_PRESENCE_UNAPPROACHABLE</requirements>
+		<description>
+			<p>Additionally at 1st level, your intimidating presence causes your foes to falter at the start of combat. After rolling initiative, the first attack by the first hostile creature to attack an allied creature within 30 feet of you has disadvantage.</p>
+		</description>
+		<sheet>
+			<description>After rolling initiative, the first attack by the first hostile creature to attack an allied creature within 30 ft of you has disadvantage.</description>
+		</sheet>
+	</element>
+
+	<element name="Demoralization Dice" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DREADLORDS_PRESENCE_DEMORALIZATION_DICE">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_DREADLORDS_PRESENCE_DEMORALIZATION_DICE</requirements>
+		<description>
+			<p>Starting at 3rd level, whenever you spend a Leadership Die, you gain a special Demoralization Die of equal size. Demoralization Dice last until you have gone 1 minute without earning or spending one. You can spend Demoralization Die as a reaction on one of the following effects:</p>
+			<ul>
+				<li><b>Make it Excruciating.</b> When a creature within 30 feet of you takes damage from a weapon attack roll made by an ally of yours, as a reaction you can expend Demoralization Dice (up to your Leadership Die limit), rolling them and causing the target to take additional damage of the same damage type equal the value of the rolled dice.</li>
+				<li><b>Don't Touch That.</b> When a creature attacks an allied creature within 30 feet of you, as a reaction you can expend one Demoralization Dice, rolling it and reducing the attacker's attack roll.</li>
+				<li><b>Are You Sure?</b> When a creature ends their turn within 5 feet of you, as a reaction you can expend Demoralization Dice (up to your Leadership Die limit) and force the creature to make a Wisdom saving throw (DC 8 + your Charisma modifier + your proficiency bonus). On failure, the creature uses their reaction to move a number of feet away from you equal to 10 × the Demoralization Dice spent. The target automatically passes if they are immune to the frightened condition.</li>
+			</ul>
+		</description>
+		<sheet action="Reaction">
+			<description>Whenever you spend a Leadership Die, you gain a special Demoralization Die of equal size. Demoralization Dice last until you have gone 1 minute without earning or spending one. You can spend Demoralization Die on one of the following effects: &#13;
+			• Make it Excruciating. When a creature within {{warlord:make it excruciating:range}} ft of you takes damage from a weapon attack roll made by an ally of yours, you can expend up to {{warlord:leadership dice:limit}} Demoralization Dice, rolling them and causing the target to take additional damage of the same damage type equal the value of the rolled dice. &#13;
+			• Don't Touch That. When a creature attacks an allied creature within {{warlord:dont touch that:range}} ft of you, you can expend one Demoralization Dice, rolling it and reducing the attacker's attack roll. &#13;
+			• Are You Sure? When a creature ends their turn within {{warlord:are you sure:range}} ft of you, as a reaction you can expend up to {{warlord:leadership dice:limit}} Demoralization Dice and force the creature to make a DC{{warlord:are you sure:dc}} Wisdom saving throw. On failure, the creature uses their reaction to move a number of feet away from you equal to 10 × the Demoralization Dice spent. The target automatically passes if they are immune to the frightened condition.</description>
+		</sheet>
+		<rules>
+			<stat name="warlord:make it excruciating:range" value="30" bonus="base" />
+			<stat name="warlord:dont touch that:range" value="30" bonus="base" />
+			<stat name="warlord:are you sure:range" value="5" bonus="base" />
+			
+			<stat name="warlord:are you sure:dc" value="8" bonus="base" />
+			<stat name="warlord:are you sure:dc" value="charisma:modifier" bonus="ability" />
+			<stat name="warlord:are you sure:dc" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Supernatural Dread" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DREADLORDS_PRESENCE_SUPERNATURAL_DREAD">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_DREADLORDS_PRESENCE_SUPERNATURAL_DREAD</requirements>
+		<description>
+			<p>Starting at 7th level, you can use Leadership Dice (up to your per turn limit) to cast <i>cause fear</i> without a spell slot. The level of the spell is equal to the number of Leadership Dice spent.</p>
+			<p class="indent">Alternatively, you can spend 3 Leadership Dice (even if it exceeds your per turn limit) to instead cast <i>fear</i> without expending a spell slot or material component once. After you do this, you cannot cast fear this way again until you complete a long rest. Charisma is your spellcasting modifier for these spells.</p>
+		</description>
+		<sheet>
+			<description>You can use up to {{warlord:leadership dice:limit}} Leadership Dice to cast cause fear without a spell slot. The level of the spell is equal to the number of Leadership Dice spent. &#13;
+			Alternatively, you can spend 3 Leadership Dice (even if it exceeds your per turn limit) to instead cast fear without expending a spell slot or material component once. After you do this, you cannot cast fear this way again until you complete a long rest. Charisma is your spellcasting modifier for these spells.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_XGTE_SPELL_CAUSE_FEAR" />
+			<grant type="Spell" id="ID_PHB_SPELL_FEAR" />
+		</rules>
+	</element>
+
+	<element name="Iron Mask" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DREADLORDS_PRESENCE_IRON_MASK">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_DREADLORDS_PRESENCE_IRON_MASK</requirements>
+		<description>
+			<p>Additionally at 7th level, you are exceptionally good at masking your emotions. Creatures have disadvantage on Wisdom (Insight) ability checks against you.</p>
+			<p class="indent">Additionally, you can suppress the effect of the frightened condition on yourself, but it requires concentration (as if concentrating on a spell). You cannot lose concentration on the effect, but cannot maintain it while concentrating on a spell.</p>
+		</description>
+		<sheet>
+			<description>Creatures have disadvantage on Wisdom (Insight) ability checks against you. &#13;
+			Additionally, you can suppress the effect of the frightened condition on yourself, but it requires concentration. You cannot lose concentration on the effect, but cannot maintain it while concentrating on a spell.</description>
+		</sheet>
+	</element>
+
+	<element name="Punish the Weak" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DREADLORDS_PRESENCE_PUNISH_THE_WEAK">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_DREADLORDS_PRESENCE_PUNISH_THE_WEAK</requirements>
+		<description>
+			<p>Starting at 11th level, when you target a creature within 60 feet of you with any ability, feature, or attack, you can mark them for punishment (no action required). The mark lasts until the creature ends their turn more than 60 feet from you, dies, or you mark another creature. Once per turn when the marked creature takes damage, they take an additional 1d8 damage. This is increased to 1d12 if the target is frightened of you.</p>
+		</description>
+		<sheet>
+			<description>When you target a creature within 60 ft of you with any ability, feature, or attack, you can mark them. The mark lasts until the creature ends their turn more than 60 ft from you, dies, or you mark another creature. Once per turn when the marked creature takes damage, they take an additional 1d8 damage. This is increased to 1d12 if the target is frightened of you.</description>
+		</sheet>
+	</element>
+
+	<element name="Instinctive Flinch" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DREADLORDS_PRESENCE_INSTINCTIVE_FLINCH">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_DREADLORDS_PRESENCE_INSTINCTIVE_FLINCH</requirements>
+		<description>
+			<p>Starting at 15th level, when a creature passes a Wisdom saving throw against one of your features that would cause them to become frightened or flee, they still gain disadvantage on their next attack roll made before the start of your next turn. This has no effect if the target is immune to the frightened condition.</p>
+		</description>
+		<sheet>
+			<description>When a creature passes a Wisdom saving throw against one of your features that would cause them to become frightened or flee, they still gain disadvantage on their next attack roll made before the start of your next turn. This has no effect if the target is immune to the frightened condition.</description>
+		</sheet>
+	</element>
+
+	<element name="Expanded Dominion" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DREADLORDS_PRESENCE_EXPANDED_DOMINION">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_DREADLORDS_PRESENCE_EXPANDED_DOMINION</requirements>
+		<description>
+			<p>Additionally at 15th level, the range of your Demoralization Dice effects are doubled (making them 60 feet, 60 feet, and 10 feet, respectively).</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="warlord:make it excruciating:range" value="30" bonus="double" />
+			<stat name="warlord:dont touch that:range" value="30" bonus="double" />
+			<stat name="warlord:are you sure:range" value="5" bonus="double" />
+		</rules>
+	</element>
+
+	<element name="Dreadful Terror" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DREADLORDS_PRESENCE_DREADFUL_TERROR">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_DREADLORDS_PRESENCE_DREADFUL_TERROR</requirements>
+		<description>
+			<p>Starting at 18th level, when a target becomes frightened of you, you can expend Demoralization Dice to enhance the effect (no action required).</p>
+			<ul>
+				<li><b>Panicked Terror.</b> The target immediately spends their reaction to move up to half of their movement speed away from you.</li>
+				<li><b>Blind Terror.</b> You can expend 2 Demoralization Dice to cause the target to become blinded until the start of your next turn.</li>
+				<li><b>Paralyzing Terror.</b> You can expend 3 Demoralization Dice to cause the target to become paralyzed until the start of your next turn.</li>
+			</ul>
+		</description>
+		<sheet>
+			<description>When a target becomes frightened of you, you can expend Demoralization Dice to enhance the effect: &#13;
+			• Panicked Terror. The target immediately spends their reaction to move up to half of their movement speed away from you. &#13;
+			• Blind Terror. You can expend 2 Demoralization Dice to cause the target to become blinded until the start of your next turn. &#13;
+			• Paralyzing Terror. You can expend 3 Demoralization Dice to cause the target to become paralyzed until the start of your next turn.</description>
+		</sheet>
+	</element>
+
+	<!--Feature Replacement Grants-->
+	<element name="Dreadlord Proficiency Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_DREADLORDS_PRESENCE_DREADLORD_PROFICIENCY" />
+	<element name="Unapproachable Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_DREADLORDS_PRESENCE_UNAPPROACHABLE" />
+	<element name="Demoralization Dice Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_DREADLORDS_PRESENCE_DEMORALIZATION_DICE" />
+	<element name="Supernatural Dread Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_DREADLORDS_PRESENCE_SUPERNATURAL_DREAD" />
+	<element name="Iron Mask Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_DREADLORDS_PRESENCE_IRON_MASK" />
+	<element name="Punish the Weak Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_DREADLORDS_PRESENCE_PUNISH_THE_WEAK" />
+	<element name="Instinctive Flinch Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_DREADLORDS_PRESENCE_INSTINCTIVE_FLINCH" />
+	<element name="Expanded Dominion Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_DREADLORDS_PRESENCE_EXPANDED_DOMINION" />
+	<element name="Expanded Dominion Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_DREADLORDS_PRESENCE_DREADFUL_TERROR" />
+	
+</elements>

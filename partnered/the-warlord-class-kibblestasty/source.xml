@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Source</name>
+		<description>The Warlord Class: KibblesTasty</description>
+		<update version="0.0.1">
+			<file name="source.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/the-warlord-class-kibblestasty/source.xml" />
+		</update>
+	</info>
+	<element name="The Warlord Class: KibblesTasty" type="Source" source="Core" id="ID_KTH_SOURCE_The_WARLORD_CLASS_KIBBLESTASTY">
+		<description>
+			<h5 style="margin-top:-1em">Every legend needs a leader.</h5>
+			<p>The <i>Warlord</i> is a martial support class that turns a ragtag group of ruffians into a legend—calling the shots, granting extra attacks, and hauling wounded allies back to their feet. No spells, no shortcuts: just leadership, clever tactics, and a presence that makes everyone around you fight beyond their limits.</p>
+		</description>
+		<setters>
+			<set name="abbreviation">WARLORD</set>
+			<set name="url">https://marketplace.dndbeyond.com/category/DBTX471FN</set>
+			<set name="image">https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/the-warlord-class-kibblestasty/WARLORD.png</set>
+			<set name="author" abbreviation="KTH" url="https://www.kthomebrew.com">KibblesTasty</set>
+			<set name="third-party">true</set>
+			<set name="release">20261201</set>
+		</setters>
+	</element>
+</elements>

@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Dancer's Presence</name>
+		<description>Dancer's Presence from The Warlord Class: KibblesTasty</description>
+		<update version="0.0.1">
+			<file name="warlord-dancer.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/the-warlord-class-kibblestasty/archetypes/warlord-dancer.xml" />
+		</update>
+	</info>
+
+	<element name="Dancer's Presence" type="Archetype" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_WARLORD_DANCERS_PRESENCE">
+		<supports>WARLORD Warlord Presence</supports>
+		<description>
+			<p>A unique presence on the battlefield, these graceful agents wind their way through death and destruction with a curious elegance, uplifting their allies and distracting their enemies. A dancer comes in many forms, be they prancing jesters or graceful enchanters, their presence seems supernaturally captivating to all who encounter them, for good or ill.</p>
+			<p class="indent">Though they seem out of place in danger, confused onlookers will often find them as the last ones standing in the most dangerous of situations, always one step out of the greatest danger.</p>
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DANCERS_PRESENCE_DANCERS_GRACE" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DANCERS_PRESENCE_GRACEFUL_ENTRANCE" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DANCERS_PRESENCE_BEWILDERING_STEPS" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DANCERS_PRESENCE_DANCERS_DODGE" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DANCERS_PRESENCE_BATTLEFIELD_GRACE" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DANCERS_PRESENCE_WHIRLING_THORNS" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DANCERS_PRESENCE_FURIOUS_TEMPO" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DANCERS_PRESENCE_EVASION" />
+			<div element="ID_KTH_WARLORD_FEATURE_REPLACEMENT_DANCERS_PRESENCE_ELEGANT_EXCHANGE" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DANCERS_PRESENCE_DANCERS_GRACE" level="1" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DANCERS_PRESENCE_GRACEFUL_ENTRANCE" level="1" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DANCERS_PRESENCE_BEWILDERING_STEPS" level="3" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DANCERS_PRESENCE_DANCERS_DODGE" level="3" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DANCERS_PRESENCE_BATTLEFIELD_GRACE" level="7" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DANCERS_PRESENCE_WHIRLING_THORNS" level="7" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DANCERS_PRESENCE_FURIOUS_TEMPO" level="11" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DANCERS_PRESENCE_EVASION" level="15" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_DANCERS_PRESENCE_ELEGANT_EXCHANGE" level="18" />
+		</rules>
+	</element>
+
+	<element name="Dancer's Grace" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DANCERS_PRESENCE_DANCERS_GRACE">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_DANCERS_PRESENCE_DANCERS_GRACE</requirements>
+		<description>
+			<p>Starting at 1st level when you take this Presence, you gain proficiency with Performance. If you already have proficiency with performance, you gain expertise with it, meaning you can add twice your proficiency bonus to checks made with it.</p>
+			<p class="indent">Additionally, while you are not wearing armor or carrying a shield, you gain an unarmored defense that is 10 + your Dexterity modifier + your Charisma modifier.</p>
+		</description>
+		<sheet>
+			<description>While you aren’t wearing armor or wielding a Shield, your base AC is {{warlord:dancers grace:ac}}.</description>
+		</sheet>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_PROFICIENCY_SKILL_OR_DOUBLE_PERFORMANCE" />
+			
+			<stat name="warlord:dancers grace:ac" value="10" bonus="base" />
+			<stat name="warlord:dancers grace:ac" value="dexterity:modifier" bonus="primary ability" />
+			<stat name="warlord:dancers grace:ac" value="charisma:modifier" bonus="secondary ability" />
+			<stat name="ac:calculation" value="warlord:dancers grace:ac" bonus="calculation" equipped="[armor:none],[shield:none]" alt="Dancer's Grace (Warlord)" />
+		</rules>
+	</element>
+
+	<element name="Graceful Entrance" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DANCERS_PRESENCE_GRACEFUL_ENTRANCE">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_DANCERS_PRESENCE_GRACEFUL_ENTRANCE</requirements>
+		<description>
+			<p>Starting at 1st level, you can give yourself a bonus to your initiative rolls equal to your Charisma modifier. Additionally when you roll initiative and are not surprised, you can move up to half your movement speed, and you and any creature you end this movement within 5 feet of gains temporary hit points equal to your Charisma modifier.</p>
+		</description>
+		<sheet>
+			<description>When you roll initiative and are not surprised, you can move up to half your movement speed, and you and any creature you end this movement within 5 ft of gains {{charisma:modifier}} temporary hit points.</description>
+		</sheet>
+		<rules>
+			<stat name="initiative" value="charisma:modifier" bonus="charisma" />
+		</rules>
+	</element>
+
+	<element name="Bewildering Steps" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DANCERS_PRESENCE_BEWILDERING_STEPS">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_DANCERS_PRESENCE_BEWILDERING_STEPS</requirements>
+		<description>
+			<p>At 3rd level, you gain an additional use for Leadership Dice.</p>
+			<h5>Distract</h5>
+			<p>As a bonus action, you attempt to distract a creature within 30 feet. Until the start of your next turn, if that creature attacks a creature other than you while you are within range of its attack, you can roll your leadership die and subtract it from their attacks.</p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>You attempt to distract a creature within 30 ft. Until the start of your next turn, if that creature attacks a creature other than you while you are within range of its attack, you can roll your leadership die and subtract it from their attacks.</description>
+		</sheet>
+	</element>
+
+	<element name="Bewildering Steps" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DANCERS_PRESENCE_BEWILDERING_STEPS">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_DANCERS_PRESENCE_BEWILDERING_STEPS</requirements>
+		<description>
+			<p>At 3rd level, you gain an additional use for Leadership Dice.</p>
+			<h5>Distract</h5>
+			<p>As a bonus action, you attempt to distract a creature within 30 feet. Until the start of your next turn, if that creature attacks a creature other than you while you are within range of its attack, you can roll your leadership die and subtract it from their attacks.</p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>You attempt to distract a creature within 30 ft. Until the start of your next turn, if that creature attacks a creature other than you while you are within range of its attack, you can roll your leadership die and subtract it from their attacks.</description>
+		</sheet>
+	</element>
+
+	<element name="Dancer's Dodge" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DANCERS_PRESENCE_DANCERS_DODGE">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_DANCERS_PRESENCE_DANCERS_DODGE</requirements>
+		<description>
+			<p>Starting at 3rd level, when you take the Dodge action while you are not wearing armor or carrying a shield, you can use Distract, Helpful Word, Urgent Orders, or Rallying Mark without expending a leadership die. When you do so, it applies as if you had spent 1 leadership die on it for its effect.</p>
+			<p class="indent">Additionally, when you take the Dodge action, you can expend leadership dice to grant attacks through Battlefield Presence. You can grant a number of attacks equal to the leadership dice spent, up to your per turn limit.</p>
+		</description>
+		<sheet>
+			<description>When you take the Dodge action while you are not wearing armor or carrying a shield, you can use Distract, Helpful Word, Urgent Orders, or Rallying Mark without expending a leadership die. When you do so, it applies as if you had spent 1 leadership die on it for its effect. &#13;
+			Additionally, when you take the Dodge action, you can expend leadership dice to grant attacks through Battlefield Presence. You can grant a number of attacks equal to the leadership dice spent, up to {{warlord:leadership dice:limit}}.</description>
+		</sheet>
+	</element>
+
+	<element name="Battlefield Grace" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DANCERS_PRESENCE_BATTLEFIELD_GRACE">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_DANCERS_PRESENCE_BATTLEFIELD_GRACE</requirements>
+		<description>
+			<p>Starting at 7th level, whenever a creature misses you with an attack, you regain 1 spent Leadership Die and can move 5 feet. You cannot regain a leadership die this way again until the start of your next turn.</p>
+		</description>
+		<sheet>
+			<description>Whenever a creature misses you with an attack, you regain 1 spent Leadership Die and can move 5 ft. You cannot regain a leadership die this way again until the start of your next turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Whirling Thorns" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DANCERS_PRESENCE_WHIRLING_THORNS">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_DANCERS_PRESENCE_WHIRLING_THORNS</requirements>
+		<description>
+			<p>Additionally at 7th level, if you are carrying a melee weapon with the light property, you can make a single attack with it as a bonus action. You can expend Leadership Dice to make additional attacks as part of the same action, but each attack must be against a different target within range. If you have taken Dancer's Dodge, You can attack one additional target (as if you'd spent a Leadership Die on the ability).</p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>If you are carrying a melee weapon with the light property, you can make a single attack with it. You can expend Leadership Dice to make additional attacks as part of the same action, but each attack must be against a different target within range. If you have taken Dancer's Dodge, You can attack one additional target (as if you'd spent a Leadership Die on the ability).</description>
+		</sheet>
+	</element>
+
+	<element name="Furious Tempo" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DANCERS_PRESENCE_FURIOUS_TEMPO">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_DANCERS_PRESENCE_FURIOUS_TEMPO</requirements>
+		<description>
+			<p>Starting at 11th level, you can add your Charisma modifier to the damage of attacks you make or grant through Battlefield Presence.</p>
+		</description>
+		<sheet>
+			<description>You can add a +{{charisma:modifier}} bonus to the damage of attacks you make or grant through Battlefield Presence.</description>
+		</sheet>
+	</element>
+
+	<element name="Evasion" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_DANCERS_PRESENCE_EVASION">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_DANCERS_PRESENCE_EVASION</requirements>
+		<description>
+			<p>Starting at 15th level, you can nimbly dodge out of the way of certain area effects. When you are subjected to an effect that allows you to make a Dexterity saving throw to take only half damage, you instead take no damage if you succeed on the saving throw, and only half damage if you fail.</p>
+		</description>
+		<sheet>
+			<description>When you are subjected to an effect that allows you to make a Dexterity saving throw to take only half damage, you instead take no damage if you succeed on the saving throw, and only half damage if you fail.</description>
+		</sheet>
+	</element>
+
+	<element name="Elegant Exchange" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_DANCERS_PRESENCE_ELEGANT_EXCHANGE">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_DANCERS_PRESENCE_ELEGANT_EXCHANGE</requirements>
+		<description>
+			<p>Starting at 18th level, when a willing creature within 15 feet of you is the target of a spell, attack, or targeted effect that would cause them to take damage, you can move their position as a reaction, moving them 5 feet in any direction and becoming the target of the attack.</p>
+		</description>
+		<sheet action="Reaction">
+			<description>When a willing creature within 15 ft of you is the target of a spell, attack, or targeted effect that would cause them to take damage, you can move their position, moving them 5 ft in any direction and becoming the target of the attack.</description>
+		</sheet>
+	</element>
+
+	<!--Feature Replacement Grants-->
+	<element name="Dancer's Grace Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_DANCERS_PRESENCE_DANCERS_GRACE" />
+	<element name="Graceful Entrance Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_DANCERS_PRESENCE_GRACEFUL_ENTRANCE" />
+	<element name="Bewildering Steps Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_DANCERS_PRESENCE_BEWILDERING_STEPS" />
+	<element name="Dancer's Dodge Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_DANCERS_PRESENCE_DANCERS_DODGE" />
+	<element name="Battlefield Grace Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_DANCERS_PRESENCE_BATTLEFIELD_GRACE" />
+	<element name="Whirling Thorns Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_DANCERS_PRESENCE_WHIRLING_THORNS" />
+	<element name="Furious Tempo Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_DANCERS_PRESENCE_FURIOUS_TEMPO" />
+	<element name="Evasion Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_DANCERS_PRESENCE_EVASION" />
+	<element name="Elegant Exchange Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_DANCERS_PRESENCE_ELEGANT_EXCHANGE" />
+	
+	
+</elements>

@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Noble's Presence</name>
+		<description>Noble's Presence from The Warlord Class: KibblesTasty</description>
+		<update version="0.0.1">
+			<file name="warlord-noble.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/the-warlord-class-kibblestasty/archetypes/warlord-noble.xml" />
+		</update>
+	</info>
+
+	<element name="Noble's Presence" type="Archetype" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_WARLORD_NOBLES_PRESENCE">
+		<supports>WARLORD Warlord Presence</supports>
+		<description>
+			<p>A Warlord with a Noble Presence is not inherently one that was born a Noble, though many are. A Noble Presence Warlord is one that serves to drive their retainers and companions onto greater heights through sheer charisma, a shining beacon of what they are fighting for standing beside them.</p>
+			<p class="indent">Since time immemorial men have fought twice as hard on a battlefield when their leader takes the field to stand among them, driven to heights that would seem impossible in order to protect their liege—while an adventurer of this path may or may not be their liege, their charisma invokes the same fervor in their companions and retainers.</p>
+			<p class="indent">An adventurer on this path is not inherently of noble background, though many often are. A noble reared on the laws of the land is usually lawful, but extraordinary circumstances may have brought about a rebellious streak in one that now seeks to overthrow unfit rulers (or rulers that aren't them, anyway).</p>
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_NOBLES_PRESENCE_DESTINED_LEADER" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_NOBLES_PRESENCE_CALL_TO_ARMS" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_NOBLES_PRESENCE_INSPIRING_LEADER" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_NOBLES_PRESENCE_DIVINE_RIGHT" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_NOBLES_PRESENCE_CHARISMATIC_LEADERSHIP" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_NOBLES_PRESENCE_WORDS_OF_CONVICTION" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_NOBLES_PRESENCE_IMPERATIVE_ORDER" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_NOBLES_PRESENCE_INSPIRED_ZEAL" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_NOBLES_PRESENCE_UNTOUCHABLE_PRESENCE" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_NOBLES_PRESENCE_GRAND_DECREE" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_NOBLES_PRESENCE_DESTINED_LEADER" level="1" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_NOBLES_PRESENCE_CALL_TO_ARMS" level="1" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_NOBLES_PRESENCE_INSPIRING_LEADER" level="1" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_NOBLES_PRESENCE_DIVINE_RIGHT" level="3" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_NOBLES_PRESENCE_CHARISMATIC_LEADERSHIP" level="3" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_NOBLES_PRESENCE_WORDS_OF_CONVICTION" level="7" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_NOBLES_PRESENCE_IMPERATIVE_ORDER" level="7" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_NOBLES_PRESENCE_INSPIRED_ZEAL" level="11" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_NOBLES_PRESENCE_UNTOUCHABLE_PRESENCE" level="15" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_NOBLES_PRESENCE_GRAND_DECREE" level="18" />
+		</rules>
+	</element>
+
+	<element name="Destined Leader" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_NOBLES_PRESENCE_DESTINED_LEADER">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_NOBLES_PRESENCE_DESTINED_LEADER</requirements>
+		<description>
+			<p>Starting at 1st level when you take this Presence you gain proficiency with rapiers, longswords and the Persuasion skill, or another skill of your choice if you are already proficient. Additionally, you gain an additional Leadership Die at 3rd level, 9th level, and 15th level.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_RAPIER" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_LONGSWORD" />
+			<select type="Proficiency" name="Skill Proficiency (Destined Leader)" supports="Skill" default="ID_PROFICIENCY_SKILL_PERSUASION" default-behaviour="force" />
+
+			<stat name="warlord:leadership dice:dice" value="1" level="3" />
+			<stat name="warlord:leadership dice:dice" value="1" level="9" />
+			<stat name="warlord:leadership dice:dice" value="1" level="15" />
+		</rules>
+	</element>
+
+	<element name="Call to Arms" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_NOBLES_PRESENCE_CALL_TO_ARMS">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_NOBLES_PRESENCE_CALL_TO_ARMS</requirements>
+		<description>
+			<p>Starting at 1st level, when you roll initiative you can call out to friendly creatures within 60 feet of you, providing them with a surge of inspiration. Creatures of your choice equal to your Charisma modifier (minimum 1) gain advantage on their first attack roll.</p>
+		</description>
+		<sheet>
+			<description>When you roll initiative you can call out to friendly creatures within 60 ft of you. {{warlord:call to arms:number}} creatures of your choice gain advantage on their first attack roll.</description>
+		</sheet>
+		<rules>
+			<stat name="warlord:call to arms:number" value="1" bonus="bonus" />
+			<stat name="warlord:call to arms:number" value="charisma:modifier" bonus="bonus" />
+		</rules>
+	</element>
+
+	<element name="Inspiring Leader" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_NOBLES_PRESENCE_INSPIRING_LEADER">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_NOBLES_PRESENCE_INSPIRING_LEADER</requirements>
+		<description>
+			<p>Additionally at 1st level, an allied creature with a CR of less than half your Warlord level (or with fewer class levels than you have Warlord levels if the creature does not have a CR) can choose to use your proficiency bonus + Charisma modifier for the attack roll modifier on the first Attack they make in a turn where they have been granted by Battlefield Presence.</p>
+			<div class="sidebar">
+				<h5>Retainers &amp; Followers</h5>
+				<p>A Noble Warlord gets more mileage out of their retainers or followers than other Warlords, but in turn is more dependent on having someone else make their attacks for them.</p>
+				<p class="indent">This does not inherently mean they need NPC followers, however. A loyal retainer is always a good idea, but it can be a friendly Fighter just as easily as an NPC follower.</p>
+			</div>
+		</description>
+		<sheet>
+			<description>An allied creature with a CR of {{level:warlord:half}} or less can choose to use a +{{warlord:inspiring leader:modifier}} modifier for the attack roll modifier on the first Attack they make in a turn where they have been granted by Battlefield Presence.</description>
+		</sheet>
+		<rules>
+			<stat name="warlord:inspiring leader:modifier" value="1" bonus="proficiency" />
+			<stat name="warlord:inspiring leader:modifier" value="charisma:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Divine Right" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_NOBLES_PRESENCE_DIVINE_RIGHT">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_NOBLES_PRESENCE_DIVINE_RIGHT</requirements>
+		<description>
+			<p>Starting at 3rd level, you can use Leadership Dice (up to your per turn limit) to cast <i>command</i>. The level of the spell is equal to the number of Leadership Dice spent.</p>
+			<p class="indent">The spell save DC for these spells are 8 + your Charisma modifier + your Proficiency bonus.</p>
+			<p class="indent">You can also add your Charisma (maximum 2) to your AC so long as you are not wearing heavy armor or using a shield.</p>
+		</description>
+		<sheet>
+			<description>You can use up to {{warlord:leadership dice:limit}} Leadership Dice to cast command (DC{{warlord:divine right:dc}}). The level of the spell is equal to the number of Leadership Dice spent.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_COMMAND" />
+			<stat name="warlord:divine right:dc" value="8" bonus="base" />
+			<stat name="warlord:divine right:dc" value="charisma:modifier" bonus="ability" />
+			<stat name="warlord:divine right:dc" value="proficiency" bonus="proficiency" />
+			<stat name="ac:misc" value="charisma:modifier" maximum="2" alt="Divine Right" equipped="[shield:none],!([armor:heavy])" />
+		</rules>
+	</element>
+
+	<element name="Charismatic Leadership" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_NOBLES_PRESENCE_CHARISMATIC_LEADERSHIP">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_NOBLES_PRESENCE_CHARISMATIC_LEADERSHIP</requirements>
+		<description>
+			<p>Additionally at 3rd level, you can add your Charisma modifier to the damage bonus of Rallying Mark, the temporary hit points granted by Urgent Orders, and the attack roll of a creature that gains advantage from Helpful Word.</p>
+		</description>
+		<sheet>
+			<description>You can add {{charisma:modifier}} to the damage bonus of Rallying Mark, the temporary hit points granted by Urgent Orders, and the attack roll of a creature that gains advantage from Helpful Word.</description>
+		</sheet>
+	</element>
+	
+	<element name="Words of Conviction" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_NOBLES_PRESENCE_WORDS_OF_CONVICTION">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_NOBLES_PRESENCE_WORDS_OF_CONVICTION</requirements>
+		<description>
+			<p>Starting at 7th level, you can use Leadership Dice (up to your per turn limit) to cast <i>bless</i> or <i>heroism</i> without providing material components. The level of the spell is equal to the number of Leadership Dice spent.</p>
+		</description>
+		<sheet>
+			<description>You can use up to {{warlord:leadership dice:limit}} Leadership Dice to cast bless or heroism without providing material components. The level of the spell is equal to the number of Leadership Dice spent.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_BLESS" />
+			<grant type="Spell" id="ID_PHB_SPELL_HEROISM" />
+		</rules>
+	</element>
+
+	<element name="Imperative Order" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_NOBLES_PRESENCE_IMPERATIVE_ORDER">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_NOBLES_PRESENCE_IMPERATIVE_ORDER</requirements>
+		<description>
+			<p>Starting at 7th level, when you spend 2 or more Leadership Dice on a target with Urgent Orders, you can allow the target creature to make a single weapon attack with their reaction instead of moving. If you spend 3 or more Leadership Dice on a target, the target creature can both move and make a single weapon attack with their reaction.</p>
+		</description>
+		<sheet>
+			<description>When you spend 2 or more Leadership Dice on a target with Urgent Orders, you can allow the target creature to make a single weapon attack with their reaction instead of moving. If you spend 3 or more Leadership Dice on a target, the target creature can both move and make a single weapon attack with their reaction.</description>
+		</sheet>
+	</element>
+
+	<element name="Inspired Zeal" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_NOBLES_PRESENCE_INSPIRED_ZEAL">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_NOBLES_PRESENCE_INSPIRED_ZEAL</requirements>
+		<description>
+			<p>Starting at 11th level, all creatures of your choice within 30 feet of you deal an extra 1d4 radiant damage when they hit with a weapon attack.</p>
+		</description>
+		<sheet>
+			<description>All creatures of your choice within 30 ft of you deal an extra 1d4 radiant damage when they hit with a weapon attack.</description>
+		</sheet>
+	</element>
+
+	<element name="Untouchable Presence" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_NOBLES_PRESENCE_UNTOUCHABLE_PRESENCE">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_NOBLES_PRESENCE_UNTOUCHABLE_PRESENCE</requirements>
+		<description>
+			<p>Starting at 15th level, you are under the effect of <i>sanctuary</i> spell. This effect ends as normal if you take an action that would break it, but returns at the start of your next turn.</p>
+			<p class="indent">The spell save DC for this spell is 8 + your Charisma modifier + your Proficiency bonus.</p>
+		</description>
+		<sheet>
+			<description>You are under the effect of sanctuary spell (DC{{warlord:untouchable presence:dc}}). This effect ends as normal if you take an action that would break it, but returns at the start of your next turn.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_SANCTUARY" />
+			<stat name="warlord:untouchable presence:dc" value="8" bonus="base" />
+			<stat name="warlord:untouchable presence:dc" value="charisma:modifier" bonus="ability" />
+			<stat name="warlord:untouchable presence:dc" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Grand Decree" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_NOBLES_PRESENCE_GRAND_DECREE">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_NOBLES_PRESENCE_GRAND_DECREE</requirements>
+		<description>
+			<p>Starting at 18th level, you can use this ability to cast <i>command</i> without expending a spell slot or Leadership Dice. When you do so, the spell affects all creatures of your choice within range that could be affected by the spell.</p>
+			<p class="indent">Once you cast command using this ability, you cannot cast it using this ability again until you complete a long rest.</p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>You can use this ability to cast command without expending a spell slot or Leadership Dice. When you do so, the spell affects all creatures of your choice within range that could be affected by the spell.</description>
+		</sheet>
+	</element>
+
+	<!--Feature Replacement Grants-->
+	<element name="Destined Leader Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_NOBLES_PRESENCE_DESTINED_LEADER" />
+	<element name="Call to Arms Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_NOBLES_PRESENCE_CALL_TO_ARMS" />
+	<element name="Inspiring Leader Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_NOBLES_PRESENCE_INSPIRING_LEADER" />
+	<element name="Divine Right Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_NOBLES_PRESENCE_DIVINE_RIGHT" />
+	<element name="Charismatic Leadership Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_NOBLES_PRESENCE_CHARISMATIC_LEADERSHIP" />
+	<element name="Imperative Order Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_NOBLES_PRESENCE_IMPERATIVE_ORDER" />
+	<element name="Inspired Zeal Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_NOBLES_PRESENCE_INSPIRED_ZEAL" />
+	<element name="Untouchable Presence Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_NOBLES_PRESENCE_UNTOUCHABLE_PRESENCE" />
+	<element name="Grand Decree Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_NOBLES_PRESENCE_GRAND_DECREE" />
+	
+</elements>

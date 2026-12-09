@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Tactician's Presence</name>
+		<description>Tactician's Presence from The Warlord Class: KibblesTasty</description>
+		<update version="0.0.1">
+			<file name="warlord-tactician.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/the-warlord-class-kibblestasty/archetypes/warlord-tactician.xml" />
+		</update>
+	</info>
+
+	<element name="Tactician's Presence" type="Archetype" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_WARLORD_TACTICIANS_PRESENCE">
+		<supports>WARLORD Warlord Presence</supports>
+		<description>
+			<p>A Tactician may very well tell you they would just as soon not be close enough to the battle to be considered a combatant, preferring to win their fights before they even reach that stage, but one would be a fool to underestimate how dangerous they are once on the battlefield.</p>
+			<p class="indent">While they might have laid their plans in advance, their sharp minds can quickly pick apart how their foes try to fight against them and effortlessly pierce the crude tactics that would be used against them and their allies.</p>
+			<p class="indent">What tends to mark a Tactician is a keen mind and a willingness to plan ahead... in great detail. Adventurers with a tactician among them are near impossible to pin down, as they will always find a way to turn the tables.</p>
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_TACTICIANS_PRESENCE_TACTICIANS_CUNNING" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_TACTICIANS_PRESENCE_BATTLE_PLANS" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_TACTICIANS_PRESENCE_TACTICAL_INSIGHT" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_TACTICIANS_PRESENCE_TACTICAL_FLEXIBILITY" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_TACTICIANS_PRESENCE_INSCRUTABLE_MIND" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_TACTICIANS_PRESENCE_CONTROL_THE_FIELD" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_TACTICIANS_PRESENCE_TACTICAL_STRIKE" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_TACTICIANS_PRESENCE_ADVANCED_ORDERS" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_TACTICIANS_PRESENCE_UNSTOPPABLE_SCHEMES" />
+			<div element="ID_KTH_WARLORD_ARCHETYPE_FEATURE_TACTICIANS_PRESENCE_MULTILAYERED_TACTICS" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_TACTICIANS_PRESENCE_TACTICIANS_CUNNING" level="1" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_TACTICIANS_PRESENCE_BATTLE_PLANS" level="1" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_TACTICIANS_PRESENCE_TACTICAL_INSIGHT" level="3" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_TACTICIANS_PRESENCE_TACTICAL_FLEXIBILITY" level="3" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_TACTICIANS_PRESENCE_INSCRUTABLE_MIND" level="7" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_TACTICIANS_PRESENCE_CONTROL_THE_FIELD" level="7" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_TACTICIANS_PRESENCE_TACTICAL_STRIKE" level="11" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_TACTICIANS_PRESENCE_ADVANCED_ORDERS" level="15" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_TACTICIANS_PRESENCE_UNSTOPPABLE_SCHEMES" level="18" />
+			<grant type="Archetype Feature" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_TACTICIANS_PRESENCE_MULTILAYERED_TACTICS" level="18" />
+		</rules>
+	</element>
+
+	<element name="Tactician's Cunning" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_TACTICIANS_PRESENCE_TACTICIANS_CUNNING">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_TACTICIANS_PRESENCE_TACTICIANS_CUNNING</requirements>
+		<description>
+			<p>When you take this Presence at 1st level, you gain proficiency in the History and Investigation skills, or other skills of your choice if you are already proficient. Additionally, if you can take a minute or more making any ability check with a skill you are proficient in, you can treat a d20 roll of 4 or lower as a 5.</p>
+		</description>
+		<sheet>
+			<description>If you can take a minute or more making any ability check with a skill you are proficient in, you can treat a d20 roll of 4 or lower as a 5.</description>
+		</sheet>
+		<rules>
+			<select type="Proficiency" name="Skill Proficiency (Tactician's Cunning)" supports="Skill" default="ID_PROFICIENCY_SKILL_HISTORY" default-behaviour="force" />
+			<select type="Proficiency" name="Skill Proficiency (Tactician's Cunning)" supports="Skill" default="ID_PROFICIENCY_SKILL_INVESTIGATION" default-behaviour="force" />
+		</rules>
+	</element>
+
+	<element name="Battle Plans" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_TACTICIANS_PRESENCE_BATTLE_PLANS">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_TACTICIANS_PRESENCE_BATTLE_PLANS</requirements>
+		<description>
+			<p>Starting at 1st level, you can give yourself a bonus to your initiative rolls equal to your Intelligence modifier. Additionally, you can exchange that initiative roll with a willing friendly creature within 60 feet after rolling it.</p>
+		</description>
+		<sheet>
+			<description>You can exchange your initiative roll with a willing friendly creature within 60 ft after rolling it.</description>
+		</sheet>
+		<rules>
+			<stat name="initiative" value="intelligence:modifier" bonus="intelligence" />
+		</rules>
+	</element>
+
+	<element name="Tactical Insight" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_TACTICIANS_PRESENCE_TACTICAL_INSIGHT">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_TACTICIANS_PRESENCE_TACTICAL_INSIGHT</requirements>
+		<description>
+			<p>Starting at 3rd level, you can tactically assess a creature's options. As a bonus action, make an Intelligence (Investigation) check contested by a Charisma (Deception) check against any creature you can see within 60 feet. On a success, you can see through their tactics, granting one of the following effects:</p>
+			<ul>
+				<li><b>Determine Attack:</b> You can cause them to have disadvantage on their next attack against a creature that can see or hear you.</li>
+				<li><b>Predict Movement:</b> You deduce where they are planning to move on their next turn. They can choose to change their plans, but if they move anywhere else, their movement speed is reduced by 10 feet as they scramble to adapt.</li>
+				<li><b>Outwit Response:</b> You can find their openings, negating their ability to use their reaction until the end of their next turn.</li>
+				<li><b>Expose Weakness:</b> You can use Helpful Word to grant advantage against that target as part of the bonus action without expending a Leadership Die.</li>
+			</ul>
+			<div class="sidebar">
+				<h5>Planning Movement... or not.</h5>
+				<p>A DM can choose to read the second bullet point of Tactical insight as simply reducing the targets movement by 10. It is balanced around this assumption, predicting the movement is optional flavor, but may not fit all DMs' styles.</p>
+			</div>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Make an Intelligence (Investigation) check contested by a Charisma (Deception) check against any creature you can see within 60 ft. On a success, you can see through their tactics, granting one of the following effects: &#13;
+			• Determine Attack: You can cause them to have disadvantage on their next attack against a creature that can see or hear you. &#13;
+			• Predict Movement: You deduce where they are planning to move on their next turn. They can choose to change their plans, but if they move anywhere else, their movement speed is reduced by 10 ft as they scramble to adapt. &#13;
+			• Outwit Response: You can find their openings, negating their ability to use their reaction until the end of their next turn. &#13;
+			• Expose Weakness: You can use Helpful Word to grant advantage against that target as part of the bonus action without expending a Leadership Die.</description>
+		</sheet>
+	</element>
+
+	<element name="Tactical Flexibility" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_TACTICIANS_PRESENCE_TACTICAL_FLEXIBILITY">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_TACTICIANS_PRESENCE_TACTICAL_FLEXIBILITY</requirements>
+		<description>
+			<p>Additionally at 3rd level, you gain the ability to use Tactical Insight, Rallying Mark, Helpful Word, and Urgent Orders as an action or a bonus action on your turn.</p>
+		</description>
+		<sheet>
+			<description>You can use Tactical Insight, Rallying Mark, Helpful Word, and Urgent Orders as an action or a bonus action on your turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Inscrutable Mind" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_TACTICIANS_PRESENCE_INSCRUTABLE_MIND">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_TACTICIANS_PRESENCE_INSCRUTABLE_MIND</requirements>
+		<description>
+			<p>Starting at 7th level, you gain proficiency in Intelligence Saving Throws.</p>
+			<p class="indent">Additionally, as a reaction when being forced to make a Wisdom, Intelligence, or Charisma Saving Throw, you can expend one Leadership Die and add the die result to the saving throw.</p>
+		</description>
+		<sheet action="Reaction">
+			<description>When being forced to make a Wisdom, Intelligence, or Charisma Saving Throw, you can expend one Leadership Die and add the die result to the saving throw.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_INTELLIGENCE" />
+		</rules>
+	</element>
+
+	<element name="Control the Field" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_TACTICIANS_PRESENCE_CONTROL_THE_FIELD">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_TACTICIANS_PRESENCE_CONTROL_THE_FIELD</requirements>
+		<description>
+			<p>Starting at 7th level, when you use an ability that moves allied creatures (such as Urgent Orders or Shift the Field), it gains the following properties:</p>
+			<ul>
+				<li><b>Deceptive Movement:</b> You can attempt to move creatures that are not allies up to 5 feet (or half their movement speed, whichever is less). The creature must make an Intelligence Saving Throw with a DC of 8 + your Intelligence modifier + your Proficiency bonus, or feel compelled to move to the new position immediately. Targets moved this way do not gain temporary hit points. This movement can provoke attacks of opportunity.</li>
+				<li><b>Flanking Maneuvers:</b> If two allies you move are on opposite sides of a creature after the movement you grant, the first one to attack that enemy has advantage on their first attack if they attack before the creature moves.</li>
+				<li><b>Coordinated Transitions:</b> Allies can move through each other's spaces during the movement you grant without it being difficult terrain.</li>
+			</ul>
+		</description>
+		<sheet>
+			<description>When you use an ability that moves allied creatures, it gains the following properties: &#13;
+			• Deceptive Movement: You can attempt to move creatures that are not allies up to 5 ft (or half their movement speed, whichever is less). The creature must make a DC{{warlord:control the field:dc}} Intelligence saving throw, or feel compelled to move to the new position immediately. Targets moved this way do not gain temporary hit points. This movement can provoke attacks of opportunity. &#13;
+			• Flanking Maneuvers: If two allies you move are on opposite sides of a creature after the movement you grant, the first one to attack that enemy has advantage on their first attack if they attack before the creature moves. &#13;
+			• Coordinated Transitions: Allies can move through each other's spaces during the movement you grant without it being difficult terrain.</description>
+		</sheet>
+		<rules>
+			<stat name="warlord:control the field:dc" value="8" bonus="base" />
+			<stat name="warlord:control the field:dc" value="intelligence:modifier" bonus="ability" />
+			<stat name="warlord:control the field:dc" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Tactical Strike" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_TACTICIANS_PRESENCE_TACTICAL_STRIKE">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_TACTICIANS_PRESENCE_TACTICAL_STRIKE</requirements>
+		<description>
+			<p>Starting at 11th level, when you succeed on a Tactical Insight check against a creature, the next damage roll made by you or an ally against it before the start of your next turn is increased by 2d6.</p>
+		</description>
+		<sheet>
+			<description>When you succeed on a Tactical Insight check against a creature, the next damage roll made by you or an ally against it before the start of your next turn is increased by 2d6.</description>
+		</sheet>
+	</element>
+
+	<element name="Advanced Orders" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_TACTICIANS_PRESENCE_ADVANCED_ORDERS">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_TACTICIANS_PRESENCE_ADVANCED_ORDERS</requirements>
+		<description>
+			<p>At 15th level, when you expend Leadership Die on Urgent Orders, you can allow the target to use their reaction to immediately take one of the following actions instead of moving: Use an Object, Search, Hide, or Dodge.</p>
+		</description>
+		<sheet>
+			<description>When you expend Leadership Die on Urgent Orders, you can allow the target to use their reaction to immediately take one of the following actions instead of moving: Use an Object, Search, Hide, or Dodge.</description>
+		</sheet>
+	</element>
+
+	<element name="Unstoppable Schemes" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_TACTICIANS_PRESENCE_UNSTOPPABLE_SCHEMES">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_TACTICIANS_PRESENCE_UNSTOPPABLE_SCHEMES</requirements>
+		<description>
+			<p>Starting at 18th level, standing in your way becomes a pointless endeavor. When you move your allies with Urgent Orders or Shift the Field, they can move through spaces occupied by hostile creatures so long as they do not end their movement in an occupied space.</p>
+		</description>
+		<sheet>
+			<description>When you move your allies with Urgent Orders or Shift the Field, they can move through spaces occupied by hostile creatures so long as they do not end their movement in an occupied space.</description>
+		</sheet>
+	</element>
+
+	<element name="Multilayered Tactics" type="Archetype Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_ARCHETYPE_FEATURE_TACTICIANS_PRESENCE_MULTILAYERED_TACTICS">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_TACTICIANS_PRESENCE_MULTILAYERED_TACTICS</requirements>
+		<description>
+			<p>Additionally at 18th level, when you succeed on a Tactical Insight check against a creature, you can choose two of the listed effects.</p>
+		</description>
+		<sheet>
+			<description>When you succeed on a Tactical Insight check against a creature, you can choose two of the listed effects.</description>
+		</sheet>
+	</element>
+
+	<!--Feature Replacement Grants-->
+	<element name="Tactician's Cunning Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_TACTICIANS_PRESENCE_TACTICIANS_CUNNING" />
+	<element name="Battle Plans Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_TACTICIANS_PRESENCE_BATTLE_PLANS" />
+	<element name="Tactical Insight Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_TACTICIANS_PRESENCE_TACTICAL_INSIGHT" />
+	<element name="Tactical Flexability Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_TACTICIANS_PRESENCE_TACTICAL_FLEXABILITY" />
+	<element name="Inscrutable Mind Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_TACTICIANS_PRESENCE_INSCRUTABLE_MIND" />
+	<element name="Control the Field Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_TACTICIANS_PRESENCE_CONTROL_THE_FIELD" />
+	<element name="Tactical Strike Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_TACTICIANS_PRESENCE_TACTICAL_STRIKE" />
+	<element name="Advanced Orders Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_TACTICIANS_PRESENCE_ADVANCED_ORDERS" />
+	<element name="Unstoppable Schemes Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_TACTICIANS_PRESENCE_UNSTOPPABLE_SCHEMES" />
+	<element name="Multilayered Tactics Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_TACTICIANS_PRESENCE_MULTILAYERED_TACTICS" />
+	
+</elements>

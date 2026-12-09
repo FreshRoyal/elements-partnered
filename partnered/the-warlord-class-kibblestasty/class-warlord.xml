@@ -1,0 +1,433 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Warlord</name>
+		<description>Warlord from The Warlord Class: KibblesTasty</description>
+		<update version="0.0.1">
+			<file name="class-warlord.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/the-warlord-class-kibblestasty/class-warlord.xml" />
+		</update>
+	</info>
+
+	<element name="Warlord" type="Class" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_CLASS_WARLORD">
+		<description>
+			<p>Two vast armies stand across the field of death, fear gripping the heart of every soldier. From their ranks, the banner is carried forth—a shining beacon without fear. Before they even know it, their feet pound across the ground, their fear left behind as they follow their symbol of hope to victory.</p>
+			<p class="indent">Collapsing to the ground, a man succumbs to wounds, exhaustion, terror, and the overwhelming clash of steel all around. Death closes in, but before it can claim him, a hand appears, pulling him to his feet. "On your feet, soldier."</p>
+			<p class="indent">The line will soon be overrun—until, among the broken ranks of soldiers, a lone soldier spots his liege. She stands, unwilling to turn aside, unwilling to step back from danger, holding back the horde of enemies alone. Retreat is no longer an option. With newfound strength behind every blow, the soldiers stand and fight like no one has ever fought before.</p>
+			<p class="indent">"How did you do it?" hisses the marauder, his sword dropped before him in surrender. He kneels beside his captured comrades, encircled by a smaller force that seems to have come from nowhere. The victorious general smiles knowingly and shrugs. "Luck," he says. "And perhaps a bit of planning."</p>
+			<p class="indent">Warlords are force multipliers for their companions. Some may be fearsome combatants, while others may never lift a weapon, but in either case their presence on the battlefield will drive their allies to new heights, guiding them safely through what would surely have been their doom.</p>
+			<p class="indent">How victory is stolen from the jaws of defeat can vary, from inciting crazed zeal, to tempering an overeager charge, to pulling their friends out of the line of danger in the nick of time. The sole commonality is that a Warlord alone is but a man, while a Warlord with their companions is a legend.</p>
+			<h4>PURPOSE AND DRIVE</h4>
+			<p>Purpose is a common element to those that walk the path of a Warlord. Purpose empowers Warlords to be a larger-than-life, and allows them to be a guiding hand to their comrades. Some Warlords may not seek any particular cause, and merely pursue victory—such as blood, hair, or scales—either as a tribute to a god they worship or simply to attain personal glory. More often, though, a Warlord is driven by a higher purpose—a loyalty to their country or their men, a drive to protect the innocent or crush the weak.</p>
+			<p class="indent">Purpose is an important consideration to a Warlord in understanding why they fight, as it will inform how they fight. Do they try to keep their companions and followers out of danger? Or do they simply press for the strategy that is most likely to win?</p>
+			<h4>POWER OF PRESENCE</h4>
+			<p>Most warlords have no explicitly magical powers, but the presence on the battlefield allows people to exceed what they might have thought of as their own limits, pushing beyond what they could hope to achieve on their own. A Warlord will make their allies feel like they've become better at everything, they will make problems seem surmountable, and they will make the path clear. They make the world less bleak, they make the foes less terrifying. When you have a Warlord on your side, more things go right.</p>
+			<p class="indent">Just as a dragon's frightful presence instills a supernatural dread in mortal adventurers, a Warlord's presence is more than just simple common sense and a head for strategy, it is the power of conviction, the perfection of tactics, or the will to win incarnated in Adventurer form.</p>
+			<h4>CREATING A WARLORD</h4>
+			<p>When creating a Warlord you should always start with answering the question: what sort of Presence does this person bring to the battlefield? Are they a charismatic inspiration to their allies that drives them to fight on? Are they a wise veteran who acts as a force multiplier for their companions, offering pointers and grit? Or are they a scheming manipulator who sees one step ahead of any move their foes can make, always making sure their allies are in the right spot?</p>
+			<h5>Quick Build</h5>
+			<p>You can make a warlord quickly by following these suggestions. For a Commander select Strength as your highest attribute followed by Wisdom. For a Chieftain or Paragon select Strength as your highest attribute followed by Charisma.</p>
+			<p class="indent">For a Noble select Charisma as your highest attribute followed by Constitution. For a Packleader, select Dexterity as your highest stat followed by Wisdom. For a Tactician select Intelligence followed by Constitution.</p>
+			<h3>CLASS FEATURES</h3>
+			<h5>HIT POINTS</h5>
+			<ul class="unstyled">
+				<li><strong>Hit Dice:</strong> 1d8 per Warlord level</li>
+				<li><strong>Hit Points at 1st Level:</strong> 8 + your Constitution modifier</li>
+				<li><strong>Hit Points at Higher Levels:</strong> 1d8 (or 5) + your Constitution modifier per warlord level after 1st</li>
+			</ul>
+			<h5>PROFICIENCIES</h5>
+			<ul class="unstyled mb">
+				<li><strong>Armor:</strong> Light armor, medium armor</li>
+				<li><strong>Weapons:</strong> Simple weapons</li>
+				<li><strong>Saving Throws:</strong> Wisdom, Charisma</li>
+				<li><strong>Skills:</strong> Choose three from Athletics, Deception, History, Insight, Intimidation, Investigation, Medicine, Performance, and Persuasion.</li>
+			</ul>
+			<h5>EQUIPMENT</h5>
+			<p>You start with the following equipment, in addition to the equipment granted by your background:</p>
+			<ul>
+				<li><i>(a)</i> a simple melee weapon or <i>(b)</i>  a martial weapon (if proficient)</li>
+				<li><i>(a)</i> a light crossbow and 20 bolts or <i>(b)</i> a shield (if proficient)</li>
+				<li><i>(a)</i> leather armor or <i>(b)</i> scale mail or <i>(c)</i> chain mail (if proficient)</li>
+				<li><i>(a)</i> ascholar's pack or <i>(b)</i> an explorer's pack</li>
+			</ul>
+			<p class="indent">Alternatively, you may start with 5d4 × 10 gp to buy your own equipment.</p>
+			<h5 class="caption">THE WARLORD</h5>
+			<table class="class-features">
+				<thead>
+					<tr><td class="col-5">Level</td><td class="col-15">Leadership Die</td><td class="col-15">Leadership Dice</td><td>Features</td></tr>
+				</thead>
+				<tr><td> 1st</td><td>--</td><td>--</td><td>Warlord Specialization, Battlefield Presence</td></tr>
+				<tr><td> 2nd</td><td>d6</td><td>2</td><td>Leadership Dice</td></tr>
+				<tr><td> 3rd</td><td>d6</td><td>3</td><td>Warlord Specialization Feature, Warlord's Expertise</td></tr>
+				<tr><td> 4th</td><td>d6</td><td>4</td><td>Ability Score Improvement</td></tr>
+				<tr><td> 5th</td><td>d6</td><td>5</td><td>Extra Attack</td></tr>
+				<tr><td> 6th</td><td>d6</td><td>6</td><td>Prepare for Battle, Leadership Dice Limit Increase (2)</td></tr>
+				<tr><td> 7th</td><td>d6</td><td>7</td><td>Warlord Specialization Feature</td></tr>
+				<tr><td> 8th</td><td>d6</td><td>8</td><td>Ability Score Improvement</td></tr>
+				<tr><td> 9th</td><td>d8</td><td>9</td><td>Press the Attack</td></tr>
+				<tr><td> 10th</td><td>d8</td><td>10</td><td>Ability Score Improvement</td></tr>
+				<tr><td> 11th</td><td>d8</td><td>11</td><td>Warlord Specialization Feature, Leadership Dice Limit Increase (3)</td></tr>
+				<tr><td> 12th</td><td>d8</td><td>12</td><td>Ability Score Improvement</td></tr>
+				<tr><td> 13th</td><td>d10</td><td>13</td><td>Warlord's Intuition</td></tr>
+				<tr><td> 14th</td><td>d10</td><td>14</td><td>Shift the Field</td></tr>
+				<tr><td> 15th</td><td>d10</td><td>15</td><td>Warlord Specialization Feature</td></tr>
+				<tr><td> 16th</td><td>d10</td><td>16</td><td>Ability Score Improvement</td></tr>
+				<tr><td> 17th</td><td>d12</td><td>17</td><td>Unbreakable Will, Leadership Dice Limit Increase (4)</td></tr>
+				<tr><td> 18th</td><td>d12</td><td>18</td><td>Warlord Specialization Feature</td></tr>
+				<tr><td> 19th</td><td>d12</td><td>19</td><td>Ability Score Improvement</td></tr>
+				<tr><td> 20th</td><td>d12</td><td>20</td><td>Tireless Leader</td></tr>
+			</table>
+			<div element="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_WARLORD_PRESENCES" />
+			<div element="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_BATTLEFIELD_PRESENCE" />
+			<div element="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_LEADERSHIP_DICE" />
+			<div element="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_WARLORDS_EXPERTISE" />
+			<div element="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_ABILITY_SCORE_IMPROVEMENT" />
+			<div element="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_EXTRA_ATTACK" />
+			<div element="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_PREPARE_FOR_BATTLE" />
+			<div element="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_PRESS_THE_ATTACK" />
+			<div element="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_WARLORDS_INTUITION" />
+			<div element="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_SHIFT_THE_FIELD" />
+			<div element="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_UNBREAKABLE_WILL" />
+			<div element="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_TIRELESS_LEADER" />
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="short">Warlords are force multipliers for their companions.</set>
+			<set name="hd">d8</set>
+		</setters>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_LIGHT_ARMOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_MEDIUM_ARMOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_SIMPLE_WEAPONS" requirements="!ID_KTH_WARLORD_MULTICLASS_WARLORD"/>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_WISDOM" requirements="!ID_KTH_WARLORD_MULTICLASS_WARLORD"/>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_CHARISMA" requirements="!ID_KTH_WARLORD_MULTICLASS_WARLORD"/>
+			<select type="Proficiency" name="Skill Proficiency (Warlord)" supports="ID_PROFICIENCY_SKILL_ARCANA|ID_PROFICIENCY_SKILL_ATHLETICS|ID_PROFICIENCY_SKILL_DECEPTION|ID_PROFICIENCY_SKILL_HISTORY|ID_PROFICIENCY_SKILL_INSIGHT|ID_PROFICIENCY_SKILL_INTIMIDATION|ID_PROFICIENCY_SKILL_INVESTIGATION|ID_PROFICIENCY_SKILL_MEDICINE|ID_PROFICIENCY_SKILL_PERFORMANCE|ID_PROFICIENCY_SKILL_PERSUASION" number="3" requirements="!ID_KTH_WARLORD_MULTICLASS_WARLORD"/>
+			<grant type="Class Feature" id="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_WARLORD_PRESENCES" level="1"/>
+			<grant type="Class Feature" id="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_BATTLEFIELD_PRESENCE" level="1"/>
+			<grant type="Class Feature" id="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_LEADERSHIP_DICE" level="2"/>
+			<grant type="Class Feature" id="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_WARLORDS_EXPERTISE" level="3"/>
+			<grant type="Class Feature" id="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_ABILITY_SCORE_IMPROVEMENT" level="4"/>
+			<grant type="Class Feature" id="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_EXTRA_ATTACK" level="5"/>
+			<grant type="Class Feature" id="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_PREPARE_FOR_BATTLE" level="6"/>
+			<grant type="Class Feature" id="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_PRESS_THE_ATTACK" level="9"/>
+			<grant type="Class Feature" id="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_WARLORDS_INTUITION" level="13"/>
+			<grant type="Class Feature" id="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_SHIFT_THE_FIELD" level="14"/>
+			<grant type="Class Feature" id="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_UNBREAKABLE_WILL" level="17"/>
+			<grant type="Class Feature" id="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_TIRELESS_LEADER" level="20"/>
+		</rules>
+		<multiclass id="ID_KTH_WARLORD_MULTICLASS_WARLORD">
+			<prerequisite>2 of the following: Intelligence 13, Wisdom 13, Charisma 13</prerequisite>
+			<requirements>(([int:13],[wis:13])||([int:13],[cha:13])||([wis:13],[cha:13]))||ID_INTERNAL_GRANTS_MULTICLASS_UNLOCKER</requirements>
+			<setters>
+				<set name="multiclass proficiencies">Light armor and medium armor</set>
+			</setters>
+			<rules>
+				<grant type="Grants" id="ID_INTERNAL_GRANT_MULTICLASS" />
+			</rules>
+		</multiclass>
+	</element>
+
+	<element name="Warlord Presences" type="Class Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_WARLORD_PRESENCES">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_WARLORD_WARLORD_PRESENCES</requirements>
+		<description>
+			<p>At 1st level, you pick the archetype of Warlord you embody, called a Presence, choosing from Commander, Chieftan, Dancer, Dreadlord, Noble, Packleader, Paragon, or Tactician, each of which are detailed at the end of the class description. Your choice grants you features at 1st level, and again at 3rd, 7th, 11th, 15th, and 18th level.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype" name="Warlord Presence" supports="WARLORD Warlord Presence" />
+		</rules>
+	</element>
+
+	<element name="Battlefield Presence" type="Class Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_BATTLEFIELD_PRESENCE">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_WARLORD_BATTLEFIELD_PRESENCE</requirements>
+		<description>
+			<p>Starting at 1st level, when you take the Attack action, in place of making an attack, you can use your Battlefield Presence to grant a friendly creature that can see or hear you an additional attack the next time they take the Attack action during their turn.</p>
+			<p class="indent">Any additional attacks granted that are unused at the start of your next turn are lost. A friendly creature can only gain one additional attack from this feature per round from this feature.</p>
+		</description>
+		<sheet action="Attack">
+			<description>In place of making an attack, you can grant a friendly creature that can see or hear you an additional attack the next time they take the Attack action during their turn. Any additional attacks granted that are unused at the start of your next turn are lost. A friendly creature can only gain one additional attack from this feature per round from this feature.</description>
+		</sheet>
+	</element>
+
+	<element name="Leadership Dice" type="Class Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_LEADERSHIP_DICE">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_WARLORD_LEADERSHIP_DICE</requirements>
+		<description>
+			<p>Starting at 2nd level, you have access to Leadership Dice. These represent your ability to focus your battlefield presence for powerful results. Your Warlord level determines the number and size of the dice, as shown on the Leadership Dice column of the Warlord table. You can spend these to fuel various features.</p>
+			<p class="indent">You know three such features: Rallying Mark, Urgent Orders, and Helpful Word. When you get this feature, you can spend one Leadership Die per turn. Starting at 6th level, you can spend two Leadership Dice per turn. The number you can expend increases to three at 11th level, and to four at 17th level.</p>
+			<p class="indent">A Leadership Die is expended when you use it. You regain all of your expended Leadership Dice when you finish a short or long rest.</p>
+			<h5>Rallying Mark</h5>
+			<p>As a bonus action, you can expend a number of Leadership Dice (up to your per turn limit) to rally your allies to attack a hostile creature within 60 feet of you.</p>
+			<p class="indent">The next time damage is rolled against that target by an allied creature before the start of your next turn, they can add the Leadership Dice to the damage roll, and the attacking creature regains hit points equal to the amount rolled on the Leadership Dice.</p>
+			<h5>Urgent Orders</h5>
+			<p>As a bonus action, you can expend a number of Leadership Dice (up to your per turn limit) to guide your allies in expeditious action.</p>
+			<p class="indent">Target an allied creature within 60 feet of you that can see or hear you, that creature can immediately use its reaction to move up to its movement speed (up to a maximum of 30 feet) without provoking opportunity attacks. Roll the leadership dice expended, the target gains temporary hit points equal to the value rolled.</p>
+			<h5>Helpful Word</h5>
+			<p>As a bonus action, you can spend a Leadership Die to take the Help action. When you use the Help action to aid an ally in attacking a creature, the target of that attack can be within 30 feet of you, rather than within 5 feet of you, if your ally can see or hear you.</p>
+		</description>
+		<sheet usage="{{warlord:leadership dice:dice}}d{{warlord:leadership dice:die}}/Short Rest">
+			<description>You have {{warlord:leadership dice:dice}}d{{warlord:leadership dice:die}} Leadership Dice. You can spend {{warlord:leadership dice:limit}} Leadership Dice per turn.</description>
+		</sheet>
+		<rules>
+			<stat name="warlord:leadership dice:dice" value="level:warlord" bonus="base" />
+
+			<stat name="warlord:leadership dice:die" value="6" bonus="base" />
+			<stat name="warlord:leadership dice:die" value="8" bonus="base" level="9" />
+			<stat name="warlord:leadership dice:die" value="10" bonus="base" level="13" />
+			<stat name="warlord:leadership dice:die" value="12" bonus="base" level="17" />
+
+			<stat name="warlord:leadership dice:limit" value="1" bonus="base" />
+			<stat name="warlord:leadership dice:limit" value="2" bonus="base" level="6" />
+			<stat name="warlord:leadership dice:limit" value="3" bonus="base" level="11" />
+			<stat name="warlord:leadership dice:limit" value="4" bonus="base" level="17" />
+			
+			<select type="Class Feature" name="Rallying Mark" supports="WARLORD Rallying Mark" default="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_LEADERSHIP_DICE_RALLYING_MARK" requirements="!ID_KTH_WARLORD_FEATURE_REPLACEMENT_WARLORD_LEADERSHIP_DICE_RALLYING_MARK"/>
+			<select type="Class Feature" name="Urgent Orders" supports="WARLORD Urgent Orders" default="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_LEADERSHIP_DICE_URGENT_ORDERS" requirements="!ID_KTH_WARLORD_FEATURE_REPLACEMENT_WARLORD_LEADERSHIP_DICE_URGENT_ORDERS"/>
+			<select type="Class Feature" name="Helpful Word" supports="WARLORD Helpful Word" default="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_LEADERSHIP_DICE_HELPFUL_WORD" requirements="!ID_KTH_WARLORD_FEATURE_REPLACEMENT_WARLORD_LEADERSHIP_DICE_HELPFUL_WORD"/>
+		</rules>
+	</element>
+	<element name="Rallying Mark" type="Class Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_LEADERSHIP_DICE_RALLYING_MARK">
+		<supports>WARLORD Rallying Mark</supports>
+		<compendium display="false" />
+		<description>
+			<p>As a bonus action, you can expend a number of Leadership Dice (up to your per turn limit) to rally your allies to attack a hostile creature within 60 feet of you.</p>
+			<p class="indent">The next time damage is rolled against that target by an allied creature before the start of your next turn, they can add the Leadership Dice to the damage roll, and the attacking creature regains hit points equal to the amount rolled on the Leadership Dice.</p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>You can expend up to {{warlord:leadership dice:limit}} Leadership Dice to rally your allies to attack a hostile creature within {{warlord:rallying mark:range}} ft of you. The next time damage is rolled against that target by an allied creature before the start of your next turn, they can add the Leadership Dice to the damage roll, and the attacking creature regains hit points equal to the amount rolled on the Leadership Dice.</description>
+		</sheet>
+		<rules>
+			<stat name="warlord:rallying mark:range" value="60" bonus="base" />
+		</rules>
+	</element>
+	<element name="Urgent Orders" type="Class Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_LEADERSHIP_DICE_URGENT_ORDERS">
+		<supports>WARLORD Urgent Orders</supports>
+		<compendium display="false" />
+		<description>
+			<p>As a bonus action, you can expend a number of Leadership Dice (up to your per turn limit) to guide your allies in expeditious action.</p>
+			<p class="indent">Target an allied creature within 60 feet of you that can see or hear you, that creature can immediately use its reaction to move up to its movement speed (up to a maximum of 30 feet) without provoking opportunity attacks. Roll the leadership dice expended, the target gains temporary hit points equal to the value rolled.</p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>You can expend {{warlord:leadership dice:limit}} Leadership Dice to guide your allies in expeditious action. Target an allied creature within {{warlord:urgent orders:range}} ft of you that can see or hear you, that creature can immediately use its reaction to move up to its movement speed (up to a maximum of 30 ft) without provoking opportunity attacks. Roll the leadership dice expended, the target gains temporary hit points equal to the value rolled.</description>
+		</sheet>
+		<rules>
+			<stat name="warlord:urgent orders:range" value="60" bonus="base" />
+		</rules>
+	</element>
+	<element name="Helpful Word" type="Class Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_LEADERSHIP_DICE_HELPFUL_WORD">
+		<supports>WARLORD Helpful Word</supports>
+		<compendium display="false" />
+		<description>
+			<p>As a bonus action, you can spend a Leadership Die to take the Help action. When you use the Help action to aid an ally in attacking a creature, the target of that attack can be within 30 feet of you, rather than within 5 feet of you, if your ally can see or hear you.</p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>You can spend a Leadership Die to take the Help action. When you use the Help action to aid an ally in attacking a creature, the target of that attack can be within {{warlord:helpful word:range}} ft of you, rather than within 5 ft of you, if your ally can see or hear you.</description>
+		</sheet>
+		<rules>
+			<stat name="warlord:helpful word:range" value="30" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Warlord's Expertise" type="Class Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_WARLORDS_EXPERTISE">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_WARLORD_WARLORDS_EXPERTISE</requirements>
+		<description>
+			<p>Starting at 3rd level, choose one of the following skills: Investigation, Insight, Intimidation, or Persuasion. If you are not proficient in the chosen skill you become proficient If you are already proficient in the skill you select, your proficiency bonus is doubled for any ability check you make that uses that skill.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Class Feature" name="Skill Proficiency or Double (Warlord's Expertise)" supports="WARLORD Warlords Expertise" />
+		</rules>
+	</element>
+	<element name="Investigation" type="Class Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_WARLORDS_EXPERTISE_INVESTIGATION">
+		<supports>WARLORD Warlords Expertise</supports>
+		<compendium display="false" />
+		<description>
+			<div class="reference">
+				<div element="ID_PROFICIENCY_SKILL_INVESTIGATION" />
+			</div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_PROFICIENCY_SKILL_OR_DOUBLE_INVESTIGATION" />
+		</rules>
+	</element>
+	<element name="Insight" type="Class Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_WARLORDS_EXPERTISE_INSIGHT">
+		<supports>WARLORD Warlords Expertise</supports>
+		<compendium display="false" />
+		<description>
+			<div class="reference">
+				<div element="ID_PROFICIENCY_SKILL_INSIGHT" />
+			</div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_PROFICIENCY_SKILL_OR_DOUBLE_INSIGHT" />
+		</rules>
+	</element>
+	<element name="Intimidation" type="Class Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_WARLORDS_EXPERTISE_INTIMIDATION">
+		<supports>WARLORD Warlords Expertise</supports>
+		<compendium display="false" />
+		<description>
+			<div class="reference">
+				<div element="ID_PROFICIENCY_SKILL_INTIMIDATION" />
+			</div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_PROFICIENCY_SKILL_OR_DOUBLE_INTIMIDATION" />
+		</rules>
+	</element>
+	<element name="Persuasion" type="Class Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_WARLORDS_EXPERTISE_PERSUASION">
+		<supports>WARLORD Warlords Expertise</supports>
+		<compendium display="false" />
+		<description>
+			<div class="reference">
+				<div element="ID_PROFICIENCY_SKILL_PERSUASION" />
+			</div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_PROFICIENCY_SKILL_OR_DOUBLE_PERSUASION" />
+		</rules>
+	</element>
+
+	<element name="Ability Score Improvement" type="Class Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_ABILITY_SCORE_IMPROVEMENT">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_WARLORD_ABILITY_SCORE_IMPROVEMENT</requirements>
+		<compendium display="false" />
+		<description>
+			<p>When you reach 4th level, and again at 8th, 10th, 12th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Class Feature" name="Ability Score Improvement" supports="Improvement Option,Warlord,4" level="4" />
+			<select type="Class Feature" name="Ability Score Improvement" supports="Improvement Option,Warlord,8" level="8" />
+			<select type="Class Feature" name="Ability Score Improvement" supports="Improvement Option,Warlord,10" level="10" />
+			<select type="Class Feature" name="Ability Score Improvement" supports="Improvement Option,Warlord,12" level="12" />
+			<select type="Class Feature" name="Ability Score Improvement" supports="Improvement Option,Warlord,16" level="16" />
+			<select type="Class Feature" name="Ability Score Improvement" supports="Improvement Option,Warlord,19" level="19" />
+		</rules>
+	</element>
+
+	<element name="Extra Attack" type="Class Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_EXTRA_ATTACK">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_WARLORD_EXTRA_ATTACK</requirements>
+		<description>
+			<p>Beginning at 5th level, you can attack twice, instead of once, whenever you take the Attack action on your turn. You can use Battlefield Presence in place of either or both attacks.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="extra attack:count" value="2" bonus="extra attack" />
+		</rules>
+	</element>
+
+	<element name="Prepare for Battle" type="Class Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_PREPARE_FOR_BATTLE">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_WARLORD_PREPARE_FOR_BATTLE</requirements>
+		<description>
+			<p>Starting at 6th level, you can spend a minute preparing creatures for combat. You can expend a number of Leadership Dice up to your per turn limit, rolling them and causing five creatures of your choice (potentially including yourself) to gain temporary hit points equal to the number rolled. Allies that have benefited from this ability can expend a number of hit dice equal to the number of Leadership Dice you expended, using them as they would during a short rest. Any temporary hit points gained from this last until you complete a short or long rest.</p>
+		</description>
+		<sheet>
+			<description>You can spend a minute to expend up to {{warlord:leadership dice:limit}} Leadership Dice, rolling them and causing five creatures of your choice to gain temporary hit points equal to the number rolled. Allies that have benefited from this ability can expend a number of hit dice equal to the number of Leadership Dice you expended, using them as they would during a short rest. Any temporary hit points gained from this last until you complete a short or long rest.</description>
+		</sheet>
+	</element>
+
+	<element name="Press the Attack" type="Class Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_PRESS_THE_ATTACK">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_WARLORD_PRESS_THE_ATTACK</requirements>
+		<description>
+			<p>Starting at 9th level, your abilities are further empowered:</p>
+			<h5>Rallying Mark: Boost Morale</h5>
+			<p>Starting at 9th level, your abilities are further empowered:</p>
+			<h5>Urgent Orders: Coordinated Movements</h5>
+			<p>When you use Urgent Orders, you can expend additional Leadership dice to target additional creatures (targeting one additional creature for each extra die spent).</p>
+			<h5>Helpful Word: Expert Instruction</h5>
+			<p>When a creature benefits from your Help action, you can use your reaction to expend a Leadership Die and add it to their roll. You can use this ability after the original roll, but before the outcome is revealed.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Class Feature" id="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_PRESS_THE_ATTACK_RALLYING_MARK_BOOST_MORALE" />
+			<grant type="Class Feature" id="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_PRESS_THE_ATTACK_URGENT_ORDERS_COORDINATED_MOVEMENTS" />
+			<grant type="Class Feature" id="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_PRESS_THE_ATTACK_HELPFUL_WORD_EXPERT_INSTRUCTIONS" />
+		</rules>
+	</element>
+	<element name="Rallying Mark: Boost Morale" type="Class Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_PRESS_THE_ATTACK_RALLYING_MARK_BOOST_MORALE">
+		<compendium display="false" />
+		<description>
+			<p>When a creature gains hit points from Rallying Mark, you can use your reaction to expend one Leadership Dice to cause another creature within 60 feet of the attacker to regain the same number of hit points.</p>
+		</description>
+		<sheet action="Reaction">
+			<description>When a creature gains hit points from Rallying Mark, you can expend one Leadership Dice to cause another creature within 60 ft of the attacker to regain the same number of hit points.</description>
+		</sheet>
+	</element>
+	<element name="Urgent Orders: Coordinated Movements" type="Class Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_PRESS_THE_ATTACK_URGENT_ORDERS_COORDINATED_MOVEMENTS">
+		<compendium display="false" />
+		<description>
+			<p>When you use Urgent Orders, you can expend additional Leadership dice to target additional creatures (targeting one additional creature for each extra die spent).</p>
+		</description>
+		<sheet>
+			<description>When you use Urgent Orders, you can expend additional Leadership dice to target additional creatures (targeting one additional creature for each extra die spent).</description>
+		</sheet>
+	</element>
+	<element name="Helpful Word: Expert Instructions" type="Class Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_PRESS_THE_ATTACK_HELPFUL_WORD_EXPERT_INSTRUCTIONS">
+		<compendium display="false" />
+		<description>
+			<p>When a creature benefits from your Help action, you can use your reaction to expend a Leadership Die and add it to their roll. You can use this ability after the original roll, but before the outcome is revealed.</p>
+		</description>
+		<sheet action="Reaction">
+			<description>When a creature benefits from your Help action, you can expend a Leadership Die and add it to their roll. You can use this ability after the original roll, but before the outcome is revealed.</description>
+		</sheet>
+	</element>
+
+	<element name="Warlord's Intuition" type="Class Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_WARLORDS_INTUITION">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_WARLORD_WARLORDS_INTUITION</requirements>
+		<description>
+			<p>Starting at 13th level, before rolling an ability check you are proficient in, you can exercise this ability, choosing for the d20 to be equal to your Warlord level rather than rolling. Once you do this, you cannot do this until you complete a long rest.</p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Before rolling an ability check you are proficient in, you can exercise this ability, choosing for the d20 to be equal to {{level:warlord}} rather than rolling.</description>
+		</sheet>
+	</element>
+
+	<element name="Shift the Field" type="Class Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_SHIFT_THE_FIELD">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_WARLORD_SHIFT_THE_FIELD</requirements>
+		<description>
+			<p>Starting at 14th level, you gain the ability to relocate friendly creatures. As an action, you can expend one Leadership Die to move up to 5 friendly creatures that can see or hear you up to half their movement speed without provoking attacks of opportunity.</p>
+		</description>
+		<sheet action="Action">
+			<description>You can expend one Leadership Die to move up to 5 friendly creatures that can see or hear you up to half their movement speed without provoking attacks of opportunity.</description>
+		</sheet>
+	</element>
+
+	<element name="Unbreakable Will" type="Class Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_UNBREAKABLE_WILL">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_WARLORD_UNBREAKABLE_WILL</requirements>
+		<description>
+			<p>Starting at 17th level, you are immune to the frightened and charmed conditions.</p>
+		</description>
+		<sheet>
+			<description>You are immune to the frightened and charmed conditions.</description>
+		</sheet>
+	</element>
+
+	<element name="Tireless Leader" type="Class Feature" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_CLASS_FEATURE_WARLORD_TIRELESS_LEADER">
+		<requirements>!ID_KTH_WARLORD_FEATURE_REPLACEMENT_WARLORD_TIRELESS_LEADER</requirements>
+		<description>
+			<p>Starting at 20th level, you can roll d4s and use them instead of expending Leadership Dice for Rallying Mark, Urgent Orders, Helpful Word, or Prepare for Battle.</p>
+		</description>
+		<sheet>
+			<description>You can roll d4s and use them instead of expending Leadership Dice for Rallying Mark, Urgent Orders, Helpful Word, or Prepare for Battle.</description>
+		</sheet>
+	</element>
+
+	<!--Feature Replacement Grants-->
+	<element name="Warlord Presences Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_WARLORD_WARLORD_PRESENCES" />
+	<element name="Battlefield Presence Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_WARLORD_BATTLEFIELD_PRESENCE" />
+	<element name="Leadership Dice Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_WARLORD_LEADERSHIP_DICE" />
+	<element name="Leadership Dice: Rallying Mark Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_WARLORD_LEADERSHIP_DICE_RALLYING_MARK" />
+	<element name="Leadership Dice: Urgent Orders Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_WARLORD_LEADERSHIP_DICE_URGENT_ORDERS" />
+	<element name="Leadership Dice: Helpful Word Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_WARLORD_LEADERSHIP_DICE_HELPFUL_WORD" />
+	<element name="Warlord's Expertise Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_WARLORD_WARLORDS_EXPERTISE" />
+	<element name="Ability Score Improvement Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_WARLORD_ABILITY_SCORE_IMPROVEMENT" />
+	<element name="Extra Attack Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_WARLORD_EXTRA_ATTACK" />
+	<element name="Prepare for Battle Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_WARLORD_PREPARE_FOR_BATTLE" />
+	<element name="Press the Attack Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_WARLORD_PRESS_THE_ATTACK" />
+	<element name="Warlord's Intuition Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_WARLORD_WARLORDS_INTUITION" />
+	<element name="Shift the Field Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_WARLORD_SHIFT_THE_FIELD" />
+	<element name="Unbreakable Will Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_WARLORD_UNBREAKABLE_WILL" />
+	<element name="Tireless Leader Feature Replacement" type="Grants" source="Internal" id="ID_KTH_WARLORD_FEATURE_REPLACEMENT_WARLORD_TIRELESS_LEADER" />
+	
+</elements>

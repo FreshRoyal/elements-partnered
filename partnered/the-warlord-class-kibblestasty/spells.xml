@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Spells</name>
+		<description>Spells from The Warlord Class: KibblesTasty</description>
+		<update version="0.0.1">
+			<file name="spells.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/the-warlord-class-kibblestasty/spells.xml" />
+		</update>
+	</info>
+
+	<element name="Frighten" type="Spell" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_SPELL_FRIGHTEN">
+		<supports>Warlock, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>You invoke a sudden fear within a creature you can see within range. The target creature must succeed a Wisdom saving throw, or become frightened for the duration. The frightened target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> When you cast this spell using a spell slot of 2nd level or higher, you can target one additional creature for each slot above 1st.</p>
+		</description>
+		<setters>
+			<set name="keywords">wisdom, save, saving throw, frightened, upcasting, higher-level spell slot</set>
+			<set name="level">1</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Manipulate Earth" type="Spell" source="The Warlord Class: KibblesTasty" id="ID_KTH_WARLORD_SPELL_MANIPULATE_EARTH">
+		<supports>Druid, Sorcerer, Warlock, Wizard</supports>
+		<description>
+			<p>You mold earth you can see within range, causing it to twist and buckle to your command. Select one of the following effects:</p>
+			<ul>
+				<li>You can excavate a 5-foot cube of loose dirt or soil and move it along the ground to another unoccupied space within 5 feet.</li>
+				<li>You can make minor alterations to dirt or stone, such as changing its color or carving small, simple shapes.</li>
+				<li>You can turn a 5-foot square of earth or stone into difficult terrain for 1 hour. You can create up to three patches of difficult terrain this way; if you create additional patches, the first one you created returns to normal terrain.</li>
+			</ul>
+		</description>
+		<setters>
+			<set name="keywords">dirt, stone, change color</set>
+			<set name="level">0</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Action</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Special</set>
+		</setters>
+	</element>
+	
+</elements>
