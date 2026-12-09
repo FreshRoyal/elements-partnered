@@ -3,7 +3,7 @@
 	<info>
 		<name>Warlord</name>
 		<description>Warlord from The Warlord Class: KibblesTasty</description>
-		<update version="0.0.1">
+		<update version="0.0.2">
 			<file name="class-warlord.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/the-warlord-class-kibblestasty/class-warlord.xml" />
 		</update>
 	</info>
@@ -332,7 +332,7 @@
 		<description>
 			<p>Starting at 9th level, your abilities are further empowered:</p>
 			<h5>Rallying Mark: Boost Morale</h5>
-			<p>Starting at 9th level, your abilities are further empowered:</p>
+			<p>When a creature gains hit points from Rallying Mark, you can use your reaction to expend one Leadership Dice to cause another creature within 60 feet of the attacker to regain the same number of hit points.</p>
 			<h5>Urgent Orders: Coordinated Movements</h5>
 			<p>When you use Urgent Orders, you can expend additional Leadership dice to target additional creatures (targeting one additional creature for each extra die spent).</p>
 			<h5>Helpful Word: Expert Instruction</h5>
