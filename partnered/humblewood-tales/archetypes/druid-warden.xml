@@ -3,7 +3,7 @@
 	<info>
 		<name>Circle of the Warden</name>
 		<description>The Circle of the Warden from Humblewood Tales</description>
-		<update version="0.0.2">
+		<update version="0.0.3">
 			<file name="druid-warden.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/humblewood-tales/archetypes/druid-warden.xml" />
 		</update>
 	</info>
@@ -34,10 +34,9 @@
 			<p>Starting when you choose this circle at 2nd level, you form a connection to the natural world around you, and you can sense when it is in danger. You gain expertise in the Nature and Insight skills. Your proficiency bonus is doubled for any ability check you make that uses either of those proficiencies.</p>
 			<p class="indent">Additionally, by spending 10 minutes communing with nature, you can glean the following information about the area within 3 miles of you:</p>
 			<ul>
-				<li>You are flooded with adrenaline, feeling nothing besides the thrill of the hunt. You gain temporary hit points equal to two times your warlock level, up to a maximum of 20 temporary hit points at 10th level. These temporary hit points last until the end of your transformation.</li>
-				<li>Your senses become supernaturally keen. You have advantage on Dexterity (Stealth), Wisdom (Perception), and Wisdom (Survival) checks you make to track or stalk your prey.</li>
-				<li>You sprout a set of pointed teeth and razor-sharp claws, which are natural weapons you can use to make unarmed strikes against creatures within 5 feet of you. You have proficiency with these weapons and can use your Charisma modifier for the attack and damage rolls made using these natural weapons. On a hit, your bite deals 1d6 piercing damage, and your claws deal 1d4 slashing damage. If you already had a bite or claw attack (talon attacks count as claw attacks), its damage increases by one step (a d4 becomes a d6, a d6 becomes a d8, etc.). As a bonus action, after making a bite attack, you can make a claw attack.</li>
-				<li>Starting at 5th level, your muscles strengthen, and your movements quicken. You can now make two claw attacks using your bonus action after you have made a bite attack with your action. Additionally, at 5th level, you can take the Dash or Hide action as a bonus action while you are in your Form of the Beast.</li>
+				<li>You learn the general location and severity of any immediate threats to the environment in the region (forest fires, flooding, blights, etc.).</li>
+				<li>You learn if any aberrations, beasts, elementals, fey, or undead are present within range, but not their specific locations.</li>
+				<li>You learn the general direction of the nearest portal to an elemental plane.</li>
 			</ul>
 		</description>
 		<sheet>
