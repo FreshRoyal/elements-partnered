@@ -3,7 +3,7 @@
 	<info>
 		<name>Hederan</name>
 		<description>Hederan from One-Shot Wonders: Holiday Adventure Pack</description>
-		<update version="0.0.2">
+		<update version="0.0.3">
 			<file name="race-hederan.xml" url="https://raw.githubusercontent.com/FreshRoyal/elements-partnered/master/partnered/one-shot-wonders-holiday-adventure-pack/races/race-hederan.xml" />
 		</update>
 	</info>
@@ -71,7 +71,7 @@
 			<description>You can cast the Beast Bond spell without the material components needed and without expending a spell slot.</description>
 		</sheet>
 		<rules>
-			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BEAST_BOND" />
+			<grant type="Spell" id="ID_XGTE_SPELL_BEAST_BOND" />
 		</rules>
 	</element>
 
